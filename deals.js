@@ -530,7 +530,7 @@ window.DEALS=[
 "reward": "치킨 기프티콘 50명",
 "end": "2026-12-16",
 "how": "팔로우·좋아요 후 친구를 태그해 댓글을 남겨요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://www.instagram.com/p/Dgt7PTHEyCp/",
 "created": 1796825000003
 },
 {
@@ -554,7 +554,7 @@ window.DEALS=[
 "reward": "커피쿠폰 1만원 120명",
 "end": "2026-12-16",
 "how": "카드뉴스에서 정답을 찾아 QR로 정답과 설문을 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://www.instagram.com/p/DgtuXofnyGh/",
 "created": 1796825000006
 },
 {
@@ -614,7 +614,7 @@ window.DEALS=[
 "reward": "BBQ 치킨·네이버 상품권 등 150명",
 "end": "2026-12-15",
 "how": "뉴스레터 구독 링크에서 정보를 입력해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://www.instagram.com/p/DgtQC4cBfg3/",
 "created": 1796825000012
 },
 {
@@ -714,18 +714,6 @@ window.DEALS=[
 "created": 1796825000020
 },
 {
-"id": "k021",
-"country": "KR",
-"cat": "event",
-"title": "욕지항 삼행시 이벤트",
-"org": "대한민국 국가어항",
-"reward": "네이버페이 포인트 10만원 5명",
-"end": "2026-12-15",
-"how": "친구 태그와 리그램 후 삼행시를 폼으로 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000021
-},
-{
 "id": "k022",
 "country": "KR",
 "cat": "event",
@@ -782,7 +770,7 @@ window.DEALS=[
 "reward": "문화상품권 5천원 50명",
 "end": "2026-12-16",
 "how": "채널 구독·팔로우 후 설문에 참여해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://blog.naver.com/arko_theater/224507171497",
 "created": 1796825000033
 },
 {
@@ -806,7 +794,7 @@ window.DEALS=[
 "reward": "커피 기프티콘 100명",
 "end": "2026-12-16",
 "how": "투표 후 폼을 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://busanpa.com/board/view.bpa?boardId=BBS_0000031&dataSid=37211&menuCd=DOM_000000105002001000",
 "created": 1796825000036
 },
 {
@@ -820,18 +808,6 @@ window.DEALS=[
 "how": "설문 후 폼을 제출해요.",
 "url": "https://www.eventhouse.kr/site/",
 "created": 1796825000037
-},
-{
-"id": "k038",
-"country": "KR",
-"cat": "event",
-"title": "시민의견 설문",
-"org": "서울특별시",
-"reward": "커피 기프티콘 100명",
-"end": "2026-12-16",
-"how": "시민의견 설문에 참여해요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000038
 },
 {
 "id": "k039",
@@ -950,7 +926,7 @@ window.DEALS=[
 "reward": "CU 상품권 200명",
 "end": "2026-12-15",
 "how": "설문 후 폼을 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://blog.naver.com/koddi11/224507506946",
 "created": 1796825000051
 },
 {
@@ -1032,22 +1008,10 @@ window.DEALS=[
 "title": "잡아바 기업서비스 가입 이벤트",
 "org": "경기도일자리재단",
 "reward": "아메리카노 기프티콘 전원",
-"end": "2026-12-15",
+"end": "2026-12-18",
 "how": "기업서비스에 가입하고 쿠폰을 신청해요. 기업 회원 대상이에요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://job.gg.go.kr/event/dtl.do?seq=152",
 "created": 1796825000059
-},
-{
-"id": "k060",
-"country": "KR",
-"cat": "event",
-"title": "우수 혁신과제 투표",
-"org": "국토안전관리원",
-"reward": "상품권 1만원 50명",
-"end": "2026-12-17",
-"how": "우수 혁신과제 투표에 참여해요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000060
 },
 {
 "id": "k062",
@@ -1118,7 +1082,7 @@ window.DEALS=[
 "reward": "모바일 기프티콘 20명",
 "end": "2026-12-17",
 "how": "영상을 보고 질문 댓글을 쓴 뒤 폼을 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://www.youtube.com/watch?v=lcPQ0LScrME",
 "created": 1796825000071
 },
 {
@@ -1130,7 +1094,7 @@ window.DEALS=[
 "reward": "롯데백화점 1만원권 10명",
 "end": "2026-12-15",
 "how": "축하 댓글을 남겨요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://www.youtube.com/watch?v=lo7l_ER1bSE",
 "created": 1796825000073
 },
 {
@@ -1144,18 +1108,6 @@ window.DEALS=[
 "how": "유튜브 구독 후 댓글을 쓰고 폼을 제출해요.",
 "url": "https://www.eventhouse.kr/site/",
 "created": 1796825000077
-},
-{
-"id": "k078",
-"country": "KR",
-"cat": "event",
-"title": "유튜브 감상평 이벤트",
-"org": "국가유산진흥원",
-"reward": "치킨 20명·투썸 아메리카노 100명",
-"end": "2026-12-16",
-"how": "유튜브 구독 후 감상평 댓글을 쓰고 폼을 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000078
 },
 {
 "id": "k079",
@@ -1226,7 +1178,7 @@ window.DEALS=[
 "reward": "본품 1개 50명",
 "end": "2026-12-15",
 "how": "11번가에서 신청하고, 선정되면 상품평만 쓰면 돼요.",
-"url": "https://conceptten10.github.io/",
+"url": "https://m.11st.co.kr/trials/products/9785253397?epgPrdSeqs=65426",
 "created": 1796825000084
 },
 {
@@ -1238,7 +1190,7 @@ window.DEALS=[
 "reward": "1년 라이선스 30명",
 "end": "2026-12-15",
 "how": "11번가에서 신청하고, 선정되면 상품평만 쓰면 돼요.",
-"url": "https://conceptten10.github.io/",
+"url": "https://m.11st.co.kr/trials/products/9789420401?epgPrdSeqs=65423",
 "created": 1796825000085
 },
 {
@@ -1250,7 +1202,7 @@ window.DEALS=[
 "reward": "어댑터 1개 5명",
 "end": "2026-12-15",
 "how": "11번가에서 신청하고, 선정되면 상품평만 쓰면 돼요.",
-"url": "https://conceptten10.github.io/",
+"url": "https://m.11st.co.kr/trials/products/7432075208?epgPrdSeqs=65422",
 "created": 1796825000086
 },
 {
@@ -1262,7 +1214,7 @@ window.DEALS=[
 "reward": "1년 라이선스 30명",
 "end": "2026-12-15",
 "how": "11번가에서 신청하고, 선정되면 상품평만 쓰면 돼요.",
-"url": "https://conceptten10.github.io/",
+"url": "https://m.11st.co.kr/trials/products/9789437109?epgPrdSeqs=65424",
 "created": 1796825000087
 },
 {
@@ -1302,18 +1254,6 @@ window.DEALS=[
 "created": 1796825000090
 },
 {
-"id": "k092",
-"country": "KR",
-"cat": "contest",
-"title": "2026 안성 아트굿즈 공모전",
-"org": "경기도 안성시",
-"reward": "",
-"end": "2026-12-16",
-"how": "공모전 안내 페이지에서 접수해요.",
-"url": "https://thinkyou.co.kr/contest/68506/",
-"created": 1796825000092
-},
-{
 "id": "k093",
 "country": "KR",
 "cat": "contest",
@@ -1331,10 +1271,10 @@ window.DEALS=[
 "cat": "contest",
 "title": "칼로클립 AI 숏폼 공모전",
 "org": "숏만연구소",
-"reward": "",
+"reward": "총상금 170만원",
 "end": "2026-12-15",
-"how": "공모전 안내 페이지에서 접수해요.",
-"url": "https://thinkyou.co.kr/contest/68497/",
+"how": "12월 14일까지 참가 신청하고 12월 15일까지 AI 숏폼 작품을 제출해요.",
+"url": "https://www.instagram.com/p/DgE3QU7EjrC/?img_index=1",
 "created": 1796825000094
 },
 {
@@ -1391,10 +1331,10 @@ window.DEALS=[
 "cat": "contest",
 "title": "해양안전 마일리지앱 서비스 기획 공모전",
 "org": "해양수산부",
-"reward": "",
+"reward": "대상 200만원 1팀, 최우수 100만원 2팀, 우수 70만원 2팀, 장려 50만원 5팀",
 "end": "2026-12-15",
-"how": "공모전 안내 페이지에서 접수해요.",
-"url": "https://thinkyou.co.kr/contest/68486/",
+"how": "부산 지역 대학 재학생이 3명 이내의 팀으로 공식 참가 양식을 제출해요.",
+"url": "https://docs.google.com/forms/d/e/1FAIpQLSdH0WiNblrJTTlQ6GK6glqW05YFxTqYnTFaM-sfSsZLmRnSrw/viewform",
 "created": 1796825000101
 },
 {
@@ -1454,7 +1394,7 @@ window.DEALS=[
 "reward": "",
 "end": "2026-12-17",
 "how": "공모전 안내 페이지에서 접수해요.",
-"url": "https://thinkyou.co.kr/",
+"url": "https://www.ywcf.or.kr/notices/3542",
 "created": 1796825000108
 },
 {
@@ -1592,7 +1532,7 @@ window.DEALS=[
 "reward": "$300 Target gift card plus books",
 "end": "2026-12-15",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://bakerpublishinggroup.com/pages/seed-and-sparrow-sweepstakes-official-rules",
 "ko": {
 "title": "Baker Publishing Group 경품 추첨",
 "reward": "타깃 기프트카드 300달러와 도서",
@@ -1609,7 +1549,7 @@ window.DEALS=[
 "reward": "Weekly prizes and a trip for two to Super Bowl LXI",
 "end": "2026-12-15",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.joinmarriottbonvoy.com/superbowlsleepoversuite/EN",
 "ko": {
 "title": "Marriott International 경품 추첨",
 "reward": "슈퍼볼 2인 여행과 주간 경품",
@@ -1626,7 +1566,7 @@ window.DEALS=[
 "reward": "7-night stays in Monterey, CA, 4 winners",
 "end": "2026-12-15",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.montereyrentals.com/sweepstakes/entry",
 "ko": {
 "title": "MontereyRentals.com 경품 추첨",
 "reward": "몬터레이 7박 숙박 4명",
@@ -2832,13 +2772,13 @@ window.DEALS=[
 "org": "ダノンジャパン",
 "reward": "オイコス プロテインヨーグルト 1ケース 100名",
 "end": "2026-12-17",
-"how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149788",
+"how": "オイコス公式Xをフォローし、指定ハッシュタグを付けて受験の意気込みや応援メッセージを投稿。",
+"url": "https://www.danone.co.jp/news/20261203-2/",
 "ko": {
 "title": "다논 재팬 경품 이벤트",
 "org": "다논 재팬",
 "reward": "오이코스 프로틴 요거트 1케이스 100명",
-"how": "X에서 공식 계정을 팔로우하고 캠페인 글을 리포스트해요. 일본 거주자 대상이에요."
+"how": "오이코스 공식 X를 팔로우하고 지정 해시태그와 함께 수험 다짐이나 응원 글을 올려요."
 },
 "created": 1796825000195
 },
@@ -2905,7 +2845,7 @@ window.DEALS=[
 "reward": "うす焼サラダ 5名",
 "end": "2026-12-16",
 "how": "公式サイトの応募フォームから応募。 日本在住の方が対象。",
-"url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149783",
+"url": "https://www.mochikichi.co.jp/prize/entry/912",
 "ko": {
 "title": "모치키치 경품 이벤트",
 "org": "모치키치",
@@ -2959,7 +2899,7 @@ window.DEALS=[
 "reward": "Amazonギフトカード1,000円分 200名",
 "end": "2026-12-17",
 "how": "Instagramで公式アカウントをフォローし、投稿にいいね。 日本在住の方が対象。",
-"url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149779",
+"url": "https://www.instagram.com/p/DgoairAEh98/",
 "ko": {
 "title": "소니 네트워크 커뮤니케이션즈 경품 이벤트",
 "org": "소니 네트워크 커뮤니케이션즈",
@@ -2995,7 +2935,7 @@ window.DEALS=[
 "reward": "こども商品券5,000円分 5名",
 "end": "2026-12-16",
 "how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149791",
+"url": "https://toycard.co.jp/news/2026/1209_173.html",
 "ko": {
 "title": "토이카드 경품 이벤트",
 "org": "토이카드",
@@ -3067,7 +3007,7 @@ window.DEALS=[
 "reward": "キットカット ホリデイサンタ3点セット 3名",
 "end": "2026-12-17",
 "how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149774",
+"url": "https://news.mynavi.jp/article/20261208-5453388/",
 "ko": {
 "title": "마이나비 경품 이벤트",
 "org": "마이나비",
@@ -3579,24 +3519,6 @@ window.DEALS=[
 "how": "캠페인 페이지에서 엔트리해요. 일본 거주자 대상이에요."
 },
 "created": 1796825000240
-},
-{
-"id": "j048",
-"country": "JP",
-"cat": "event",
-"title": "UCC上島珈琲 プレゼントキャンペーン",
-"org": "UCC上島珈琲",
-"reward": "UCCラボ オリジナルコースター 1,000名",
-"end": "2026-12-16",
-"how": "キャンペーンページからエントリー。 日本在住の方が対象。",
-"url": "https://www.knshow.com/keyword/%E5%B9%B4%E6%9C%AB/",
-"ko": {
-"title": "UCC 우에시마 커피 경품 이벤트",
-"org": "UCC 우에시마 커피",
-"reward": "오리지널 코스터 1,000명",
-"how": "캠페인 페이지에서 엔트리해요. 일본 거주자 대상이에요."
-},
-"created": 1796825000242
 },
 {
 "id": "j051",
