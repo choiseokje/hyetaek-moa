@@ -4087,5 +4087,313 @@ window.DEALS=[
 "how": "호주 거주 만 18세 이상이면 공개 인스타그램 계정으로 공식 계정을 팔로우하고 당일 게시물에 좋아요를 눌러요. 질문에 댓글로 답하며 친구 한 명 이상을 태그해요. 매일 호주 동부 서머타임 오후 11시 59분에 마감해요."
 },
 "created": 1796867336491
+},
+{
+"id": "w20261210-01",
+"cat": "scholar",
+"country": "KR",
+"title": "2027학년도 1학기 국가장학금 Ⅰ유형 1차 신청",
+"org": "한국장학재단",
+"reward": "학자금 지원구간에 따라 국내 대학 등록금을 지원해요.",
+"who": "대한민국 국적의 지원 대상 국내 대학생으로 학자금 지원구간 라 이하·성적 등 해당 요건 충족",
+"how": "재단 홈페이지나 앱에서 본인 인증 후 1월 7일 18시까지 국가장학금을 통합 신청해요. 가구원 동의와 필요한 서류 제출은 1월 14일 18시까지예요.",
+"en": {
+"title": "National Scholarship Type I for spring 2027 – first application round",
+"how": "Authenticate through the KOSAF website or app and submit the integrated application by 18:00 KST on January 7. Complete household consent and any requested documents by 18:00 KST on January 14.",
+"who": "Korean nationals at eligible domestic universities who meet the applicable income and academic criteria.",
+"reward": "Tuition support based on household income."
+},
+"end": "2027-01-07",
+"url": "https://www.kosaf.go.kr/ko/scholar.do?pg=scholarship_submain01",
+"open": [
+"KR"
+],
+"mode": "online",
+"submit": [
+"form"
+],
+"apply_lang": "ko",
+"created": 1796909699228
+},
+{
+"id": "w20261210-02",
+"cat": "scholar",
+"country": "GL",
+"title": "Europubhealth+ Erasmus Mundus public health scholarship, 2027–2029",
+"org": "Europubhealth+ Consortium",
+"reward": "Participation fees and health and accident insurance are covered. Monthly support is up to €1,400.",
+"who": "Graduates of any discipline with a bachelor's degree or equivalent and the language qualifications for their selected pathway.",
+"how": "Choose a study track and upload an English application with degree records, language proof and the required supporting documents. The scholarship campaign closes January 8 at 13:00 CET.",
+"ko": {
+"title": "유럽 공동 보건학 석사 Europubhealth+ 장학금",
+"reward": "참가비 전액과 건강·상해보험, 월 최대 1,400유로(약 201만 원)를 지원해요.",
+"how": "유럽 현지에서 공부할 과정을 선택하고 영어 신청서와 학위·언어 증빙 등을 제출해요. 한국 시각 1월 8일 21시 마감이며, 숙박·항공권은 별도 제공 항목에 포함되지 않아요.",
+"who": "전공에 관계없이 학사 또는 동등학위 소지자. 선택 과정별 언어 요건 충족"
+},
+"end": "2027-01-08",
+"url": "https://www.emundus.izp.cm-uj.krakow.pl/campagne-info?cid=25&view=programme",
+"open": [
+"*"
+],
+"mode": "onsite",
+"submit": [
+"form",
+"writing"
+],
+"apply_lang": "en",
+"created": 1796909699229
+},
+{
+"id": "w20261210-03",
+"cat": "scholar",
+"country": "AT",
+"title": "ISTA funded PhD admission for September 2027",
+"org": "Institute of Science and Technology Austria",
+"reward": "Paid PhD employment, social insurance and tuition-free study.",
+"who": "Applicants worldwide with a relevant bachelor's or master's degree by the program start.",
+"how": "Use the desktop application portal to upload a CV, research statement, degree records and responses about your research interests. Name three referees; applications close at 15:00 CET on January 8.",
+"ko": {
+"title": "오스트리아 ISTA 2027년 자연과학·컴퓨터과학 박사과정",
+"reward": "등록금 없이 공부하며 연구원 급여와 사회보험을 받아요.",
+"how": "PC로 이력서·지원동기·성적표와 연구 관련 답변을 제출하고 추천인 3명을 등록해요. 한국 시각 1월 8일 23시 마감이며, 오스트리아 현지 기숙사는 수요에 따라 배정돼요.",
+"who": "입학일까지 자연과학·수학·컴퓨터과학 등 관련 분야 학사 또는 석사를 마칠 지원자"
+},
+"end": "2027-01-08",
+"url": "https://phd.ista.ac.at/phd-application-admission/",
+"open": [
+"*"
+],
+"mode": "onsite",
+"submit": [
+"form",
+"writing"
+],
+"apply_lang": "en",
+"created": 1796909699230
+},
+{
+"id": "w20261210-04",
+"cat": "exchange",
+"country": "EE",
+"title": "Tallinn University artistic research residency in Narva, May–June 2027",
+"org": "Narva Art Residency and Tallinn University",
+"reward": "One artist receives a €1,500 grant, a production budget up to €1,000, travel reimbursement up to €500, housing and workspace.",
+"who": "Artists worldwide practising community-based or participatory art who can live in Narva from May 1 to June 30.",
+"how": "Submit the English form with a PDF portfolio link, artist website and CV link (four pages maximum). Deadline: December 28 at 23:59 Estonian time.",
+"ko": {
+"title": "에스토니아 나르바 지역참여 예술 연구 레지던시",
+"reward": "1명에게 창작비 1,500유로(약 215만 원), 제작비 최대 1,000유로(약 144만 원), 여비 최대 500유로(약 72만 원)와 숙소·작업실을 지원해요.",
+"how": "영문 신청 양식에 포트폴리오 PDF·작가 웹사이트·4쪽 이내 이력서 링크를 넣어요. 2027년 5~6월 나르바에서 활동하며, 숙소와 일부 여비를 지원해요. 한국 시각 12월 29일 06시 59분 마감이에요.",
+"who": "2027년 5월 1일~6월 30일 나르바에 체류하며 지역주민 참여형 작업을 할 수 있는 예술가"
+},
+"end": "2026-12-29",
+"url": "https://www.nart.ee/en/open-call-tallinn-university-artistic-research-fellowship-at-nart/",
+"open": [
+"*"
+],
+"mode": "onsite",
+"submit": [
+"form",
+"design"
+],
+"apply_lang": "en",
+"created": 1796909699231
+},
+{
+"id": "w20261210-05",
+"cat": "edu",
+"country": "GB",
+"title": "Introduction to bookkeeping and accounting",
+"org": "The Open University",
+"reward": "Free OpenLearn statement of participation",
+"how": "Enrol with a free account and practise ledger entries, trial balances and financial statements in an eight-hour course.",
+"end": "",
+"url": "https://www.open.edu/openlearn/money-business/introduction-bookkeeping-and-accounting/",
+"open": [
+"*"
+],
+"submit": [
+"form"
+],
+"apply_lang": "en",
+"mode": "online",
+"who": "Worldwide; age 13+ for the free learner account",
+"ko": {
+"title": "복식부기와 회계 입문",
+"org": "영국 오픈대학교",
+"reward": "무료 학습 참여 확인서",
+"how": "무료 계정으로 등록하고 8시간 분량의 예제로 거래 기록, 시산표와 재무제표 작성을 연습해요. 과정을 마치면 참여 확인서를 받을 수 있어요.",
+"who": "전 세계 학습자. 수강 계정은 만 13세부터 만들 수 있어요."
+},
+"created": 1796909699237
+},
+{
+"id": "w20261210-06",
+"cat": "edu",
+"country": "GB",
+"title": "Essay and report writing skills",
+"org": "The Open University",
+"reward": "Free OpenLearn statement of participation",
+"how": "Use a free OpenLearn account to enrol, then work through 15 hours of planning, drafting and editing academic assignments.",
+"end": "",
+"url": "https://www.open.edu/openlearn/education-development/essay-and-report-writing-skills",
+"open": [
+"*"
+],
+"submit": [
+"form"
+],
+"apply_lang": "en",
+"mode": "online",
+"who": "Worldwide; age 13+ for the free learner account",
+"ko": {
+"title": "영어 에세이와 보고서 쓰기",
+"org": "영국 오픈대학교",
+"reward": "무료 학습 참여 확인서",
+"how": "무료 계정으로 등록해 영어 과제의 질문을 분석하고, 15시간 동안 글의 개요·초안·수정 과정을 연습해요. 수료하면 참여 확인서를 받아요.",
+"who": "전 세계 학습자. 수강 계정은 만 13세부터 만들 수 있어요."
+},
+"created": 1796909699238
+},
+{
+"id": "w20261210-07",
+"cat": "edu",
+"country": "GB",
+"title": "Succeeding in postgraduate study",
+"org": "The Open University",
+"reward": "Free digital badge and statement of participation",
+"how": "Create a free account and study eight sessions on research literacy, critical thinking and academic writing. Complete the course and pass the quizzes to earn the badge.",
+"end": "",
+"url": "https://www.open.edu/openlearn/education-development/succeeding-postgraduate-study/content-section-overview",
+"open": [
+"*"
+],
+"submit": [
+"form"
+],
+"apply_lang": "en",
+"mode": "online",
+"who": "Worldwide; age 13+ for the free learner account",
+"ko": {
+"title": "영국 석사과정 준비와 학술 학습법",
+"org": "영국 오픈대학교",
+"reward": "무료 디지털 배지와 학습 참여 확인서",
+"how": "무료 계정으로 등록해 정보 검색, 비판적 사고와 학술 글쓰기 등 8개 세션을 학습해요. 24시간 분량의 과정과 퀴즈를 통과하면 배지를 받아요.",
+"who": "전 세계 학습자. 수강 계정은 만 13세부터 만들 수 있어요."
+},
+"created": 1796909699239
+},
+{
+"id": "w20261210-08",
+"cat": "edu",
+"country": "GB",
+"title": "Getting started with German 2",
+"org": "The Open University",
+"reward": "Free OpenLearn statement of participation",
+"how": "Enrol in the English-language course and practise describing foods, drinks and personal preferences in German over six hours.",
+"end": "",
+"url": "https://www.open.edu/openlearn/languages/getting-started-german-2/content-section-overview",
+"open": [
+"*"
+],
+"submit": [
+"form"
+],
+"apply_lang": "en",
+"mode": "online",
+"who": "Worldwide; age 13+ for the free learner account",
+"ko": {
+"title": "독일어 입문 2 · 음식과 일상 대화",
+"org": "영국 오픈대학교",
+"reward": "무료 학습 참여 확인서",
+"how": "영어로 진행되는 독일어 입문 과정이에요. 무료 계정으로 6시간 분량의 음식·음료 어휘와 좋아하는 것을 말하는 표현을 학습하면 참여 확인서를 받아요.",
+"who": "전 세계 학습자. 수강 계정은 만 13세부터 만들 수 있어요."
+},
+"created": 1796909699241
+},
+{
+"id": "w20261210-09",
+"cat": "edu",
+"country": "US",
+"title": "CS50’s Introduction to Programming with Python",
+"org": "Harvard University",
+"reward": "Free CS50 Certificate for passing every required assignment and the final project",
+"how": "Follow the ten units on Harvard's course site, create an edX account for submissions and use GitHub for the gradebook. Score at least 70% on every required problem and final project, and claim the free CS50 certificate before June 30, 2027, 23:59 UTC.",
+"end": "2027-07-01",
+"url": "https://cs50.harvard.edu/python/",
+"open": [
+"KR"
+],
+"submit": [
+"code"
+],
+"apply_lang": "en",
+"mode": "online",
+"who": "Learners with or without programming experience",
+"ko": {
+"title": "하버드 CS50 파이썬 프로그래밍 입문",
+"org": "하버드대학교",
+"reward": "모든 필수 과제와 최종 프로젝트 통과 시 CS50 무료 수료증",
+"how": "10개 단원을 원하는 속도로 공부하고 edX·GitHub 계정으로 실습 과제와 프로젝트를 제출해요. 2027년 7월 1일 08시 59분(한국 시각)까지 모든 과제를 내고 각각 70% 이상을 받으면 CS50 무료 수료증을 받을 수 있어요.",
+"who": "프로그래밍 경험이 있거나 없는 학습자"
+},
+"created": 1796909699242
+},
+{
+"id": "w20261210-10",
+"country": "IN",
+"cat": "hackathon",
+"title": "NeuraViz AI Challenge 2026–27",
+"org": "NeuraViz Technologies",
+"who": "Individuals aged 18 or older worldwide, in any profession.",
+"reward": "First prize INR 50,000, with seven further prizes.",
+"how": "Register by email and submit an idea for solving a real problem using AI. Shortlisted entrants submit a proposal and finalists a demonstration. Winners may be invited to an in-person interview.",
+"end": "2027-02-01",
+"url": "https://neuraviz.com/aichallenge2026/register",
+"open": [
+"*"
+],
+"mode": "online",
+"submit": [
+"idea"
+],
+"apply_lang": "en",
+"ko": {
+"title": "뉴라비즈 AI 아이디어 챌린지",
+"org": "뉴라비즈 테크놀로지스",
+"who": "국적·전공과 관계없이 전 세계 만 18세 이상 개인",
+"reward": "1등 5만 인도 루피(약 71만 원) 외 7명에게 상금을 지급해요.",
+"how": "이메일로 등록하고 한국 시각 2월 1일 03시 29분까지 AI로 해결할 문제와 아이디어를 제출해요. 선정 단계에 따라 상세 제안과 시연을 진행하며, 수상자는 대면 인터뷰에 초청될 수 있어요."
+},
+"created": 1796909699244
+},
+{
+"id": "w20261210-11",
+"country": "KR",
+"cat": "job",
+"title": "헨켈코리아 2027년 상반기 서울 접착기술 연구개발 인턴십",
+"org": "헨켈코리아 접착제사업부",
+"who": "화학·화학공학·신소재 등 관련 전공 3학년 이상 재학생·휴학생 또는 졸업(예정)자",
+"reward": "2027년 2월 22일~8월 31일 서울 가산에서 접착제 응용기술 또는 제품개발 실무를 경험해요.",
+"how": "12월 22일까지 공식 공고의 지원 버튼에서 국문 이력서와 자기소개서를 제출해요. 첫 장 오른쪽 위에 희망 직무를 3지망까지 적으며, 서류 심사 뒤 면접이 있어요. 교통비·숙박 지원은 공고에 안내되지 않았어요.",
+"end": "2026-12-22",
+"url": "https://www.henkel.com/careers/find-your-job-apply/2283464-2283464",
+"open": [
+"KR"
+],
+"mode": "onsite",
+"submit": [
+"writing",
+"form"
+],
+"apply_lang": "ko",
+"en": {
+"title": "Henkel Korea Adhesive Technologies R&D internship in Seoul",
+"org": "Henkel Korea",
+"reward": "Six months of application engineering or product development experience in Seoul.",
+"who": "Third-year or higher students and graduates in chemistry, chemical engineering, materials or a related field.",
+"how": "Apply by 22 December with a Korean CV and personal statement. List up to three roles in the upper right corner of the first page."
+},
+"created": 1796909699245
 }
 ];
