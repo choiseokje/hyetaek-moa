@@ -440,23 +440,6 @@ window.DEALS=[
 "created": 1796813000031
 },
 {
-"id": "g12",
-"country": "AU",
-"cat": "event",
-"title": "Win a $25k Woolies Christmas Giveaway",
-"org": "Today Show",
-"reward": "A$25,000 prize pool",
-"end": "2026-12-10",
-"how": "Free to enter, no purchase necessary. Open to Australian residents.",
-"url": "https://www.competitions.com.au/win-25k-woolies-christmas-giveaway/77095/",
-"ko": {
-"title": "울워스 크리스마스 2만5천 호주달러 경품",
-"reward": "총 25,000 호주달러",
-"how": "무료 응모, 구매 불필요. 호주 거주자 대상이에요."
-},
-"created": 1796813000032
-},
-{
 "id": "g13",
 "country": "AU",
 "cat": "event",
@@ -830,7 +813,7 @@ window.DEALS=[
 "reward": "모바일 상품권 40명",
 "end": "2026-12-12",
 "how": "국민 심사에 참여해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://modu.go.kr/fron/jdgmn/jdgmnView.do?date_range=&menu_id=&miv_pageNo=&orderBy=&qustnr_bgnde=&qustnr_endde=&qustnr_id=2f5ed62c0241417bb772133a05580cb1&searchQustnrSttusCode=&search_code=&search_orgNm=&search_sj_cn=&search_txt=",
 "created": 1796825000047
 },
 {
@@ -1022,7 +1005,7 @@ window.DEALS=[
 "reward": "네이버페이 1만원권 10명",
 "end": "2026-12-11",
 "how": "영상을 보고 소감 댓글을 남겨요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://www.youtube.com/watch?v=Vp8AM8TC8bw",
 "created": 1796825000079
 },
 {
@@ -1034,7 +1017,7 @@ window.DEALS=[
 "reward": "투썸플레이스 1만원권 50명",
 "end": "2026-12-11",
 "how": "영상을 보고 댓글을 남겨요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://www.youtube.com/post/UgkxH7PzlZctVh13NZein3wsjyZdGv6qCLTb",
 "created": 1796825000080
 },
 {
@@ -1046,7 +1029,7 @@ window.DEALS=[
 "reward": "카카오톡 선물하기 1만원권 30명",
 "end": "2026-12-11",
 "how": "유튜브 구독 후 댓글을 남겨요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://www.youtube.com/post/UgkxIQabVct5h5uSr8gdb3WsM4rZjRGLCVh3",
 "created": 1796825000081
 },
 {
@@ -1226,7 +1209,7 @@ window.DEALS=[
 "reward": "",
 "end": "2026-12-11",
 "how": "포스터 또는 숏폼으로 응모해요.",
-"url": "https://thinkyou.co.kr/contest/68038/",
+"url": "https://minwon.chungnam.go.kr/citynet/jsp/sap/SAPGosiBizProcess.do?command=searchDetail&flag=gosiGL&gosiGbn=A&sido=&sno=54505&svp=Y",
 "created": 1796825000103
 },
 {
@@ -1298,7 +1281,7 @@ window.DEALS=[
 "reward": "32 bundles of 6 books",
 "end": "2026-12-11",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://bakerpublishinggroup.com/pages/havens-first-chapter-sweepstakes-official-rules",
 "ko": {
 "title": "Baker Publishing Group 경품 추첨",
 "reward": "도서 6권 묶음 32명",
@@ -1314,12 +1297,12 @@ window.DEALS=[
 "org": "MAMMA MIA! the musical",
 "reward": "Daily MAMMA MIA! bundle draws",
 "end": "2026-12-12",
-"how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"how": "Enter the daily prize draws online by 11:59 p.m. GMT on December 12. Open to ages 18 and over where permitted by local law.",
+"url": "https://mamma-mia.com/promotions/mamma-mia-12-days-of-christmas-prize-draw-2026-terms-conditions",
 "ko": {
 "title": "MAMMA MIA! the musical 경품 추첨",
 "reward": "맘마미아 굿즈 묶음 매일 추첨",
-"how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
+"how": "만 18세 이상이며 거주지에서 참여가 허용되면 온라인으로 원하는 추첨일을 골라요. 12월 12일 23시 59분 GMT까지예요."
 },
 "created": 1796825000112
 },
@@ -1329,13 +1312,13 @@ window.DEALS=[
 "cat": "event",
 "title": "Groupon Drift Into Sweepstakes",
 "org": "Groupon",
-"reward": "Trip for 4 to Universal Studios Hollywood ($4,450)",
+"reward": "4-person Universal Studios Hollywood trip ($4,450), plus separate $300 and $150 Groupon credits",
 "end": "2026-12-13",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.groupon.com/sweepstakes/universal-studios-2026/rules",
 "ko": {
 "title": "Groupon 경품 추첨",
-"reward": "유니버설 스튜디오 할리우드 4인 여행",
+"reward": "대상 유니버설 스튜디오 할리우드 4인 여행(4,450달러 상당), 2·3등 그루폰 크레딧 300·150달러",
 "how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
 },
 "created": 1796825000113
@@ -2502,13 +2485,13 @@ window.DEALS=[
 "cat": "event",
 "title": "Masterbuilt Christmas Sweepstakes",
 "org": "Masterbuilt",
-"reward": "Gravity XT digital grill ($1,799)",
+"reward": "Gravity Series XT digital charcoal grill and smoker ($1,799.99)",
 "end": "2026-12-12",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://www.sweepstakesradar.com/listing/masterbuilt-christmas-sweepstakes-win-gravity-xt-digital-grill",
+"url": "https://www.masterbuilt.com/pages/masterbuilt-gravity-xt-giveaway",
 "ko": {
 "title": "Masterbuilt 경품 추첨",
-"reward": "디지털 그릴",
+"reward": "그라비티 시리즈 XT 디지털 숯불 그릴 겸 훈연기(1,799.99달러 상당)",
 "how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
 },
 "created": 1796825000186
@@ -2553,13 +2536,13 @@ window.DEALS=[
 "cat": "event",
 "title": "James Avery Christmas Giveaway",
 "org": "James Avery",
-"reward": "$1,954 gift card plus jewelry and handbags",
+"reward": "Daily prizes include jewelry, handbags and a $1,954 James Avery gift card on the final day",
 "end": "2026-12-13",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://online-sweepstakes.com/best-sweepstakes-to-enter/",
+"url": "https://www.jamesavery.com/giveaways/giveaway-rules.html",
 "ko": {
 "title": "James Avery 경품 추첨",
-"reward": "기프트카드 1,954달러와 주얼리",
+"reward": "일자별 주얼리·핸드백 등, 마지막 날 제임스 에이버리 기프트카드 1,954달러",
 "how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
 },
 "created": 1796825000190
@@ -2634,24 +2617,6 @@ window.DEALS=[
 "created": 1796825000195
 },
 {
-"id": "j002",
-"country": "JP",
-"cat": "event",
-"title": "ノーベル製菓 プレゼントキャンペーン",
-"org": "ノーベル製菓",
-"reward": "シンサワーズ グレープ味＆キーホルダー 20名",
-"end": "2026-12-13",
-"how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149787",
-"ko": {
-"title": "노벨제과 경품 이벤트",
-"org": "노벨제과",
-"reward": "신사워즈 포도맛과 키홀더 20명",
-"how": "X에서 공식 계정을 팔로우하고 캠페인 글을 리포스트해요. 일본 거주자 대상이에요."
-},
-"created": 1796825000196
-},
-{
 "id": "j003",
 "country": "JP",
 "cat": "event",
@@ -2659,13 +2624,13 @@ window.DEALS=[
 "org": "ケアンズ観光局",
 "reward": "クリスマスオーナメント 10名",
 "end": "2026-12-13",
-"how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149786",
+"how": "公式Xをフォローし、キャンペーン投稿を引用リポスト。",
+"url": "https://x.com/Cairns_JP/status/2130135284260179971",
 "ko": {
 "title": "케언스 관광국 경품 이벤트",
 "org": "케언스 관광국",
 "reward": "크리스마스 오너먼트 10명",
-"how": "X에서 공식 계정을 팔로우하고 캠페인 글을 리포스트해요. 일본 거주자 대상이에요."
+"how": "케언스관광국 공식 X를 팔로우하고 이벤트 글을 인용 리포스트해요."
 },
 "created": 1796825000197
 },
@@ -2768,7 +2733,7 @@ window.DEALS=[
 "reward": "2027年卓上カレンダーとマグネット 30名",
 "end": "2026-12-13",
 "how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149793",
+"url": "https://shinjuku-saboten.com/campaign/calendar-sns-2027/",
 "ko": {
 "title": "돈가스 신주쿠 사보텐 경품 이벤트",
 "org": "돈가스 신주쿠 사보텐",
@@ -2840,7 +2805,7 @@ window.DEALS=[
 "reward": "えらべるPay 500円分 50名",
 "end": "2026-12-13",
 "how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149776",
+"url": "https://bandainamco-am.co.jp/others/gashapon-bandai-officialshop/topics/20261204_cp.html",
 "ko": {
 "title": "반다이남코 어뮤즈먼트 경품 이벤트",
 "org": "반다이남코 어뮤즈먼트",
@@ -2894,7 +2859,7 @@ window.DEALS=[
 "reward": "オリジナル毛布 10名",
 "end": "2026-12-13",
 "how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149771",
+"url": "https://x.com/essel_sweets/status/2130105078434394219",
 "ko": {
 "title": "메이지 경품 이벤트",
 "org": "메이지",
@@ -3055,13 +3020,13 @@ window.DEALS=[
 "org": "嘉福堂キッチン",
 "reward": "はこだて雪んこ 特別フレーバーセット 5名",
 "end": "2026-12-12",
-"how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://kenshou.club/archives/987115",
+"how": "公式Xをフォローし、投稿をリポストしてコメント。",
+"url": "https://x.com/hakodateyukinko/status/2126489599166091354",
 "ko": {
 "title": "가후쿠도 키친 경품 이벤트",
 "org": "가후쿠도 키친",
 "reward": "하코다테 유킨코 세트 5명",
-"how": "X에서 공식 계정을 팔로우하고 캠페인 글을 리포스트해요. 일본 거주자 대상이에요."
+"how": "공식 X를 팔로우한 뒤 이벤트 글을 리포스트하고 댓글을 남겨요."
 },
 "created": 1796825000222
 },
@@ -3091,13 +3056,13 @@ window.DEALS=[
 "org": "ヨドバシカメラ ゴルフ専門",
 "reward": "ゴルフボール4個入 5名",
 "end": "2026-12-12",
-"how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://kenshou.club/archives/987100",
+"how": "公式Xをフォローして対象投稿をリポストし、使ってみたいカラーを返信。",
+"url": "https://x.com/yodobashi_golf/status/2129435119077515407",
 "ko": {
 "title": "요도바시 골프 경품 이벤트",
 "org": "요도바시 골프",
 "reward": "골프공 4개입 5명",
-"how": "X에서 공식 계정을 팔로우하고 캠페인 글을 리포스트해요. 일본 거주자 대상이에요."
+"how": "공식 X를 팔로우하고 행사 글을 리포스트한 뒤 사용해 보고 싶은 색상을 답글로 남겨요."
 },
 "created": 1796825000224
 },
@@ -3108,14 +3073,14 @@ window.DEALS=[
 "title": "カルビー プレゼントキャンペーン",
 "org": "カルビー",
 "reward": "じゃがりこ20ケース 50名",
-"end": "2026-12-13",
-"how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://yura2kensyou.com/",
+"end": "2026-12-10",
+"how": "公式Xをフォローし、この投稿を12月10日16:59（日本時間）までにリポスト。",
+"url": "https://x.com/calbee_PR/status/2130573548393828781",
 "ko": {
 "title": "가루비 경품 이벤트",
 "org": "가루비",
 "reward": "자가리코 20케이스 50명",
-"how": "X에서 공식 계정을 팔로우하고 캠페인 글을 리포스트해요. 일본 거주자 대상이에요."
+"how": "가루비 공식 X를 팔로우하고 12월 10일 오후 4시 59분(일본시간)까지 이 글을 리포스트해요."
 },
 "created": 1796825000225
 },
@@ -3128,7 +3093,7 @@ window.DEALS=[
 "reward": "新商品詰め合わせ 5名",
 "end": "2026-12-13",
 "how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://yura2kensyou.com/",
+"url": "https://x.com/oyatsupanda/status/2129771560131232134",
 "ko": {
 "title": "야가이 경품 이벤트",
 "org": "야가이",
@@ -3136,24 +3101,6 @@ window.DEALS=[
 "how": "X에서 공식 계정을 팔로우하고 캠페인 글을 리포스트해요. 일본 거주자 대상이에요."
 },
 "created": 1796825000226
-},
-{
-"id": "j033",
-"country": "JP",
-"cat": "event",
-"title": "有楽製菓 プレゼントキャンペーン",
-"org": "有楽製菓",
-"reward": "ブラックサンダー三ツ星ショコラほか 30名",
-"end": "2026-12-13",
-"how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://yura2kensyou.com/",
-"ko": {
-"title": "유라쿠제과 경품 이벤트",
-"org": "유라쿠제과",
-"reward": "블랙썬더 쇼콜라 등 30명",
-"how": "X에서 공식 계정을 팔로우하고 캠페인 글을 리포스트해요. 일본 거주자 대상이에요."
-},
-"created": 1796825000227
 },
 {
 "id": "j034",
@@ -3380,7 +3327,7 @@ window.DEALS=[
 "reward": "QUOカード3,000円分 30名",
 "end": "2026-12-13",
 "how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://www.knshow.com/keyword/X%E3%83%95%E3%82%A9%E3%83%AD%E3%83%BC%E3%83%AA%E3%83%9D%E3%82%B9%E3%83%88/",
+"url": "https://x.com/hachifoods/status/2121437977029337269",
 "ko": {
 "title": "하치식품 경품 이벤트",
 "org": "하치식품",
@@ -3877,10 +3824,10 @@ window.DEALS=[
 "cat": "event",
 "title": "LH 초성퀴즈 EVENT",
 "org": "LH 한국토지주택공사",
-"reward": "네이버페이 포인트 5천 원권",
+"reward": "네이버페이 포인트 5천원권 30명",
 "end": "2026-12-13",
 "how": "안내 페이지에서 초성퀴즈를 풀고 응모해요.",
-"url": "https://thinkyou.co.kr/eventOp/?mode=view&idx=7803",
+"url": "https://www.instagram.com/with_lh_official/p/DggeXP7D3Q0/",
 "en": {
 "title": "LH initial-consonant quiz event",
 "org": "Korea Land and Housing Corporation (LH)",
