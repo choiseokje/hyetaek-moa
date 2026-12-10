@@ -1,5 +1,5 @@
 // 혜택모아 데이터. 이 파일만 바꾸면 목록이 갱신돼요.
-window.DEALS_UPDATED="2026-12-09";
+window.DEALS_UPDATED="2026-12-10";
 window.DEALS=[
 {
 "id": "s01",
@@ -4412,5 +4412,451 @@ window.DEALS=[
 "how": "기간 중 회원 계정당 하루 한 번 무료로 추첨할 수 있어요."
 },
 "created": 1796827200004
+},
+{
+"id": "a20261210-01",
+"country": "US",
+"cat": "event",
+"title": "Coca-Cola 2026 Holiday Instant Win Game and Sweepstakes",
+"org": "The Coca-Cola Company",
+"reward": "Grand prize: 5-day trip for two to Fairbanks, Alaska (ARV $4,650); instant prizes include Coke Store prepaid cards, Disney Store gift cards and AMC tickets",
+"end": "2027-01-03",
+"how": "Log in or create a free Coca-Cola account on the promotion site and spin the wheel once a day. No purchase necessary; residents of the 50 US states and DC aged 13+ (minors need parental permission).",
+"url": "https://www.coca-cola.com/us/en/legal/coca-cola-holiday-sweepstakes",
+"ko": {
+"title": "코카콜라 2026 홀리데이 즉석 당첨 게임 & 경품 추첨",
+"org": "코카콜라 컴퍼니",
+"reward": "1등: 알래스카 페어뱅크스 2인 5일 여행(약 4,650달러 상당), 즉석 경품: Coke Store 선불카드, 디즈니 스토어 기프트카드, AMC 영화 티켓 등",
+"how": "프로모션 사이트에서 무료 코카콜라 계정으로 로그인하고 하루 한 번 룰렛을 돌려요. 구매는 필요 없고, 미국 50개 주와 DC에 사는 13세 이상만 참여할 수 있어요(미성년자는 보호자 동의 필요)."
+},
+"created": 1796856722696
+},
+{
+"id": "a20261210-02",
+"country": "US",
+"cat": "event",
+"title": "Middle Wonderland Sweepstakes",
+"org": "Illinois Office of Tourism",
+"reward": "Grand prize: $1,800 Expedia travel voucher for an Illinois hotel plus an ornament kit; 100 second prizes of an Illinois ornament kit",
+"end": "2026-12-21",
+"how": "Fill in the registration form on the Enjoy Illinois site (one entry per person). No purchase necessary; US residents aged 18+, excluding Florida and New York.",
+"url": "https://www.enjoyillinois.com/middle-wonderland/",
+"ko": {
+"title": "일리노이 관광청 '미들 원더랜드' 경품 추첨",
+"org": "일리노이주 관광청",
+"reward": "1등: 일리노이 호텔용 Expedia 여행 바우처 1,800달러와 오너먼트 키트, 2등 100명: 일리노이 수공예 오너먼트 키트",
+"how": "Enjoy Illinois 사이트의 응모 양식을 작성해요(1인 1회). 구매는 필요 없고, 플로리다·뉴욕을 뺀 미국 거주 18세 이상만 참여할 수 있어요."
+},
+"created": 1796856722697
+},
+{
+"id": "a20261210-03",
+"country": "US",
+"cat": "free",
+"title": "Free pet photos with Santa at PetSmart",
+"org": "PetSmart",
+"reward": "Free photo of your pet with Santa",
+"end": "2026-12-13",
+"how": "Bring your phone and an eligible pet to a PetSmart store between 2 and 5 p.m. on December 12–13. You can RSVP through Treats Rewards for a reminder.",
+"url": "https://www.petsmart.com/learning-center/pet-care/petsmart-photos-with-santa",
+"ko": {
+"title": "펫스마트 반려동물 산타 사진 무료 촬영",
+"org": "펫스마트",
+"reward": "반려동물과 산타의 기념사진 무료 촬영",
+"how": "12월 12~13일 오후 2~5시에 휴대폰과 반려동물을 데리고 PetSmart 매장에 가요. Treats Rewards에서 미리 참석 신청을 하면 알림을 받을 수 있어요."
+},
+"created": 1796856722698
+},
+{
+"id": "a20261210-04",
+"country": "US",
+"cat": "free",
+"title": "Christmas Plus Holiday Movie Calendar: a free movie every day",
+"org": "Christmas Plus",
+"reward": "One free holiday movie a day",
+"end": "2026-12-25",
+"how": "Open the day's advent calendar door in the Christmas Plus app. No signup or subscription needed.",
+"url": "https://christmasplus.tv/adventcalendar",
+"ko": {
+"title": "크리스마스 플러스 홀리데이 무비 캘린더: 매일 영화 한 편 무료",
+"reward": "매일 홀리데이 영화 한 편 무료 시청",
+"how": "Christmas Plus 앱에서 그날의 어드벤트 캘린더 칸을 열어요. 가입이나 구독은 필요 없어요."
+},
+"created": 1796856722699
+},
+{
+"id": "a20261210-05",
+"country": "GB",
+"cat": "event",
+"title": "Win 1 of 500 Which? Full Access subscriptions",
+"org": "Bosch Home (bosch-home.co.uk)",
+"reward": "One of 500 Which? Full Access subscriptions",
+"end": "2026-12-17",
+"how": "Enter your name and email on the Bosch Home competition page before 23:59 on the closing date.",
+"url": "https://www.competitions-time.co.uk/multiple-winners",
+"ko": {
+"title": "Which? 풀 액세스 구독권 500명 추첨",
+"org": "보쉬 홈 (bosch-home.co.uk)",
+"reward": "Which? 풀 액세스 구독권(500명)",
+"how": "마감일 23시 59분 전에 Bosch Home 응모 페이지에 이름과 이메일을 적어 내요."
+},
+"created": 1796856722700
+},
+{
+"id": "a20261210-06",
+"country": "GB",
+"cat": "event",
+"title": "Win a one-night stay for two at a boutique B&B or hotel",
+"org": "Asda",
+"reward": "Five weekend escapes: one night for two at a boutique B&B or hotel with breakfast, plus one activity for two",
+"end": "2026-12-29",
+"how": "Enter your name, email, postal address and date of birth on the Asda competition page.",
+"url": "https://www.competitions-time.co.uk/multiple-winners",
+"ko": {
+"title": "부티크 B&B·호텔 2인 1박 숙박권 추첨",
+"org": "아스다",
+"reward": "주말 여행 5명: 부티크 B&B 또는 호텔 2인 1박(조식 포함)과 2인 액티비티 1회",
+"how": "Asda 응모 페이지에 이름, 이메일, 주소, 생년월일을 적어 내요."
+},
+"created": 1796856722701
+},
+{
+"id": "a20261210-07",
+"country": "GB",
+"cat": "event",
+"title": "Win 1 of 10 £100 National Book Tokens gift cards",
+"org": "National Book Tokens",
+"reward": "Ten gift cards worth £100/€120 each",
+"end": "2027-01-03",
+"how": "Answer the question and enter your email on the National Book Tokens competition page.",
+"url": "https://www.competitions-time.co.uk/multiple-winners",
+"ko": {
+"title": "내셔널 북 토큰 100파운드 기프트카드 10명 추첨",
+"org": "내셔널 북 토큰",
+"reward": "100파운드(120유로) 기프트카드 10명",
+"how": "National Book Tokens 응모 페이지에서 문제에 답하고 이메일을 적어 내요."
+},
+"created": 1796856722702
+},
+{
+"id": "a20261210-08",
+"country": "GB",
+"cat": "event",
+"title": "Win 1 of 10 premium bean-to-cup coffee machines",
+"org": "Union (unionroasted.com)",
+"reward": "10 bean-to-cup machines worth £749.99 each",
+"end": "2027-01-31",
+"how": "Answer the question and enter your name and email on the Union competition page.",
+"url": "https://www.competitions-time.co.uk/multiple-winners",
+"ko": {
+"title": "프리미엄 전자동 커피머신 10명 추첨",
+"org": "유니언 (unionroasted.com)",
+"reward": "전자동 커피머신 10대(각 749.99파운드 상당)",
+"how": "Union 응모 페이지에서 문제에 답하고 이름과 이메일을 적어 내요."
+},
+"created": 1796856722703
+},
+{
+"id": "a20261210-09",
+"country": "JP",
+"cat": "event",
+"title": "Healthy Co-op Present Campaign 2026 (ヘルシーコープ プレゼントキャンペーン2026)",
+"org": "Japanese Consumers' Co-operative Union (日本生活協同組合連合会)",
+"reward": "Assorted CO·OP products for 200 winners",
+"end": "2026-12-20",
+"how": "Answer the quiz in the entry form on the campaign site. No member registration needed.",
+"url": "https://goods.jccu.coop/cp/hccp2026/",
+"ko": {
+"title": "헬시 코프 선물 캠페인 2026",
+"org": "일본생활협동조합연합회",
+"reward": "코프 상품 세트(추첨 200명)",
+"how": "캠페인 사이트의 응모 양식에서 퀴즈에 답해 응모해요. 회원 가입은 필요 없어요."
+},
+"created": 1796856722704
+},
+{
+"id": "a20261210-10",
+"country": "JP",
+"cat": "event",
+"title": "Cemedine C 88th Anniversary Campaign (セメダインC 米寿記念キャンペーン)",
+"org": "Cemedine (セメダイン株式会社)",
+"reward": "Limited not-for-sale anniversary set for 500 winners; Cemedine C with a pure gold cap for 1 winner",
+"end": "2027-01-18",
+"how": "Apply through the entry form on the campaign page. No member registration needed.",
+"url": "https://www.cemedine.co.jp/special/corp/campaign/c88.html",
+"ko": {
+"title": "세메다인C 88주년 기념 캠페인",
+"org": "세메다인",
+"reward": "88주년 기념 세트(한정 비매품) 500명, 순금 캡 세메다인C 1명",
+"how": "캠페인 페이지의 응모 양식으로 응모해요. 회원 가입은 필요 없어요."
+},
+"created": 1796856722705
+},
+{
+"id": "a20261210-11",
+"country": "JP",
+"cat": "event",
+"title": "Fujicco Thanks Festival X follow & repost campaign (「フジッコ大感謝祭」Xフォロー&リポストキャンペーン)",
+"org": "Fujicco (フジッコ株式会社)",
+"reward": "Anniversary pure gold card; giftee Box SELECT digital gift worth 500 yen",
+"end": "2027-01-31",
+"how": "Follow @fujicco_jp on X and repost the campaign post. Draws are held for each monthly entry period.",
+"url": "https://koubo.jp/contest/402766",
+"ko": {
+"title": "후짓코 대감사제 X 팔로우 & 리포스트 캠페인",
+"org": "후짓코",
+"reward": "기념 순금 카드, giftee Box SELECT 500엔 상당 디지털 기프트",
+"how": "X에서 @fujicco_jp를 팔로우하고 캠페인 게시물을 리포스트해요. 월별 응모 기간마다 추첨해요."
+},
+"created": 1796856722706
+},
+{
+"id": "a20261210-12",
+"country": "JP",
+"cat": "event",
+"title": "Winter Feast Present Campaign by Meiji Hokkaido Tokachi (冬のごちそうプレゼントキャンペーン)",
+"org": "Meiji (株式会社 明治)",
+"reward": "Prize A (2 winners): EPEIOS air-fryer oven with Tokachi cheeses; Prize B (20 winners): Tokachi cheese set",
+"end": "2027-01-31",
+"how": "Follow @meiji_hokkaido_tokachi on Instagram and like the campaign post.",
+"url": "https://koubo.jp/contest/399503",
+"ko": {
+"title": "메이지 홋카이도 도카치 겨울 만찬 선물 캠페인",
+"org": "메이지",
+"reward": "A상(2명): EPEIOS 논프라이 오븐과 도카치 치즈 세트, B상(20명): 도카치 치즈 세트",
+"how": "인스타그램에서 @meiji_hokkaido_tokachi를 팔로우하고 캠페인 게시물에 좋아요를 눌러요."
+},
+"created": 1796856722707
+},
+{
+"id": "a20261210-13",
+"country": "DE",
+"cat": "event",
+"title": "Calumet Weihnachtsgewinnspiel",
+"org": "Calumet Photo Video",
+"reward": "Sony Alpha 7C II kit, Canon EOS R7 kit, Profoto A10 flash, Tamron 90mm F2.8 macro lens",
+"end": "2026-12-27",
+"how": "Sign up for the Calumet newsletter; existing subscribers are entered automatically.",
+"url": "https://www.calumet.de/wettbewerbe/weihnachtsgewinnspiel",
+"ko": {
+"title": "칼루멧 크리스마스 경품 추첨",
+"org": "칼루멧 포토 비디오",
+"reward": "소니 알파 7C II 키트, 캐논 EOS R7 키트, 프로포토 A10 플래시, 탐론 90mm F2.8 매크로 렌즈",
+"how": "Calumet 뉴스레터를 구독하면 응모돼요. 기존 구독자는 자동으로 응모돼요."
+},
+"created": 1796856722708
+},
+{
+"id": "a20261210-14",
+"country": "DE",
+"cat": "event",
+"title": "Gewinnspiel \"Freude schenken, die bleibt\": Disney Weihnachts-Paket",
+"org": "Heinrich Bauer Verlag (AUTO ZEITUNG)",
+"reward": "Disney Christmas package worth €354",
+"end": "2027-01-16",
+"how": "Fill in the entry form in the article with your email address. Entrants must be over 18 and live in Germany.",
+"url": "https://www.autozeitung.de/gewinnspiele/freude-schenken-die-bleibt",
+"ko": {
+"title": "'오래 남는 기쁨을 선물하세요' 디즈니 크리스마스 패키지 추첨",
+"org": "하인리히 바우어 출판사 (AUTO ZEITUNG)",
+"reward": "디즈니 크리스마스 패키지(354유로 상당)",
+"how": "기사 안의 응모 양식에 이메일 주소를 적어 내요. 독일에 사는 18세 초과 성인만 참여할 수 있어요."
+},
+"created": 1796856722709
+},
+{
+"id": "a20261210-15",
+"country": "DE",
+"cat": "event",
+"title": "Das große PlayStation Weihnachtsgewinnspiel 2026",
+"org": "Sony Interactive Entertainment (PlayStation)",
+"reward": "",
+"end": "2026-12-24",
+"how": "Open the giveaway on the German PlayStation Blog, solve the day's task and enter your email (once per day). Residents of Germany, Austria or Switzerland aged 18+.",
+"url": "https://blog.de.playstation.com/2026/11/30/das-grosse-playstation-weihnachtsgewinnspiel-2026-taeglich-mitmachen-gewinnen/",
+"ko": {
+"title": "플레이스테이션 크리스마스 경품 추첨 2026",
+"org": "소니 인터랙티브 엔터테인먼트 (PlayStation)",
+"how": "독일 PlayStation 블로그의 경품 창에서 그날의 과제를 풀고 이메일을 적어 내요(하루 1회). 독일·오스트리아·스위스에 사는 18세 이상만 참여할 수 있어요."
+},
+"created": 1796856722710
+},
+{
+"id": "a20261210-16",
+"country": "DE",
+"cat": "event",
+"title": "CORRECTIV Adventskalender 2026",
+"org": "CORRECTIV",
+"reward": "",
+"end": "2026-12-24",
+"how": "Enter your full name and email on the Advent calendar page, once per day. Entrants must be 18+ with a permanent home in Germany.",
+"url": "https://correctiv.org/mitmachen/teilnahmebedingungen-adventskalender-2026/",
+"ko": {
+"title": "코렉티브 어드벤트 캘린더 2026",
+"org": "코렉티브",
+"how": "어드벤트 캘린더 페이지에 이름과 이메일을 적어 내요(하루 1회). 독일에 거주하는 18세 이상만 참여할 수 있어요."
+},
+"created": 1796856722711
+},
+{
+"id": "a20261210-17",
+"country": "AU",
+"cat": "event",
+"title": "Win 1 of 10 LG Prizes",
+"org": "LG Australia",
+"reward": "10 LG prizes worth $20,047 in total",
+"end": "2026-12-20",
+"how": "Enter via LG Australia's Facebook or Instagram post (like/follow/comment, answer in words or less).",
+"url": "https://www.ozbargain.com.au/node/987760",
+"ko": {
+"title": "LG 경품 10개 중 하나 받기",
+"org": "LG 오스트레일리아",
+"reward": "LG 경품 10개(총 20,047호주달러 상당)",
+"how": "LG Australia 페이스북·인스타그램 게시물에서 좋아요·팔로우·댓글(짧은 글 답변)로 응모해요."
+},
+"created": 1796856722712
+},
+{
+"id": "a20261210-18",
+"country": "AU",
+"cat": "event",
+"title": "Win an Oztrail Fast Frame Blockout Lumos 12 Person Tent",
+"org": "Tentworld",
+"reward": "Oztrail Fast Frame Blockout Lumos 12 Person Tent worth $1,799.99",
+"end": "2026-12-31",
+"how": "Enter on the Tentworld website with an email subscription.",
+"url": "https://www.ozbargain.com.au/node/987604",
+"ko": {
+"title": "Oztrail 12인용 텐트 추첨",
+"org": "텐트월드",
+"reward": "Oztrail Fast Frame Blockout Lumos 12인용 텐트(1,799.99호주달러 상당)",
+"how": "Tentworld 웹사이트에서 이메일 구독으로 응모해요."
+},
+"created": 1796856722713
+},
+{
+"id": "a20261210-19",
+"country": "AU",
+"cat": "event",
+"title": "Win a Kiandra Quilt 300 and PrimaLoft Boxfoot Liner",
+"org": "We Are Explorers",
+"reward": "Kiandra Quilt 300 and PrimaLoft Boxfoot Liner worth $744.90",
+"end": "2026-12-23",
+"how": "Enter on the We Are Explorers website with an email subscription.",
+"url": "https://www.ozbargain.com.au/node/987828",
+"ko": {
+"title": "Kiandra Quilt 300과 PrimaLoft Boxfoot Liner 추첨",
+"org": "위 아 익스플로러스",
+"reward": "Kiandra Quilt 300과 PrimaLoft Boxfoot Liner(744.90호주달러 상당)",
+"how": "We Are Explorers 웹사이트에서 이메일 구독으로 응모해요."
+},
+"created": 1796856722714
+},
+{
+"id": "a20261210-20",
+"country": "AU",
+"cat": "event",
+"title": "Win a Deebot Neo 4.0 Plus Robot Vacuum",
+"org": "Gadget Guy · Ecovacs",
+"reward": "Deebot Neo 4.0 Plus robot vacuum worth $999",
+"end": "2026-12-22",
+"how": "Enter through the Gleam form (like/follow/comment/share actions).",
+"url": "https://www.ozbargain.com.au/node/987939",
+"ko": {
+"title": "Deebot Neo 4.0 Plus 로봇청소기 추첨",
+"org": "가젯 가이 · 에코백스",
+"reward": "Deebot Neo 4.0 Plus 로봇청소기(999호주달러 상당)",
+"how": "Gleam 응모 양식에서 좋아요·팔로우·댓글·공유 미션으로 응모해요."
+},
+"created": 1796856722715
+},
+{
+"id": "a20261210-21",
+"country": "KR",
+"cat": "event",
+"title": "국민 의견 수렴 설문조사 이벤트",
+"org": "지방시대위원회",
+"reward": "30만 원(1명), 10만 원(3명), 5만 원(6명), 네이버페이 5천 원(10명)",
+"end": "2026-12-20",
+"how": "안내 페이지에서 설문조사에 참여하면 응모돼요.",
+"url": "https://thinkyou.co.kr/eventOp/?mode=view&idx=7805",
+"en": {
+"title": "Public opinion survey event",
+"org": "Presidential Committee for Decentralization and Balanced Development",
+"reward": "KRW 300,000 (1 winner), KRW 100,000 (3), KRW 50,000 (6), KRW 5,000 Naver Pay (10)",
+"how": "Take the survey from the event page to be entered."
+},
+"created": 1796856722716
+},
+{
+"id": "a20261210-22",
+"country": "KR",
+"cat": "event",
+"title": "LH 초성퀴즈 EVENT",
+"org": "LH 한국토지주택공사",
+"reward": "네이버페이 포인트 5천 원권",
+"end": "2026-12-13",
+"how": "안내 페이지에서 초성퀴즈를 풀고 응모해요.",
+"url": "https://thinkyou.co.kr/eventOp/?mode=view&idx=7803",
+"en": {
+"title": "LH initial-consonant quiz event",
+"org": "Korea Land and Housing Corporation (LH)",
+"reward": "KRW 5,000 Naver Pay points",
+"how": "Solve the initial-consonant quiz from the event page and enter."
+},
+"created": 1796856722717
+},
+{
+"id": "a20261210-23",
+"country": "KR",
+"cat": "event",
+"title": "다유 인스타그램 팔로우 이벤트",
+"org": "다유",
+"reward": "신세계 상품권 5만 원(3명), GS25 상품권 5천 원(50명)",
+"end": "2026-12-27",
+"how": "다유 인스타그램 계정을 팔로우하면 응모돼요.",
+"url": "https://thinkyou.co.kr/eventOp/?mode=view&idx=7809",
+"en": {
+"title": "Dayu Instagram follow event",
+"org": "Dayu",
+"reward": "KRW 50,000 Shinsegae gift certificate (3 winners), KRW 5,000 GS25 voucher (50 winners)",
+"how": "Follow Dayu's Instagram account to enter."
+},
+"created": 1796856722718
+},
+{
+"id": "a20261210-24",
+"country": "KR",
+"cat": "event",
+"title": "2026 당신의 기록 적립금 추첨",
+"org": "알라딘",
+"reward": "알라딘 적립금 1,000원(1,500명 추첨)",
+"end": "2026-12-31",
+"how": "알라딘 '2026 당신의 기록'을 공유하고 댓글을 남기면 추첨 대상이 돼요.",
+"url": "https://www.aladin.co.kr/events/wevent.aspx?EventId=138792",
+"en": {
+"title": "2026 Your Record reward-credit draw",
+"org": "Aladin",
+"reward": "KRW 1,000 Aladin credit (1,500 winners by draw)",
+"how": "Share your Aladin '2026 Your Record' and leave a comment to be entered in the draw."
+},
+"created": 1796856722719
+},
+{
+"id": "a20261210-25",
+"country": "KR",
+"cat": "contest",
+"title": "원코리아 유스 챌린지 2027 청년 공모전",
+"org": "Global Peace Youth Korea",
+"reward": "대상(1팀): 팀원 전원 해외 청년교류프로그램 경비 지원, 최우수상 80만 원, 우수상 50만 원, 장려상(2팀)",
+"end": "2027-01-31",
+"how": "만 19~34세 청년이 4~5인 팀을 꾸려 신청 폼으로 접수해요. 2027년 3월 1일 써밋에 참여할 수 있어야 해요.",
+"url": "https://superookie.com/activities/6b16131a86dc93467331a1d2",
+"en": {
+"title": "One Korea Youth Challenge 2027 youth contest",
+"reward": "Grand prize (1 team): fully funded overseas youth exchange program for all members; KRW 800,000 and KRW 500,000 runner-up prizes; 2 encouragement awards",
+"how": "Open to teams of 4–5 people aged 19–34; apply through the application form. Teams must be able to attend the summit on March 1, 2027."
+},
+"created": 1796856722720
 }
 ];
