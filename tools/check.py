@@ -1,0 +1,80 @@
+#!/usr/bin/env python3
+"""deals.js 검증·집계. 저장소 루트에서 `python3 tools/check.py` 로 실행한다.
+
+오류가 있으면 종료 코드 1로 끝난다. 푸시 전에 반드시 통과시킬 것.
+"""
+import json
+import re
+import sys
+from collections import Counter
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+COUNTRIES = {"KR", "US", "JP", "CN", "TW", "GB", "DE", "AU", "GL"}
+CATS = {"event", "point", "free", "coupon", "contest", "public"}
+LANGS = {"ko", "en", "ja", "de", "zh-CN", "zh-TW"}
+REQUIRED = ("id", "country", "cat", "title", "org", "reward", "end", "how", "url", "created")
+
+path = Path(__file__).resolve().parent.parent / "deals.js"
+src = path.read_text(encoding="utf-8")
+errors = []
+
+m = re.search(r'window\.DEALS_UPDATED="(\d{4}-\d\d-\d\d)";', src)
+if not m:
+    errors.append("window.DEALS_UPDATED 가 없거나 형식이 틀림 (YYYY-MM-DD)")
+start = src.find("window.DEALS=")
+if start < 0:
+    sys.exit("window.DEALS= 를 찾지 못함")
+body = src[start + len("window.DEALS="):].rstrip()
+if not body.endswith(";"):
+    errors.append("파일이 ';' 로 끝나지 않음")
+try:
+    deals = json.loads(body.rstrip(";"))
+except json.JSONDecodeError as e:
+    sys.exit(f"JSON 파싱 실패: {e}")
+
+seen_ids, seen_keys = set(), set()
+for d in deals:
+    did = d.get("id", "?")
+    for k in REQUIRED:
+        if k not in d:
+            errors.append(f"{did}: 필드 누락 {k}")
+    if did in seen_ids:
+        errors.append(f"{did}: id 중복")
+    seen_ids.add(did)
+    if d.get("country") not in COUNTRIES:
+        errors.append(f"{did}: country 값 이상 {d.get('country')!r}")
+    if d.get("cat") not in CATS:
+        errors.append(f"{did}: cat 값 이상 {d.get('cat')!r}")
+    if not re.fullmatch(r"(\d{4}-\d\d-\d\d)?", d.get("end", "")):
+        errors.append(f"{did}: end 형식 이상 {d.get('end')!r}")
+    url = d.get("url", "")
+    if url and not url.startswith("https://"):
+        errors.append(f"{did}: url 은 https:// 로 시작해야 링크가 걸림 ({url[:40]})")
+    if not str(d.get("title", "")).strip() or not str(d.get("org", "")).strip():
+        errors.append(f"{did}: title 또는 org 가 비어 있음")
+    if not isinstance(d.get("created"), (int, float)):
+        errors.append(f"{did}: created 는 숫자여야 함")
+    for lang in LANGS & set(d):
+        if not isinstance(d[lang], dict):
+            errors.append(f"{did}: {lang} 는 객체여야 함")
+    key = (d.get("org"), d.get("title"), d.get("reward"))
+    if key in seen_keys:
+        errors.append(f"{did}: 주최+제목+경품이 같은 항목이 이미 있음")
+    seen_keys.add(key)
+
+today = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
+active = [d for d in deals if d.get("end", "") == "" or d.get("end", "") >= today]
+expired = len(deals) - len(active)
+print(f"기준일 {m.group(1) if m else '?'} · 오늘(서울) {today}")
+print(f"전체 {len(deals)}건 · 진행 중 {len(active)}건 · 마감 지남 {expired}건")
+print("나라별:", dict(sorted(Counter(d["country"] for d in active).items(), key=lambda x: -x[1])))
+print("분류별:", dict(sorted(Counter(d["cat"] for d in active).items(), key=lambda x: -x[1])))
+soon = sum(1 for d in active if d["end"] and d["end"] <= (datetime.now(timezone(timedelta(hours=9))) + timedelta(days=3)).strftime("%Y-%m-%d"))
+print(f"3일 내 마감 {soon}건 · 링크 없는 항목 {sum(1 for d in active if not d['url'])}건 · 경품 미기재 {sum(1 for d in active if not d['reward'])}건")
+if errors:
+    print(f"\n오류 {len(errors)}건:")
+    for e in errors[:50]:
+        print(" -", e)
+    sys.exit(1)
+print("\n검증 통과")
