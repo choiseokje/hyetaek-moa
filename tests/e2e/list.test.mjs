@@ -41,6 +41,7 @@ describe('row list', { skip }, () => {
     }
     assert.equal(kv['참여 나라'], '전 세계 (제외: 북한, 이란)');
     assert.equal(kv['참여 방식'], '현지 참석');
+    assert.match(kv['주최'], /^국제 /, 'a GL host is shown as 국제, not the code');
     const acts = await page.evaluate(() => [...document.querySelectorAll('article[data-id="l-glob"] .acts > *')]
       .filter((e) => e.offsetParent !== null).map((e) => e.textContent.trim()));
     for (const b of ['응모 완료', '당첨', '바로가기']) assert.ok(acts.some((x) => x.includes(b)), `${b} in ${acts}`);
@@ -99,6 +100,12 @@ describe('row list', { skip }, () => {
     assert.equal(all.length, 29);
     assert.equal(all.at(-1), 'l-always', 'always-open items last');
     assert.ok(!all.includes('l-expired') && !all.includes('l-broken'));
+  });
+
+  test('a tile view lists the whole category, with no 더 보기', T, async (t) => {
+    const page = await openApp(lst, t, { hash: '#c-event' });
+    assert.equal((await ids(page)).length, 26);
+    assert.equal(await page.evaluate(() => document.querySelector('#morew').hidden), true);
   });
 
   test('search runs over eligible items only', T, async (t) => {

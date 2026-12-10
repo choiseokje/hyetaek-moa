@@ -71,7 +71,8 @@ describe('new header and home country', { skip }, () => {
   test('hero copy is the approved headline and intro', T, async (t) => {
     const page = await openApp(ctx, t);
     const r = await page.evaluate(() => ({ h1: document.querySelector('h1').textContent, lead: document.querySelector('.hero p').textContent }));
-    assert.equal(r.h1, '한국에서 참여할 수 있는\n전 세계 기회, 한 곳에');
+    // nbsp keeps "참여할 수 있는", "전 세계" and "한 곳에" together, so narrow phones break only after "한국에서"
+    assert.equal(r.h1, '한국에서 참여할\u00a0수\u00a0있는\n전\u00a0세계 기회, 한\u00a0곳에');
     assert.equal(r.lead, '경품·공모전부터 장학금·교육·해외 인턴까지, 무료로 도전할 수 있는 것만 모았어요.');
   });
 
