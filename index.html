@@ -338,7 +338,7 @@ function sorter(a,b){const s=$("#sort").value;
   if(s==="new")return (b.created||0)-(a.created||0);
   if(s==="name")return String(L(a,"title")).localeCompare(String(L(b,"title")),lang);
   const x=dleft(a),y=dleft(b);return (x===null?9999:x)-(y===null?9999:y)}
-function active(){return deals.filter(d=>!d.hidden&&(dleft(d)===null||dleft(d)>=0))}
+function active(){return deals.filter(d=>!d.hidden&&CATS.some(c=>c[0]!=="all"&&c[0]===d.cat)&&(dleft(d)===null||dleft(d)>=0))}
 function inCountry(d){return country==="all"||dc(d)===country||dc(d)==="GL"}
 
 function render(){
