@@ -1,0 +1,95 @@
+# 혜택 모음·경쟁 사이트. 후보를 찾는 데만 쓰고 deals.js의 url로는 쓰지 않는다.
+# tools/check.py가 이 목록과 맞는 url을 오류로 막는다.
+# 한 줄에 하나:
+#   host          그 호스트와 하위 도메인 전체를 막는다 (예: eventhouse.kr)
+#   host/path     그 목록 페이지만 막는다. 하위 페이지는 막지 않는다 (예: devpost.com/hackathons)
+# Codex와 Claude Code 모두 줄을 더할 수 있다. 더할 때는 이미 들어간 항목이 걸리지 않는지 check.py로 확인한다.
+
+# 2026-12-10 이전부터 막아 둔 곳 (예전 check.py의 AGGREGATORS)
+eventhouse.kr
+thinkyou.co.kr
+grnfutur.com
+conceptten10.github.io
+suto.co.kr
+yoill.com
+thinkcontest.com
+linkareer.com
+superookie.com
+giveowl.com
+contestbee.com
+sweepstakesradar.com
+online-sweepstakes.com
+ken-kaku.com
+kenshou.club
+yura2kensyou.com
+knshow.com
+koubo.jp
+note.com
+competitions-time.co.uk
+awesomefreebies.co.uk
+gewinnspiele-markt.de
+gewinnguide.de
+gewinnspiele-in-deutschland.de
+competitions.com.au
+ozbargain.com.au
+logodesign.cn
+seiguan.com
+zjmtcn.com
+meetguang.com
+bhuntr.com
+onelife.tw
+luckyohlulu.tw
+
+# 예전 화면의 "혜택 출처" 탭에 있던 경쟁 사이트 (탭을 없애며 옮김)
+wevity.com
+sweepstakesbible.com
+sweepstakesfanatics.com
+chance.com
+loquax.co.uk
+theprizefinder.com
+mystipendium.de
+sparwelt.de
+schnaeppchenfuchs.com
+compaigns.com.au
+
+# 해외 기회 모음 사이트 (2026-12-10 출처 조사)
+opportunitiesforyouth.org
+opportunitiescorners.com
+opportunitiesforafricans.com
+opportunitiesinfo.com
+opportunityinside.com
+opportunitiesfeed.com
+oyaop.com
+for9a.com
+internshala.com
+ilmkidunya.com
+studyabroad.pk
+scholarshipscentral.com
+globalscholarships.com
+scholarshipsads.com
+scholarshipunion.com
+scholarshiptab.com
+scholarshipscorner.website
+brightscholarship.com
+scholyhub.com
+icanstudent.com
+applykite.com
+globaladmissions.com
+daadscholarship.com
+erasmuscatalogue.com
+indiascholarships.in
+impactpool.org
+unjobnet.org
+untalent.org
+inthiswork.com
+heysuccess.com
+unvacancies.org
+on-the-move.org
+artistcommunities.org
+fundsforngos.org
+conferencealerts.co.in
+conferenceineurope.org
+euagenda.eu
+theteams.kr
+studygov.kr
+mlh.com/seasons/2027/events

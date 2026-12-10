@@ -1,140 +1,262 @@
 #!/usr/bin/env python3
-"""deals.js 검증·집계. 저장소 루트에서 `python3 tools/check.py` 로 실행한다.
+"""deals.js 검증·집계. 저장소 루트에서 `python tools/check.py` 로 실행한다 (구현 계획 Task A2).
 
-오류가 있으면 종료 코드 1로 끝난다. 푸시 전에 반드시 통과시킬 것.
+종료 코드가 전부다: 0이면 올려도 되고, 1이면 올리면 안 된다. 경고(WARN)는 종료 코드를 바꾸지 않는다.
+출력(모두 표준 출력):
+  첫 줄        RESULT: PASS | RESULT: FAIL (N errors) | RESULT: FAIL (gate)
+  요약         기준일, 건수, 나라별, 분류별
+  KR_TILES     한국 기준 9칸의 진행 중 항목 수 (JSON)
+  GATE ...     --gate 일 때만
+  WARN <id> <field>: ...
+  ERROR <id> <field>: ...
+  마지막 줄    검증 통과 | 오류 N건 | 공개 조건 미달 (n/6)
+플래그: --file PATH, --today YYYY-MM-DD, --evidence DIR, --agg, --gate (모르는 플래그는 무시)
+이 파일은 import해도 아무것도 실행하지 않는다.
 """
 import json
 import re
 import sys
+import time
 from collections import Counter
-from datetime import datetime, timedelta, timezone
+from datetime import date, timedelta
 from pathlib import Path
 
-COUNTRIES = {"KR", "US", "JP", "CN", "TW", "GB", "DE", "AU", "GL"}
-CATS = {"event", "point", "free", "coupon", "contest", "public"}
-LANGS = {"ko", "en", "ja", "de", "zh-CN", "zh-TW"}
-REQUIRED = ("id", "country", "cat", "title", "org", "reward", "end", "how", "url", "created")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import hmrules as R  # noqa: E402
 
-# 혜택 모음·경쟁 사이트. 후보를 찾는 데만 쓰고 url 로는 쓰지 않는다 (2026-12-10 사용자 지적).
-AGGREGATORS = (
-    "eventhouse.kr", "thinkyou.co.kr", "grnfutur.com", "conceptten10.github.io", "suto.co.kr",
-    "yoill.com", "thinkcontest.com", "linkareer.com", "superookie.com",
-    "giveowl.com", "contestbee.com", "sweepstakesradar.com", "online-sweepstakes.com",
-    "ken-kaku.com", "kenshou.club", "yura2kensyou.com", "knshow.com", "koubo.jp", "note.com",
-    "competitions-time.co.uk", "awesomefreebies.co.uk",
-    "gewinnspiele-markt.de", "gewinnguide.de", "gewinnspiele-in-deutschland.de",
-    "competitions.com.au", "ozbargain.com.au",
-    "logodesign.cn", "seiguan.com", "zjmtcn.com", "meetguang.com",
-    "bhuntr.com", "onelife.tw", "luckyohlulu.tw",
-)
-# 이 시각 이후에 넣은 항목은 모음 사이트 링크면 오류. 그 전 항목은 정리 대상으로 집계만 한다.
-AGG_CUTOFF_MS = 0
-# 이 시각 이후에 넣은 항목의 응모 안내(how, ko.how)가 다른 항목과 글자까지 같으면 경고한다.
-# 막지는 않는다(2026-12-10 사용자 결정, work/collab-memo.md 안건 1).
+ROOT = Path(__file__).resolve().parent.parent
+# 이 시각 이후에 넣은 항목에 설계 v1.3 규칙(한국 참여 가능, 해외 항목의 open·ko·근거, 마감일)을 적용한다.
+RULES_V2_MS = 1796990400000  # 2026-12-11 21:00 KST (자리값. 계획 A5에서 푸시 직전 시각으로 바꾼다)
+# 이 시각 이후에 넣은 항목의 응모 안내(how, ko.how)가 다른 항목과 같으면 경고한다(협업메모 안건 1).
 QUALITY_CUTOFF_MS = 1796904000000  # 2026-12-10 21:00 KST
+NEW_TILES = R.CATS_NEW  # 새 6칸의 칸 키는 cat 값과 같다
+GATE_MIN_ITEMS, GATE_MIN_TILES = 3, 4  # 사용자 결정 "가": 새 6칸 중 4칸 이상이 3건 이상
+
+_ENVELOPE = re.compile(
+    r'\A﻿?(?://[^\n]*\n)?window\.DEALS_UPDATED="([^"\n]*)";[ \t]*\nwindow\.DEALS=(\[.*\]);\s*\Z', re.S)
+Issue = R.Issue
 
 
-def is_aggregator(url):
-    host = re.sub(r"^https?://", "", url).split("/")[0].lower()
-    return any(host == a or host.endswith("." + a) for a in AGGREGATORS)
-
-sys.stdout.reconfigure(errors="replace")  # Windows 콘솔(cp949)에 없는 문자가 있어도 멈추지 않게
-path = Path(__file__).resolve().parent.parent / "deals.js"
-src = path.read_text(encoding="utf-8")
-errors = []
-
-m = re.search(r'window\.DEALS_UPDATED="(\d{4}-\d\d-\d\d)";', src)
-if not m:
-    errors.append("window.DEALS_UPDATED 가 없거나 형식이 틀림 (YYYY-MM-DD)")
-start = src.find("window.DEALS=")
-if start < 0:
-    sys.exit("window.DEALS= 를 찾지 못함")
-body = src[start + len("window.DEALS="):].rstrip()
-if not body.endswith(";"):
-    errors.append("파일이 ';' 로 끝나지 않음")
-try:
-    deals = json.loads(body.rstrip(";"))
-except json.JSONDecodeError as e:
-    sys.exit(f"JSON 파싱 실패: {e}")
-
-seen_ids, seen_keys = set(), set()
-for d in deals:
-    did = d.get("id", "?")
-    for k in REQUIRED:
-        if k not in d:
-            errors.append(f"{did}: 필드 누락 {k}")
-    if did in seen_ids:
-        errors.append(f"{did}: id 중복")
-    seen_ids.add(did)
-    if d.get("country") not in COUNTRIES:
-        errors.append(f"{did}: country 값 이상 {d.get('country')!r}")
-    if d.get("cat") not in CATS:
-        errors.append(f"{did}: cat 값 이상 {d.get('cat')!r}")
-    if not re.fullmatch(r"(\d{4}-\d\d-\d\d)?", d.get("end", "")):
-        errors.append(f"{did}: end 형식 이상 {d.get('end')!r}")
-    url = d.get("url", "")
-    if url and not url.startswith("https://"):
-        errors.append(f"{did}: url 은 https:// 로 시작해야 링크가 걸림 ({url[:40]})")
-    if url and is_aggregator(url):
-        new_id = re.fullmatch(r"a(\d{8})-\d+", str(did))
-        if (isinstance(d.get("created"), (int, float)) and d["created"] >= AGG_CUTOFF_MS) or (new_id and new_id.group(1) > "20261210"):
-            errors.append(f"{did}: url 이 모음·경쟁 사이트임. 주최측 공식 페이지를 넣거나 항목을 빼야 함 ({url[:50]})")
-    if not str(d.get("title", "")).strip() or not str(d.get("org", "")).strip():
-        errors.append(f"{did}: title 또는 org 가 비어 있음")
-    if not isinstance(d.get("created"), (int, float)):
-        errors.append(f"{did}: created 는 숫자여야 함")
-    for lang in LANGS & set(d):
-        if not isinstance(d[lang], dict):
-            errors.append(f"{did}: {lang} 는 객체여야 함")
-    key = (d.get("org"), d.get("title"), d.get("reward"))
-    if key in seen_keys:
-        errors.append(f"{did}: 주최+제목+경품이 같은 항목이 이미 있음")
-    seen_keys.add(key)
-
-def _norm(s):
-    return re.sub(r"\s+", " ", str(s or "")).strip()
+def parse_args(argv):
+    o = {"file": ROOT / "deals.js", "today": None, "evidence": ROOT / "work" / "evidence",
+         "now": None, "agg": False, "gate": False}
+    i = 0
+    while i < len(argv):
+        a = argv[i]
+        if a in ("--file", "--today", "--evidence", "--now") and i + 1 < len(argv):
+            o[a[2:]] = argv[i + 1]
+            i += 2
+            continue
+        if a == "--agg":
+            o["agg"] = True
+        elif a == "--gate":
+            o["gate"] = True
+        i += 1
+    return o
 
 
-def _hows(d):
-    ko = d.get("ko") if isinstance(d.get("ko"), dict) else {}
-    return {t for t in (_norm(d.get("how")), _norm(ko.get("how"))) if t}
+def _is_ms(v):
+    return isinstance(v, (int, float)) and not isinstance(v, bool) and v == v and abs(v) != float("inf")
 
 
-how_ids = {}
-for d in deals:
-    for t in _hows(d):
-        how_ids.setdefault(t, []).append(d.get("id", "?"))
-warnings = []
-for d in deals:
-    if not (isinstance(d.get("created"), (int, float)) and d["created"] >= QUALITY_CUTOFF_MS):
-        continue
-    others = sorted({i for t in _hows(d) for i in how_ids[t] if i != d.get("id")})
-    if others:
-        warnings.append(f"{d.get('id', '?')}: 응모 안내가 다른 항목({', '.join(others[:3])}{' 외' if len(others) > 3 else ''})과 같음. 이 혜택의 대상·방법·횟수를 공식 규정대로 적어 주세요")
+def load_deals(path):
+    """(DEALS_UPDATED, 항목 목록, 오류)."""
+    try:
+        text = Path(path).read_text(encoding="utf-8")
+    except (OSError, UnicodeDecodeError) as e:
+        return None, [], [Issue("-", "envelope", f"파일을 읽지 못함: {e}")]
+    m = _ENVELOPE.match(text.replace("\r\n", "\n"))
+    if not m:
+        return None, [], [Issue("-", "envelope",
+                                "파일 모양이 다름. 주석 한 줄, window.DEALS_UPDATED=\"YYYY-MM-DD\";, "
+                                "window.DEALS=[ ... ]; 외의 내용이 있으면 안 됨")]
+    errors = []
+    updated = m.group(1)
+    try:
+        date.fromisoformat(updated)
+    except ValueError:
+        errors.append(Issue("-", "envelope", f"DEALS_UPDATED 날짜 이상 {updated!r}"))
 
-today = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
-active = [d for d in deals if d.get("end", "") == "" or d.get("end", "") >= today]
-expired = len(deals) - len(active)
-print(f"기준일 {m.group(1) if m else '?'} · 오늘(서울) {today}")
-print(f"전체 {len(deals)}건 · 진행 중 {len(active)}건 · 마감 지남 {expired}건")
-print("나라별:", dict(sorted(Counter(d["country"] for d in active).items(), key=lambda x: -x[1])))
-print("분류별:", dict(sorted(Counter(d["cat"] for d in active).items(), key=lambda x: -x[1])))
-soon = sum(1 for d in active if d["end"] and d["end"] <= (datetime.now(timezone(timedelta(hours=9))) + timedelta(days=3)).strftime("%Y-%m-%d"))
-print(f"3일 내 마감 {soon}건 · 링크 없는 항목 {sum(1 for d in active if not d['url'])}건 · 경품 미기재 {sum(1 for d in active if not d['reward'])}건")
-agg = [d for d in active if d["url"] and is_aggregator(d["url"])]
-if agg:
-    print(f"모음·경쟁 사이트로 연결되는 기존 항목 {len(agg)}건 (정리 필요):",
-          dict(Counter(re.sub(r"^https://(www\.)?", "", d["url"]).split("/")[0] for d in agg).most_common()))
-    if "--agg" in sys.argv:  # 남은 항목 목록: python tools/check.py --agg
-        for d in sorted(agg, key=lambda d: d["end"] or "9999", reverse=True):
-            print(f"  {d['id']}\t{d['end']}\t{d['country']}\t{d['org']}\t{d['title'][:40]}")
-if warnings:
-    print(f"\n경고 {len(warnings)}건 (올리는 것을 막지는 않음):")
-    for w in warnings[:30]:
-        print(" -", w)
-if errors:
-    print(f"\n오류 {len(errors)}건:")
-    for e in errors[:50]:
-        print(" -", e)
-    sys.exit(1)
-print("\n검증 통과")
+    def reject(c):
+        raise ValueError(f"{c} 값은 쓸 수 없음")
+
+    try:
+        deals = json.loads(m.group(2), parse_constant=reject)
+    except ValueError as e:
+        return updated, [], errors + [Issue("-", "envelope", f"JSON을 읽지 못함: {e}")]
+    if not isinstance(deals, list):
+        return updated, [], errors + [Issue("-", "envelope", "window.DEALS가 배열이 아님")]
+    return updated, deals, errors
+
+
+def load_evidence(folder):
+    """(근거가 있는 id 집합, 오류). 폴더가 없으면 비어 있는 것으로 본다."""
+    ids, errors = set(), []
+    p = Path(folder)
+    if not p.is_dir():
+        return ids, errors
+    for f in sorted(p.glob("*.jsonl")):
+        try:
+            lines = f.read_text(encoding="utf-8").splitlines()
+        except (OSError, UnicodeDecodeError) as e:
+            errors.append(Issue("-", "evidence", f"{f.name}을 읽지 못함: {e}"))
+            continue
+        for n, line in enumerate(lines, 1):
+            if not line.strip():
+                continue
+            try:
+                row = json.loads(line)
+            except ValueError:
+                errors.append(Issue("-", "evidence", f"{f.name}:{n} JSON이 아님"))
+                continue
+            ok = (isinstance(row, dict)
+                  and all(isinstance(row.get(k), str) and row[k].strip() for k in ("id", "url", "quote", "checked", "by"))
+                  and row["url"].startswith("https://")
+                  and re.fullmatch(r"\d{4}-\d\d-\d\d", row["checked"]) is not None)
+            if not ok:
+                errors.append(Issue("-", "evidence", f"{f.name}:{n} 필드 이상 (id, url, quote, checked, by)"))
+                continue
+            ids.add(row["id"])
+    return ids, errors
+
+
+def load_aggregators(path):
+    try:
+        lines = Path(path).read_text(encoding="utf-8").splitlines()
+    except (OSError, UnicodeDecodeError) as e:
+        return [], [Issue("-", "aggregators", f"{path}을 읽지 못함: {e}")]
+    return [s.strip() for s in lines if s.strip() and not s.strip().startswith("#")], []
+
+
+def repeated_how(deals):
+    """기준 시각 이후 넣은 항목의 응모 안내가 다른 항목과 글자까지 같으면 경고."""
+    def norm(s):
+        return re.sub(r"\s+", " ", s).strip() if isinstance(s, str) else ""
+
+    def hows(d):
+        ko = d.get("ko") if isinstance(d.get("ko"), dict) else {}
+        return {t for t in (norm(d.get("how")), norm(ko.get("how"))) if t}
+
+    by_text = {}
+    for d in deals:
+        if isinstance(d, dict):
+            for t in hows(d):
+                by_text.setdefault(t, []).append(str(d.get("id", "?")))
+    out = []
+    for d in deals:
+        if not (isinstance(d, dict) and _is_ms(d.get("created")) and d["created"] >= QUALITY_CUTOFF_MS):
+            continue
+        did = str(d.get("id", "?"))
+        others = sorted({i for t in hows(d) for i in by_text[t] if i != did})
+        if others:
+            more = " 외" if len(others) > 3 else ""
+            out.append(Issue(did, "how", f"응모 안내가 다른 항목({', '.join(others[:3])}{more})과 같음. "
+                                         "이 혜택의 대상·방법·횟수를 공식 규정대로 적어 주세요"))
+    return out
+
+
+def cross_item(deals):
+    """id 중복, 주최+제목+경품 중복."""
+    errors, seen_ids, seen_keys = [], set(), set()
+    for d in deals:
+        if not isinstance(d, dict):
+            continue
+        did = d.get("id")
+        if isinstance(did, str):
+            if did in seen_ids:
+                errors.append(Issue(did, "id", "id 중복"))
+            seen_ids.add(did)
+        key = (d.get("org"), d.get("title"), d.get("reward"))
+        if all(isinstance(k, str) for k in key):
+            if key in seen_keys:
+                errors.append(Issue(did if isinstance(did, str) else "?", "dup", "주최+제목+경품이 같은 항목이 이미 있음"))
+            seen_keys.add(key)
+    return errors
+
+
+def summary(deals, updated, today):
+    items = [d for d in deals if isinstance(d, dict)]
+    ends = [R._parse_end(d.get("end", "")) for d in items]
+    active = [(d, e) for d, (ok, e) in zip(items, ends) if ok and (e is None or e >= today)]
+    soon = sum(1 for _, e in active if e is not None and e <= today + timedelta(days=3))
+    by_country = Counter(str(d.get("country")) for d, _ in active)
+    by_cat = Counter(str(d.get("cat")) for d, _ in active)
+    return [
+        f"기준일 {updated or '?'} · 오늘(서울) {today.isoformat()}",
+        f"전체 {len(deals)}건 · 진행 중 {len(active)}건 · 마감 지남 {len(items) - len(active)}건",
+        "나라별: " + json.dumps(dict(by_country.most_common()), ensure_ascii=False),
+        "분류별: " + json.dumps(dict(by_cat.most_common()), ensure_ascii=False),
+        f"3일 내 마감 {soon}건 · 링크 없는 항목 {sum(1 for d, _ in active if not d.get('url'))}건"
+        f" · 경품 미기재 {sum(1 for d, _ in active if not d.get('reward'))}건",
+    ]
+
+
+def main(argv):
+    if hasattr(sys.stdout, "reconfigure"):
+        try:
+            sys.stdout.reconfigure(errors="replace")  # Windows 콘솔(cp949)에 없는 문자가 있어도 멈추지 않게
+        except (ValueError, OSError):
+            pass
+    o = parse_args(argv)
+    try:
+        today = date.fromisoformat(o["today"]) if o["today"] else R.kst_today()
+    except ValueError:
+        today = R.kst_today()
+    now_ms = int(o["now"]) if o["now"] and str(o["now"]).isdigit() else int(time.time() * 1000)
+
+    errors, warnings = [], []
+    updated, deals, e = load_deals(o["file"])
+    errors += e
+    evidence_ids, e = load_evidence(o["evidence"])
+    errors += e
+    aggregators, e = load_aggregators(ROOT / "tools" / "aggregators.txt")
+    errors += e
+    ctx = R.Ctx(today=today, rules_v2_ms=RULES_V2_MS, quality_cutoff_ms=QUALITY_CUTOFF_MS, now_ms=now_ms,
+                evidence_ids=evidence_ids, aggregators=aggregators)
+    for d in deals:
+        e, w = R.validate_item(d, ctx)
+        errors += e
+        warnings += w
+    errors += cross_item(deals)
+    warnings += repeated_how(deals)
+    tiles = R.kr_tile_counts(deals, today)
+    low = [f"{t} {c['total']}" for t, c in tiles.items() if c["total"] < GATE_MIN_ITEMS]
+    if low:
+        warnings.append(Issue("-", "tiles", ", ".join(low)))
+
+    gate_lines, gate_ok, gate_n = [], True, 0
+    if o["gate"]:
+        for t in NEW_TILES:
+            c = tiles[t]
+            ok = c["total"] - c["ending7"] >= GATE_MIN_ITEMS
+            gate_n += ok
+            gate_lines.append(f"GATE {t} {'ok' if ok else 'short'} total={c['total']} overseas={c['overseas']} "
+                              f"always={c['always']} ending7={c['ending7']}")
+        gate_ok = gate_n >= GATE_MIN_TILES
+        gate_lines.append(f"GATE result {'ok' if gate_ok else 'short'} ({gate_n}/{len(NEW_TILES)})")
+
+    out = [f"RESULT: FAIL ({len(errors)} errors)" if errors else ("RESULT: PASS" if gate_ok else "RESULT: FAIL (gate)")]
+    out += summary(deals, updated, today)
+    out.append("KR_TILES " + json.dumps({t: c["total"] for t, c in tiles.items()}, separators=(",", ":")))
+    out += gate_lines
+    if o["agg"]:
+        agg = [d for d in deals if isinstance(d, dict) and R.is_aggregator(d.get("url"), aggregators)]
+        out.append(f"모음·경쟁 사이트로 연결되는 항목 {len(agg)}건")
+        out += [f"AGG {d.get('id')}\t{d.get('end')}\t{d.get('country')}\t{d.get('org')}\t{str(d.get('title'))[:40]}"
+                for d in agg]
+    out += [f"WARN {w.id} {w.field}: {w.msg}" for w in warnings]
+    out += [f"ERROR {x.id} {x.field}: {x.msg}" for x in errors[:200]]
+    if len(errors) > 200:
+        out.append(f"ERROR - more: 오류 {len(errors) - 200}건 더")
+    if errors:
+        out.append(f"오류 {len(errors)}건")
+    elif not gate_ok:
+        out.append(f"공개 조건 미달 ({gate_n}/{len(NEW_TILES)})")
+    else:
+        out.append("검증 통과")
+    print("\n".join(out))
+    return 0 if not errors and gate_ok else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
