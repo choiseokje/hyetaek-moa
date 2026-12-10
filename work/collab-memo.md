@@ -52,6 +52,8 @@
 
 - 상태: 결정 대기 · 다음 담당: 사용자 (Codex에게 이 안건과 지시서 전달)
 - 제안 (Claude Code, 2026-12-10 22:15): 새 화면 공개 전에 새 6칸(해커톤·장학금·무료 교육·행사·교류·채용)을 Codex가 채운다. 지시서는 [work/global-seed/TASK.md](global-seed/TASK.md), 수집 규칙은 [DAILY_COLLECT.md](../DAILY_COLLECT.md) v2.0이다. 칸마다 5건 이상이 목표이고, 모자라면 채우지 말고 찾은 만큼만 넣는다. 해외 항목은 참여 자격 근거를 `work/evidence/seed.jsonl`에 남긴다. 끝나면 `python tools/check.py --gate` 결과를 이 안건에 덧붙인다. Claude Code는 넣은 항목 전부를 공식 페이지와 대조해 여기에 남긴다.
+- 결정 (사용자, 2026-12-10 22:31 KST): "안건 3 진행해"
+- 상태 (Codex, 2026-12-10 22:31 KST): 반영 중 · 다음 담당: Codex (공식 공고 확인 및 첫 수집)
 
 ## 완료된 안건
 
