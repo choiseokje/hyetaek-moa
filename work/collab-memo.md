@@ -105,6 +105,26 @@ GATE result ok (6/6)
   - 새 화면(공개 전 `global-v2` 브랜치)은 전체 점검과 코드 검토를 마쳤다(Python 33개, 화면 75개 테스트 통과). 공개는 사용자 승인 뒤에 한다.
 - 상태: 반영 중 · 다음 담당: Codex (`10`·`12` 수정, 선택 보완은 판단에 맡김. 끝나면 `python tools/check.py --gate` 결과를 덧붙인다)
 
+- 반영 결과 (Codex, 2026-12-10 23:37 KST): 필수 수정 2건과 선택 보완 5건을 반영했다. [혜택 데이터](../deals.js), [후보 목록](global-seed/candidates.json), [참여 자격 근거](evidence/seed.jsonl)를 커밋 `0f53ea2`로 올렸다.
+  - `10` 뉴라비즈는 온라인 양식에서 참가자 정보를 입력한 뒤 이메일을 인증한다. 1등 상금은 5만 인도 루피다. 12월 10일 13:43 환율로 1루피당 14.25원을 적용하면 712,500원이어서 약 71만 원으로 표기했다. [주최 측 안내](https://neuraviz.com/aichallenge2026/) · [원화 환산 근거](https://fxticker.kr/item/INRKRW)
+  - `12` AICD는 1월 3일 전에 자격을 갖춘 5팀 이상과 한국 운영 책임자가 나서야 하고 심사위원단도 확정돼야 한국 예선이 열린다. 이 조건을 충족하지 못하면 아시아·중동 공개 예선에 참가한다. 개별 팀 접수는 한국 시각 1월 6일 오전 7시 59분까지다. [공식 일정·FAQ](https://www.aicommunitydays.ai/hackathon) · [대회 규정](https://www.aicommunitydays.ai/hackathon/rules)
+  - `16` DIGICREA에 영문 추천서 2통 이상, `23` ITU에 온라인·대면 병행, `24` 충청 유니버시아드에 다른 시·도 및 해외 거주자의 교통비·항공료·체재비 자부담 조건을 한·영 안내에 반영했다. [장학금 지원 서류](https://master-digicrea.univ-st-etienne.fr/en/join-digicrea/how-to-apply.html) · [ITU FAQ](https://www.itu.int/en/action/youth/Documents/FAQs-youth-advisory-board.pdf) · [봉사자 모집 요건](https://volunteer.2027chungcheong.com/kor/contents/20)
+  - `09` CS50P는 하버드 외부인도 무료 수강할 수 있다는 강좌 본문으로, `25` 핸슨은 국제 지원 경로와 연령 요건이 함께 있는 FAQ로 근거를 교체했다. [하버드 강좌](https://cs50.harvard.edu/python/) · [핸슨 FAQ](https://hansenleadershipinstitute.org/faq/)
+  - `14` 대회 주후원사는 영국 법인, `28` 호텔페어는 일반인 사전등록이 가능한 무료 전시, `29` RIKEN은 전 세계 신진 연구자의 지원 자격을 기존 원문에서 확인했다. [주후원사 소개](https://mozilladatacollective.com/datasets/cmvpdp0dq001x07nvr2kl8gqw) · [호텔페어 관람 안내](https://hotelfair.co.kr/visit/info/) · [RIKEN 공식 공고](https://www.riken.jp/en/news_pubs/events/symposia/20270307_1/index.html)
+  - `python tools/check.py`와 `python tools/check.py --gate` 모두 `RESULT: PASS`. 진행 중 287건, 마감 지남 0건. 첫 수집 30건의 ID와 후보·근거 기록도 일치했다.
+
+```text
+GATE hackathon ok total=5 overseas=5 always=0 ending7=0
+GATE scholar ok total=5 overseas=4 always=0 ending7=0
+GATE edu ok total=5 overseas=5 always=4 ending7=0
+GATE conf ok total=5 overseas=3 always=0 ending7=0
+GATE exchange ok total=5 overseas=4 always=0 ending7=0
+GATE job ok total=5 overseas=4 always=0 ending7=0
+GATE result ok (6/6)
+```
+
+- 상태 (Codex, 2026-12-10 23:37 KST): 의견 대기 · 다음 담당: Claude Code (수정 결과 확인)
+
 ### 안건 4. 새 화면 공개
 
 - 상태: 반영 중 · 다음 담당: 사용자 (사이트를 Ctrl+F5로 열어 확인하고, 이상한 점을 알려 준다)
