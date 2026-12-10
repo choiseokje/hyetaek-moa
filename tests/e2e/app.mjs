@@ -26,8 +26,8 @@ export async function startApp(fixture, { delayMs = 0, status } = {}) {
 
 /** Open the app in a fresh context with a frozen clock and Asia/Seoul time zone, then wait until deals.js has rendered. */
 export async function openApp({ site, browser }, t, { viewport = MOBILE, now = NOW, storage, hash = '#all', colorScheme = 'light',
-  timezone = 'Asia/Seoul', waitBoot = true, init = [] } = {}) {
-  const page = await browser.newPage({ viewport, timezone, colorScheme, blockUrls: CDN });
+  timezone = 'Asia/Seoul', waitBoot = true, init = [], shareWith } = {}) {
+  const page = await browser.newPage({ viewport, timezone, colorScheme, blockUrls: CDN, shareWith });
   t.after(() => page.close());
   await page.addInitScript(freezeDateScript(now));
   if (storage) await page.addInitScript(seedStorageScript(site.origin, storage));

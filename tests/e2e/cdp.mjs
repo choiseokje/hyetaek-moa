@@ -219,8 +219,11 @@ class Browser {
   waitForEvent(method, opts) { return this.conn.waitForEvent(method, undefined, opts); }
 
   /** New tab in a fresh browser context (own localStorage/cookies). Everything is applied before the first navigation. */
-  async newPage({ viewport = { width: 1280, height: 800 }, timezone, colorScheme = 'light', reducedMotion = true, blockUrls = [] } = {}) {
-    const { browserContextId } = await this.send('Target.createBrowserContext', { disposeOnDetach: true });
+  /** A new tab in a new browser context (own localStorage), or in the same context as `shareWith` (a second tab). */
+  async newPage({ viewport = { width: 1280, height: 800 }, timezone, colorScheme = 'light', reducedMotion = true, blockUrls = [],
+    shareWith } = {}) {
+    const browserContextId = shareWith ? shareWith.browserContextId
+      : (await this.send('Target.createBrowserContext', { disposeOnDetach: true })).browserContextId;
     const { targetId } = await this.send('Target.createTarget', { url: 'about:blank', browserContextId });
     const { sessionId } = await this.send('Target.attachToTarget', { targetId, flatten: true });
     const page = new Page(this.conn, { targetId, sessionId, browserContextId });
