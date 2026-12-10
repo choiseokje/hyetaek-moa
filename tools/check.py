@@ -35,6 +35,7 @@ def is_aggregator(url):
     host = re.sub(r"^https?://", "", url).split("/")[0].lower()
     return any(host == a or host.endswith("." + a) for a in AGGREGATORS)
 
+sys.stdout.reconfigure(errors="replace")  # Windows 콘솔(cp949)에 없는 문자가 있어도 멈추지 않게
 path = Path(__file__).resolve().parent.parent / "deals.js"
 src = path.read_text(encoding="utf-8")
 errors = []
@@ -100,6 +101,9 @@ agg = [d for d in active if d["url"] and is_aggregator(d["url"])]
 if agg:
     print(f"모음·경쟁 사이트로 연결되는 기존 항목 {len(agg)}건 (정리 필요):",
           dict(Counter(re.sub(r"^https://(www\.)?", "", d["url"]).split("/")[0] for d in agg).most_common()))
+    if "--agg" in sys.argv:  # 남은 항목 목록: python tools/check.py --agg
+        for d in sorted(agg, key=lambda d: d["end"] or "9999", reverse=True):
+            print(f"  {d['id']}\t{d['end']}\t{d['country']}\t{d['org']}\t{d['title'][:40]}")
 if errors:
     print(f"\n오류 {len(errors)}건:")
     for e in errors[:50]:
