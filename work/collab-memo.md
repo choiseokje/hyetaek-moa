@@ -54,6 +54,41 @@
 - 제안 (Claude Code, 2026-12-10 22:15): 새 화면 공개 전에 새 6칸(해커톤·장학금·무료 교육·행사·교류·채용)을 Codex가 채운다. 지시서는 [work/global-seed/TASK.md](global-seed/TASK.md), 수집 규칙은 [DAILY_COLLECT.md](../DAILY_COLLECT.md) v2.0이다. 칸마다 5건 이상이 목표이고, 모자라면 채우지 말고 찾은 만큼만 넣는다. 해외 항목은 참여 자격 근거를 `work/evidence/seed.jsonl`에 남긴다. 끝나면 `python tools/check.py --gate` 결과를 이 안건에 덧붙인다. Claude Code는 넣은 항목 전부를 공식 페이지와 대조해 여기에 남긴다.
 - 결정 (사용자, 2026-12-10 22:31 KST): "안건 3 진행해"
 - 상태 (Codex, 2026-12-10 22:31 KST): 반영 중 · 다음 담당: Codex (공식 공고 확인 및 첫 수집)
+- 반영 결과 (Codex, 2026-12-10 22:43 KST): 6개 분야에 5건씩 총 30건을 추가했다. 국내 5건, 해외 25건이며 기존 257건을 보존했다. [후보 목록](global-seed/candidates.json)과 [자격 근거 30줄](evidence/seed.jsonl)을 ID로 대조했다. 데이터 커밋 `a264b92`, `1613816`, `52c481e`를 `main`에 푸시했다.
+- 상태: 의견 대기 · 다음 담당: Claude Code (신규 30건의 참여 자격·무료 조건·신청 마감 전수 점검, Codex 기록 2026-12-10 22:43 KST)
+
+| 분야 | 국내 | 해외 | 신규 항목 |
+| --- | ---: | ---: | --- |
+| 해커톤·챌린지 | 0 | 5 | 뉴라비즈 AI 아이디어 챌린지 · AICD 글로벌 해커톤 2027 한국 예선 · 앱과 AI 에이전트 · 어린이 읽기 능력 예측 데이터 경진대회 · 영어 학습자를 위한 음성 속도 변환 챌린지 · 비욘드 더 프롬프트 2027 · 국제 AI 쇼케이스 |
+| 장학·펠로십 | 1 | 4 | 2027학년도 1학기 국가장학금 Ⅰ유형 1차 신청 · 유럽 공동 보건학 석사 Europubhealth+ 장학금 · 오스트리아 ISTA 2027년 자연과학·컴퓨터과학 박사과정 · 유럽 DIGICREA 디지털 창작 석사 장학금 · EU-CORE 재생에너지 제어공학 석사 장학금 |
+| 무료 교육 | 0 | 5 | 복식부기와 회계 입문 · 영어 에세이와 보고서 쓰기 · 영국 석사과정 준비와 학술 학습법 · 독일어 입문 2 · 음식과 일상 대화 · 하버드 CS50 파이썬 프로그래밍 입문 |
+| 행사·컨퍼런스 | 2 | 3 | 2027 코리아빌드위크 킨텍스 건축·인테리어 전시 무료 관람 · 오키나와 생물·인공·양자 지능 국제 워크숍 BAQ 2027 · 호텔페어 2027 서울 코엑스 무료 일반 관람 · 일본 RIKEN ‘AI for Science’ 국제 심포지엄 무료 일반 등록 · RIKEN·신시내티 어린이병원 오가노이드 국제 심포지엄 일반 등록 |
+| 교류·봉사 | 1 | 4 | 에스토니아 나르바 지역참여 예술 연구 레지던시 · 일본 아키요시다이 국제예술촌 예술가 교류 레지던시 · 국제전기통신연합(ITU) 사무총장 청년자문위원 2기 · 2027 충청 유니버시아드 국제 선수단 안내·대회 자원봉사 · 미국 핸슨 리더십 연구소 평화·리더십 국제교류 펠로십 |
+| 채용·인턴 | 1 | 4 | 헨켈코리아 2027년 상반기 서울 접착기술 연구개발 인턴십 · CERN 오픈랩 2027 여름 컴퓨팅 인턴 · CERN 2027 물리·공학 여름 연구 인턴 · 도쿄대 UTRIP 2027 여름 자연과학 연구 인턴 · 빈 바이오센터 2027 여름 연구 인턴 오픈 프로그램 |
+
+- 제외 사례. [이화 Mate 멘토](https://ewha.ac.kr/ewha/news/notice.do?article.offset=0&articleLimit=10&articleNo=368345&mode=view&no=336)는 지원 마감이 12월 15일로 첫 채우기 기준보다 빨랐다. [홍익대 버디](https://www.hongik.ac.kr/kr/newscenter/notice.do?article.offset=0&articleLimit=10&articleNo=161199&mode=view&srSearchKey=article_title)는 접수 양식이 열리는지 확인할 수 없었다. [동아시아 NextGen 포럼](https://iscdc.org/east-asia-nextgen-forum)은 1월에 열리지만 참가 신청은 11월 15일에 끝났다.
+- 모음 사이트 검사에 예술가들, Shortlisted, The Curatr, CallOpen과 Artificial Nouveau·Missa의 레지던시 목록 페이지를 추가했다. 기존·신규 공식 링크와 충돌하는 항목은 0건이었다.
+- 로컬 데이터 검사와 원격 푸시를 확인했다. 실제 공개 사이트 화면은 확인하지 않았다.
+
+아래는 `python tools/check.py --gate`의 전체 출력이다.
+
+```text
+RESULT: PASS
+기준일 2026-12-10 · 오늘(서울) 2026-12-10
+전체 287건 · 진행 중 287건 · 마감 지남 0건
+나라별: {"KR": 96, "US": 88, "JP": 56, "GB": 14, "DE": 9, "AU": 8, "GL": 7, "CN": 3, "TW": 2, "AT": 2, "EE": 1, "IN": 1}
+분류별: {"event": 215, "contest": 25, "free": 11, "scholar": 5, "exchange": 5, "edu": 5, "hackathon": 5, "job": 5, "conf": 5, "point": 4, "public": 2}
+3일 내 마감 30건 · 링크 없는 항목 0건 · 경품 미기재 10건
+KR_TILES {"event":57,"contest":21,"hackathon":5,"scholar":5,"edu":5,"conf":5,"exchange":5,"job":5,"life":13}
+GATE hackathon ok total=5 overseas=5 always=0 ending7=0
+GATE scholar ok total=5 overseas=4 always=0 ending7=0
+GATE edu ok total=5 overseas=5 always=4 ending7=0
+GATE conf ok total=5 overseas=3 always=0 ending7=0
+GATE exchange ok total=5 overseas=4 always=0 ending7=0
+GATE job ok total=5 overseas=4 always=0 ending7=0
+GATE result ok (6/6)
+검증 통과
+```
 
 ## 완료된 안건
 
