@@ -4395,5 +4395,326 @@ window.DEALS=[
 "how": "Apply by 22 December with a Korean CV and personal statement. List up to three roles in the upper right corner of the first page."
 },
 "created": 1796909699245
+},
+{
+"id": "w20261210-12",
+"cat": "hackathon",
+"mode": "online",
+"apply_lang": "en",
+"country": "GL",
+"title": "AICD Global Hackathon 2027 · South Korea round",
+"org": "AI Community Days",
+"reward": "Certificates for submitting teams; regional final for the country winner and a trophy for the global winner",
+"how": "Apply as a team of 2–5 with an app and AI agent idea. Choose South Korea if most members live there (team lead breaks ties); selected teams build after kickoff and demo live in English.",
+"end": "2027-01-06",
+"url": "https://www.aicommunitydays.ai/hackathon/south-korea",
+"open": [
+"KR"
+],
+"submit": [
+"idea",
+"code",
+"video",
+"form"
+],
+"who": "Student or professional teams of 2–5 representing South Korea",
+"ko": {
+"title": "AICD 글로벌 해커톤 2027 한국 예선 · 앱과 AI 에이전트",
+"org": "AI 커뮤니티 데이즈",
+"reward": "제출팀 참가 인증서, 한국 예선 우승팀 대륙 결선 진출, 세계 우승팀 트로피",
+"how": "한국에 가장 많은 팀원이 거주하는 2~5명이 앱·AI 에이전트 아이디어를 영어 또는 프랑스어로 신청해요. 접수는 한국 시각 1월 6일 07:59까지이며, 선발팀은 1월 16일부터 구현해 한국 예선에서 영어로 20분간 시연해요.",
+"who": "학생·직장인 등 2~5인 팀. 거주국 동률이면 팀장 거주국 기준이에요."
+},
+"created": 1796909785406
+},
+{
+"id": "w20261210-13",
+"cat": "hackathon",
+"mode": "online",
+"apply_lang": "en",
+"country": "US",
+"title": "Where the Wild Features Are",
+"org": "DrivenData · MIT Gabrieli Lab · MIT Senseable Intelligence Group · FSU Florida Center for Reading Research",
+"reward": "First prize US$20,000; four teams share US$50,000",
+"how": "Register individually and join a team of up to five. Predict end-of-year reading scores using the supplied screening data and audio, and submit up to three times a day. The top 15 teams advance to a written explanation round.",
+"end": "2027-01-20",
+"url": "https://platform.k12-ai-infrastructure.org/competitions/4/literacy-speech-modeling/",
+"open": [
+"KR"
+],
+"submit": [
+"code",
+"writing",
+"form"
+],
+"who": "Individuals aged 18+ who have reached majority in their jurisdiction; US sanctions and other stated restrictions apply",
+"ko": {
+"title": "어린이 읽기 능력 예측 데이터 경진대회",
+"org": "드리븐데이터·MIT 연구진·플로리다주립대 읽기연구센터",
+"reward": "1위 2만 달러(약 2,640만 원), 총 4팀에 5만 달러(약 6,600만 원)",
+"how": "개인 계정으로 등록해 최대 5명이 읽기 검사 점수와 음성 자료로 학년 말 성취도를 예측해요. 한국 시각 1월 20일 08:59까지 하루 최대 3회 제출할 수 있고, 예측 순위 상위 15팀이 해석 보고서 심사에 진출해요.",
+"who": "만 18세 이상이면서 거주지 법정 성년인 개인. 미국 제재 대상은 제외해요."
+},
+"created": 1796909785407
+},
+{
+"id": "w20261210-14",
+"cat": "hackathon",
+"mode": "online",
+"apply_lang": "en",
+"country": "GB",
+"title": "Speaking Fast and Slow",
+"org": "Mozilla Data Collective · DrivenData",
+"reward": "First prize US$5,000; a total of US$10,000 for three winners",
+"how": "Join with one platform account, convert English recordings into slower speech that retains the original voice, and upload the resulting audio. Select one final entry by January 19, 23:59 UTC.",
+"end": "2027-01-20",
+"url": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/",
+"open": [
+"KR"
+],
+"submit": [
+"code",
+"form"
+],
+"who": "Individuals at least 18 and of local legal age; US sanctions and the rules on prize eligibility apply",
+"ko": {
+"title": "영어 학습자를 위한 음성 속도 변환 챌린지",
+"org": "모질라 데이터 컬렉티브·드리븐데이터",
+"reward": "1위 5,000달러(약 660만 원), 총 3팀에 1만 달러(약 1,320만 원)",
+"how": "계정 하나로 등록해 영어 시험 음성의 목소리와 자연스러운 억양을 보존하면서 길이를 약 1.7배로 늘려요. 변환한 음성 파일을 묶어 올리고 한국 시각 1월 20일 08:59까지 최종 제출물 하나를 선택해요.",
+"who": "만 18세 이상이면서 거주지 법정 성년인 개인. 미국 제재와 상금 수령 제한이 적용돼요."
+},
+"created": 1796909785408
+},
+{
+"id": "w20261210-15",
+"cat": "hackathon",
+"mode": "online",
+"apply_lang": "en",
+"country": "AU",
+"title": "Beyond the Prompt 2027 · International Showcase",
+"org": "Fundex Global Pty Ltd",
+"reward": "Showcase certificates and feedback from judges for eligible entries",
+"how": "Each member registers individually. Build an AI or automation project solo or with up to four people in total, then submit inspectable work, a demo video and test results. A team without a qualifying Australian resident may submit to the Showcase, which offers feedback and certificates.",
+"end": "2027-01-20",
+"url": "https://www.fundexglobal.vc/hackathon/register",
+"open": [
+"*"
+],
+"submit": [
+"form",
+"code",
+"video"
+],
+"who": "Age 18+ at the start on January 23. Australian sanctions exclusions apply. Cash-prize teams must include a contributing Australian resident who can receive a domestic transfer.",
+"ko": {
+"title": "비욘드 더 프롬프트 2027 · 국제 AI 쇼케이스",
+"org": "펀덱스 글로벌",
+"reward": "요건을 충족한 쇼케이스 제출팀에 심사 피드백과 인증서",
+"how": "한국 시각 1월 20일 21:00까지 각자 신청하고, 1~4명이 1월 23~25일 AI·자동화 작품과 90초~3분 시연 영상, 시험 결과를 제출해요. 호주 거주 팀원 없이도 쇼케이스에 참여할 수 있어요.",
+"who": "1월 23일 기준 만 18세 이상. 상금 부문은 호주 내 송금이 가능한 호주 거주 팀원이 실제 제작에 참여해야 하며 호주 제재 대상은 제외돼요."
+},
+"created": 1796909785410
+},
+{
+"id": "w20261210-16",
+"cat": "scholar",
+"country": "GL",
+"title": "DIGICREA Erasmus Mundus scholarship in digital arts, sound and image",
+"org": "DIGICREA Consortium",
+"reward": "Tuition-free study and €1,400 per month for 24 months for selected full-time scholarship holders.",
+"who": "Relevant arts, film, music, computing or related bachelor's degree or eligible final-year students; English at B2 or above and no previous EMJM scholarship.",
+"how": "Choose either sound/music or image in the eCandidat portal. Submit an English portfolio and application including a two-minute introduction, CV and certified degree documents; deadline February 17 at 23:00 French time.",
+"ko": {
+"title": "유럽 DIGICREA 디지털 창작 석사 장학금",
+"reward": "등록금 면제와 24개월간 월 1,400유로(약 201만 원)를 지원해요.",
+"who": "관련 예술·영화·음악·컴퓨터과학 등 학사 또는 학위 취득 예정자, 영어 B2 이상, 이전 EMJM 장학금 수혜자는 제외",
+"how": "음향·음악 또는 이미지 트랙 하나를 골라 포트폴리오·2분 이내 소개 영상·학력 증빙 등을 제출해요. 한국 시각 2월 18일 07시 마감이며, 현지 여비·숙식은 지급받은 장학금으로 부담해요."
+},
+"end": "2027-02-18",
+"url": "https://master-digicrea.univ-st-etienne.fr/en/join-digicrea/how-to-apply.html",
+"open": [
+"*"
+],
+"mode": "onsite",
+"submit": [
+"form",
+"design",
+"video"
+],
+"apply_lang": "en",
+"created": 1796909785413
+},
+{
+"id": "w20261210-17",
+"cat": "scholar",
+"country": "GL",
+"title": "EU-CORE Erasmus Mundus scholarship for renewable energy control systems",
+"org": "EU-CORE Consortium",
+"reward": "EMJM awardees receive a tuition waiver and €1,400 monthly for the 24-month programme.",
+"who": "Mechanical, electrical or process engineering graduates (minimum 180 ECTS or equivalent) with automatic control knowledge and documented English proficiency; graduation by July 31.",
+"how": "Open an application and upload certified degree records, English proof, CV, identity document and the consortium's motivation form. The EMJM round closes on January 31 at 23:59 GMT+1.",
+"ko": {
+"title": "EU-CORE 재생에너지 제어공학 석사 장학금",
+"reward": "EMJM 장학생은 등록금 전액과 24개월간 월 1,400유로(약 201만 원)를 받아요.",
+"who": "기계·전기·공정공학 학사(7월 31일 전 졸업), 자동제어 지식·영어 증빙 필요. 2021~2027년 EMJM 장학금 기존 수혜자는 제외",
+"how": "접수 포털에서 계정을 열고 이력서·신분증·성적표·영어 증빙과 지정 서식 지원동기를 올려요. 한국 시각 2월 1일 07시 59분 마감이며, 유럽 현지의 여비·비자·정착·생활비는 월 장학금에서 충당해요."
+},
+"end": "2027-02-01",
+"url": "https://eu-core.ec-nantes.fr/",
+"open": [
+"*"
+],
+"mode": "onsite",
+"submit": [
+"form",
+"writing"
+],
+"apply_lang": "en",
+"created": 1796909785414
+},
+{
+"id": "w20261210-18",
+"cat": "exchange",
+"country": "JP",
+"title": "Akiyoshidai International Art Village artist residency fellowship 2027",
+"org": "Akiyoshidai International Art Village",
+"reward": "A private room and studio for up to two months, with facilities and local exchange activities covered within budget.",
+"who": "Artists with external institutional funding, earlier AIAV residency selection/experience, or a qualifying institutional or committee recommendation; English or Japanese communication required.",
+"how": "Upload the online form with a zipped CV, project images, portfolio and any required funding or reference letter. The residency application closes January 17 at 23:59 JST.",
+"ko": {
+"title": "일본 아키요시다이 국제예술촌 예술가 교류 레지던시",
+"reward": "일본 야마구치에서 최대 2개월간 개인 숙소·작업실을 제공하고 현지 교류 프로그램 비용을 예산 내 지원해요.",
+"who": "기관 지원금, 과거 AIAV 레지던시 선정·체류 이력, 지정 기관 또는 위원의 추천 중 하나를 갖추고 영어나 일본어로 소통 가능한 예술가",
+"how": "포트폴리오·이력서·활동 구상 이미지와 해당 추천서 또는 지원금 증명을 압축해 온라인 양식으로 제출해요. 한국 시각 1월 17일 23시 59분 마감이며, 숙소는 제공하고 여비·생활비·개인 제작비는 본인 부담이에요."
+},
+"end": "2027-01-17",
+"url": "https://aiav.jp/fellowship-program-2027-application-form/",
+"open": [
+"*"
+],
+"mode": "onsite",
+"submit": [
+"form",
+"design"
+],
+"apply_lang": "en",
+"created": 1796909785415
+},
+{
+"id": "w20261210-19",
+"country": "GL",
+"cat": "job",
+"title": "CERN openlab Summer Student Programme 2027",
+"org": "CERN openlab",
+"reward": "Nine weeks on a computing project with a CHF 94 daily living allowance.",
+"how": "Send a CV, academic reference, proof of enrolment and transcript in English or French. Remain enrolled during the placement. CERN assists with visas and finding accommodation, and may cover travel depending on your circumstances.",
+"end": "2027-01-22",
+"url": "https://careers.cern/jobs/cern-openlab-summer-student-programme-2027/",
+"open": [
+"*"
+],
+"submit": [
+"form"
+],
+"apply_lang": "en",
+"mode": "onsite",
+"who": "Bachelor’s or master’s students with English proficiency, a strong computing background and six completed semesters by summer; previous CERN summer students and those with over three months at CERN are ineligible.",
+"ko": {
+"title": "CERN 오픈랩 2027 여름 컴퓨팅 인턴",
+"org": "유럽입자물리연구소 오픈랩",
+"reward": "9주 컴퓨팅 연구 프로젝트와 하루 94스위스프랑(약 14만 5천 원)의 생활비를 받아요.",
+"how": "영어 또는 프랑스어 이력서·추천서·재학증명서·성적표를 한국 시각 1월 22일 오전 7시 59분까지 내세요. 제네바 현장 근무로, 비자와 숙소 찾기는 기관이 돕고 여비는 개인 상황에 따라 지원해요.",
+"who": "영어로 일할 수 있는 컴퓨팅 관련 학부·석사생으로 여름까지 6학기를 마치고 근무 중 재학해야 해요. CERN 여름 프로그램 기참가자나 기존 CERN 근무가 3개월을 넘은 경우는 제외해요."
+},
+"created": 1796909785417
+},
+{
+"id": "w20261210-20",
+"country": "GL",
+"cat": "job",
+"title": "CERN Summer Student Programme 2027 — science and engineering",
+"org": "CERN",
+"reward": "Research placement in Geneva, physics lectures and a daily CHF 94 allowance.",
+"how": "Use Apply now to send a CV, enrolment certificate, transcript and academic reference in English or French. CERN assists with work permits and accommodation searches. Travel to Geneva may be covered depending on circumstances.",
+"end": "2027-01-22",
+"url": "https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/",
+"open": [
+"*"
+],
+"submit": [
+"form"
+],
+"apply_lang": "en",
+"mode": "onsite",
+"who": "Bachelor’s and master’s students in physics, engineering, computing or mathematics with good English and six semesters by summer. Previous summer participants or applicants with more than three months of CERN work are ineligible.",
+"ko": {
+"title": "CERN 2027 물리·공학 여름 연구 인턴",
+"org": "유럽입자물리연구소",
+"reward": "제네바 연구팀 실습과 물리학 강연, 하루 94스위스프랑(약 14만 5천 원)의 생활비를 제공해요.",
+"how": "한국 시각 1월 22일 오전 7시 59분까지 지원 페이지에서 영문 또는 불문 이력서·추천서·재학증명서·성적표를 제출해요. 현장 연구에 필요한 비자와 숙소 찾기를 돕고, 제네바행 여비는 개인별로 지원해요.",
+"who": "여름까지 6학기를 마치는 영어 가능 물리·공학·컴퓨터·수학 학부·석사생 대상이에요. CERN 여름 프로그램 기참가자와 3개월 초과 근무자는 제외해요."
+},
+"created": 1796909785418
+},
+{
+"id": "w20261210-21",
+"country": "JP",
+"cat": "job",
+"title": "University of Tokyo Research Internship Program 2027",
+"org": "University of Tokyo Graduate School of Science",
+"reward": "Six weeks of research, free housing and a JPY 140,000 allowance for participants from the Asia region under the GSS-UTRIP Scholarship.",
+"how": "Rank up to two host labs. Submit a personal statement, CV, transcript and English test results unless exempt, and arrange a professor’s recommendation. Obtain health insurance for the stay. The allowance helps with travel and daily costs; participants cover the excess.",
+"end": "2026-12-25",
+"url": "https://apps.adm.s.u-tokyo.ac.jp/UTRIP/",
+"open": [
+"*"
+],
+"submit": [
+"form",
+"writing"
+],
+"apply_lang": "en",
+"mode": "onsite",
+"who": "Natural science or related undergraduates enrolled outside Japan who have completed a full undergraduate year, will return to their university and can attend the full six weeks.",
+"ko": {
+"title": "도쿄대 UTRIP 2027 여름 자연과학 연구 인턴",
+"org": "도쿄대학교 이학계연구과",
+"reward": "일본 현지 6주 연구 실습과 무료 숙소를 제공하고, 아시아권 GSS 장학생은 14만 엔(약 115만 원)을 받아요.",
+"how": "희망 연구실을 최대 두 곳 고르고 지원동기·이력서·성적표·공인 영어성적(면제 가능)을 올려요. 교수 추천서까지 한국 시각 12월 25일 오후 5시 마감이며, 현지 보험은 필수이고 여비·생활비 중 지원금을 넘는 비용은 본인 부담이에요.",
+"who": "일본 밖 대학의 자연과학·관련 분야 학부생으로, 학부 1년 이상을 마치고 인턴 뒤 원 소속 학부로 돌아가야 해요."
+},
+"created": 1796909785419
+},
+{
+"id": "w20261210-22",
+"country": "KR",
+"cat": "conf",
+"title": "2027 코리아빌드위크 킨텍스 건축·인테리어 전시 무료 관람",
+"org": "메쎄이상",
+"reward": "2월 17~20일 일산 킨텍스 건축·인테리어 전문 전시회 무료입장이에요.",
+"how": "2월 16일 오후 11시 59분까지 동행인도 한 사람씩 일반 참관객으로 신청해요. 개막 전 카카오톡 바코드로 현장에서 입장권을 발급받고, 교통·숙박 지원은 안내에 명시돼 있지 않아요.",
+"end": "2027-02-16",
+"url": "https://koreabuild.co.kr/kintex/registration/",
+"open": [
+"KR"
+],
+"submit": [
+"form"
+],
+"apply_lang": "ko",
+"mode": "onsite",
+"who": "건축주, 인테리어 수요자, 언론, 학생 등 일반 참관객이에요.",
+"en": {
+"title": "Korea Build Week 2027 at KINTEX — free visitor registration",
+"org": "Messe Esang",
+"reward": "Free entry to the architecture and interior design exhibition in Goyang, 17–20 February.",
+"how": "Register each visitor by 23:59 KST on 16 February. Scan the admission barcode at the venue to collect a badge. Travel and accommodation support are not specified.",
+"who": "Building owners, interior design customers, press and students, among other general visitors."
+},
+"ko": {
+"who": "건축주, 인테리어 수요자, 언론, 학생 등 일반 참관객이에요."
+},
+"created": 1796909785420
 }
 ];
