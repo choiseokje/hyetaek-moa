@@ -149,8 +149,10 @@ class Page {
   }
 
   /** Evaluate an expression (or a function, called with no arguments) in the page; returns a JSON value. */
-  async evaluate(expression) {
-    const src = typeof expression === 'function' ? `(${expression})()` : expression;
+  /** Evaluate an expression, or call a function with one optional JSON-serialisable argument. */
+  async evaluate(expression, arg) {
+    const src = typeof expression === 'function'
+      ? `(${expression})(${arg === undefined ? '' : JSON.stringify(arg)})` : expression;
     const r = await this.send('Runtime.evaluate', { expression: src, returnByValue: true, awaitPromise: true });
     if (r.exceptionDetails) throw new Error(`evaluate: ${r.exceptionDetails.exception?.description ?? r.exceptionDetails.text}`);
     return r.result.value;
