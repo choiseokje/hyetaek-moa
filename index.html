@@ -355,7 +355,8 @@ function ghost(id,r){
   return '<article class="tk ghost'+(r.done?" done":"")+'" data-id="'+k+'"><div class="stub"><span class="dd ok">'+T("ended")+'</span>'+
     '<span class="cat">'+esc(sn.o||"")+'</span></div><div class="bd"><h3>'+esc(sn.t||T("gone"))+'</h3>'+
     (sn.e?'<span class="meta">'+esc(HM.dueText(sn.e,today(),lang))+'</span>':"")+
-    '<div class="acts"><button class="ab dn" type="button" data-a="done" data-id="'+k+'" aria-pressed="'+!!r.done+'">'+T(r.done?"doneOn":"done")+'</button>'+
+    '<div class="acts"><button class="ab sv" type="button" data-a="saved" data-id="'+k+'" aria-pressed="'+!!r.saved+'">'+T(r.saved?"saved":"save")+'</button>'+
+    '<button class="ab dn" type="button" data-a="done" data-id="'+k+'" aria-pressed="'+!!r.done+'">'+T(r.done?"doneOn":"done")+'</button>'+
     '<button class="ab wn" type="button" data-a="won" data-id="'+k+'" aria-pressed="'+!!r.won+'">'+T(r.won?"wonOn":"won")+'</button>'+
     (url?'<a class="ab go" href="'+esc(url)+'" target="_blank" rel="noopener">'+T("go")+'</a>':"")+'</div></div></article>';
 }
@@ -363,7 +364,7 @@ const SUBC={photo:["사진","Photo"],writing:["글","Writing"],video:["영상","
 const RL={ko:{org:"주최",prize:"상금·혜택",ctry:"참여 나라",submit:"제출물",apply:"신청 언어",who:"대상",mode:"참여 방식",end:"마감",world:"전 세계",exOpen:x=>" (제외: "+x+")",unknown:"확인 필요",onsite:"현지 참석",online:"온라인",both:"온라인 또는 현지",ok:x=>x+"에서 참여 가능",intl:"국제",more:x=>"더 보기 · 남은 "+x+"건",apEn:"영어 신청",apKo:"한국어 신청",apAny:"언어 무관"},en:{org:"Host",prize:"Prize",ctry:"Open to",submit:"Submit",apply:"Language",who:"Who",mode:"How",end:"Deadline",world:"Worldwide",exOpen:x=>" (except "+x+")",unknown:"Check details",onsite:"On site",online:"Online",both:"Online or on site",ok:x=>"Open in "+x,intl:"International",more:x=>"Show more · "+x+" left",apEn:"English",apKo:"Korean",apAny:"Any language"}};
 const rl=k=>(RL[lang]||RL.en)[k];
 const dnC={};
-const dnName=c=>{const k=lang==="ko"?"ko":"en";if(!dnC[k])dnC[k]=new Intl.DisplayNames([k],{type:"region",fallback:"code"});return dnC[k].of(c)};
+const dnName=c=>{try{const k=lang==="ko"?"ko":"en";if(!dnC[k])dnC[k]=new Intl.DisplayNames([k],{type:"region",fallback:"code"});return dnC[k].of(c)}catch(e){return String(c)}};
 const openText=d=>{const o=HM.openOf(d);if(!o)return rl("unknown");
   const ex=Array.isArray(d.except)?d.except.filter(x=>typeof x==="string"):[];
   if(o.includes("*"))return rl("world")+(ex.length?rl("exOpen")(ex.map(dnName).join(", ")):"");
@@ -458,8 +459,9 @@ function render(){
     T({saved:"mSaved",done:"mDone",won:"mWon"}[k])+'<i>'+cntM[k]+'</i></button>').join("");
   const M=Object.keys(mine).filter(id=>mine[id][mtab]).map(id=>{const r=mine[id],d=byId.get(id);
     return {id,r,d,p:d||{id,end:(r.s&&typeof r.s.e==="string")?r.s.e:"",created:r.at||0}}});
-  M.sort((a,b)=>byDue(a.p,b.p));
-  $("#mlist").innerHTML=M.length?M.map(x=>x.d?card(x.d):ghost(x.id,x.r)).join(""):'<div class="empty">'+T({saved:"eSaved",done:"eDone",won:"eWon"}[mtab])+'</div>';
+  const ended=x=>{if(!x.d)return true;const n=dleft(x.d);return n!==null&&n<0};
+  M.sort((a,b)=>{const ea=ended(a),eb=ended(b);if(ea!==eb)return ea?1:-1;if(!ea)return byDue(a.p,b.p);return String(b.p.end||"").localeCompare(String(a.p.end||""))});
+  $("#mlist").innerHTML=M.length?M.map(x=>{try{return x.d?card(x.d):ghost(x.id,x.r)}catch(e){console.error("mine "+x.id+": "+(e&&e.message));return ghost(x.id,x.r)}}).join(""):'<div class="empty">'+T({saved:"eSaved",done:"eDone",won:"eWon"}[mtab])+'</div>';
 }
 function applyLang(){
   document.documentElement.lang=lang;

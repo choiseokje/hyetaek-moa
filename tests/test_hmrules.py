@@ -127,6 +127,12 @@ class Validation(unittest.TestCase):
         errors, _ = validate_item(item(end="2027-02-30"), ctx())
         self.assertIn("end", fields(errors))
 
+    def test_id_must_be_a_nonempty_string(self):
+        for bad in (123, "", None, "a b"):
+            with self.subTest(id=bad):
+                self.assertIn("id", fields(validate_item(item(id=bad), ctx())[0]))
+        self.assertEqual(validate_item(item(id="w20261211-01"), ctx())[0], [])
+
     def test_country_must_be_iso_or_gl(self):
         self.assertEqual(validate_item(item(country="FR"), ctx())[0], [])
         self.assertIn("country", fields(validate_item(item(country="UK"), ctx())[0]))

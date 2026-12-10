@@ -78,6 +78,25 @@ describe('내 응모함', { skip }, () => {
     assert.deepEqual(page.errors, []);
   });
 
+  test('a saved deal that left the list can still be unsaved', T, async (t) => {
+    const mine = { 'gone-s': { saved: true, at: 1, s: { t: '지워진 찜', o: '주최', u: 'https://example.com/s', e: '2026-12-01' } } };
+    const page = await openApp(ctx, t, { hash: '#mine', storage: { 'hm.mine': mine, 'hm.ctry': 'KR', 'hm.v': '2' } });
+    assert.equal((await tabCounts(page)).saved, '1');
+    await page.click('#mlist button[data-a="saved"][data-id="gone-s"]');
+    await page.waitFor('document.querySelector(\'#mtabs .chip[data-m="saved"] i\').textContent === "0"');
+    assert.equal((await mineOf(page))['gone-s'].saved, false);
+  });
+
+  test('live saved deals come first, then ended ones, newest end first', T, async (t) => {
+    const mine = {
+      'gone-old': { saved: true, at: 1, s: { t: '오래전 끝남', e: '2026-11-01' } },
+      'gone-new': { saved: true, at: 2, s: { t: '최근 끝남', e: '2026-12-05' } },
+      k1: { saved: true, at: 3 },
+    };
+    const page = await openApp(ctx, t, { hash: '#mine', storage: { 'hm.mine': mine, 'hm.ctry': 'KR', 'hm.v': '2' } });
+    assert.deepEqual(await ids(page), ['k1', 'gone-new', 'gone-old']);
+  });
+
   test('a stored value that is not an object is ignored, not fatal', T, async (t) => {
     const page = await openApp(ctx, t, { storage: { 'hm.mine': '5', 'hm.ctry': 'KR', 'hm.v': '2' } });
     assert.equal(await page.evaluate(() => document.documentElement.dataset.boot), 'done');

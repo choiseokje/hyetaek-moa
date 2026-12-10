@@ -60,6 +60,7 @@ KST = timezone(timedelta(hours=9))
 _CODE = re.compile(r"[A-Z]{2}")
 _LANG = re.compile(r"[a-z]{2}")
 _DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
+_ID = re.compile(r"[A-Za-z0-9_-]+")
 
 Issue = namedtuple("Issue", "id field msg")
 
@@ -191,6 +192,8 @@ def validate_item(d, ctx: Ctx):
     for k in REQUIRED:
         if k not in d:
             err(k, "필드가 없음")
+    if "id" in d and not (isinstance(d["id"], str) and _ID.fullmatch(d["id"])):
+        err("id", f"값 이상 {d['id']!r} (영문·숫자·_·- 로 된 문자열)")
     for k in ("title", "org"):
         if k in d and not (isinstance(d[k], str) and d[k].strip()):
             err(k, "비어 있거나 문자열이 아님")
