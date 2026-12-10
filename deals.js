@@ -1397,14 +1397,14 @@ window.DEALS=[
 "cat": "event",
 "title": "Marriott Bonvoy Super Bowl Sleepover Suite Sweepstakes",
 "org": "Marriott International",
-"reward": "Weekly prizes and a trip for two to Super Bowl LXI",
+"reward": "Trip for two to Super Bowl LXI (ARV $20,250), five $500 finalist gift cards and three $100 gift cards a week",
 "end": "2026-12-15",
-"how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
+"how": "Register on the entry page with your Marriott Bonvoy member number, or sign up for a free Bonvoy account; one entry per account carries into later drawings. Open to residents aged 18+ of the US/DC, Australia (excl. South Australia), Brazil, Canada, France, Germany, Mexico, Spain and the UK. Five finalists submit a 30-60 second video and Marriott judges them to pick the winner.",
 "url": "https://www.joinmarriottbonvoy.com/superbowlsleepoversuite/EN",
 "ko": {
 "title": "Marriott International 경품 추첨",
-"reward": "슈퍼볼 2인 여행과 주간 경품",
-"how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
+"reward": "슈퍼볼 LXI 2인 여행 1명(약 2,800만 원), 결선 5명 500달러 상품권, 매주 100달러 상품권 3명",
+"how": "응모 페이지에서 메리어트 본보이 회원번호로 등록하거나 무료로 회원 가입하면 응모돼요(계정당 1회, 이후 추첨에도 자동 포함). 미국·캐나다·영국·독일 등 9개국 거주 만 18세 이상이 대상이고 한국은 빠져요. 결선 5명은 30~60초 영상을 내고 심사로 1명을 뽑아요."
 },
 "created": 1796825000118
 },
@@ -1703,14 +1703,14 @@ window.DEALS=[
 "cat": "event",
 "title": "BEHR Rate & Win Sweepstakes 2026",
 "org": "Behr Paint",
-"reward": "$1,000 Home Depot eGift card",
+"reward": "One $1,000 Home Depot eGift card (1 winner)",
 "end": "2026-12-31",
-"how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
+"how": "Write and submit a rating and review of a BEHR product on behr.com's ratings and reviews page with your email; only reviews that get posted count. One entry per person/email for the whole year. Open to legal residents of the 50 US states and DC aged 18+. The rules also give a free alternate entry.",
 "url": "https://www.behr.com/binaries/content/assets/behrbrxm/web/pdfs/2026-rate-and-win-rules-and-regs.pdf#page=1",
 "ko": {
 "title": "Behr Paint 경품 추첨",
-"reward": "홈디포 기프트카드 1,000달러",
-"how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
+"reward": "홈디포 e기프트카드 1,000달러(약 140만 원) 1명",
+"how": "behr.com 평점·리뷰 페이지에서 BEHR 제품 리뷰를 이메일과 함께 써서 내요. 게시된 리뷰만 응모로 인정되고 1인(이메일) 1회예요. 미국 50개 주·DC 거주 만 18세 이상 대상이에요. 규정에 무료 대체 응모 방법도 있어요."
 },
 "created": 1796825000136
 },
@@ -1798,23 +1798,6 @@ window.DEALS=[
 "how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
 },
 "created": 1796825000141
-},
-{
-"id": "u032",
-"country": "US",
-"cat": "event",
-"title": "Customer Survey Sweepstakes December 2026",
-"org": "Edikted",
-"reward": "Ten $250 store credits",
-"end": "2026-12-31",
-"how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://edikted.com/pages/edikted-customer-survey-sweepstakes-official-rules-december-2026",
-"ko": {
-"title": "Edikted 경품 추첨",
-"reward": "스토어 크레딧 250달러 10명",
-"how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
-},
-"created": 1796825000142
 },
 {
 "id": "u033",
