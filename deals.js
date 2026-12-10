@@ -4858,5 +4858,221 @@ window.DEALS=[
 "how": "Open to teams of 4–5 people aged 19–34; apply through the application form. Teams must be able to attend the summit on March 1, 2027."
 },
 "created": 1796856722720
+},
+{
+"id": "a20261210-26",
+"country": "KR",
+"cat": "event",
+"title": "착한가격업소 이용자 만족도 설문",
+"org": "행정안전부",
+"reward": "아이스크림 상품권 1만 원(우수 의견 3명), 편의점 상품권 5천 원(추첨 100명)",
+"end": "2026-12-16",
+"how": "공지의 설문에서 착한가격업소와 홈페이지에 대한 의견을 남겨요. 경품을 받으려면 휴대전화번호를 입력하고 개인정보 이용에 동의해요.",
+"url": "https://goodprice.go.kr/cmnt/boardInfo.do?bbsId=BBSCTT_00101&bbscttSn=68",
+"en": {
+"title": "Good Price Stores feedback survey",
+"org": "Ministry of the Interior and Safety",
+"reward": "Three KRW 10,000 ice cream vouchers for selected comments and 100 KRW 5,000 convenience store vouchers by draw",
+"how": "Complete the linked survey about the stores and website. Provide a mobile number and consent to enter for a voucher."
+},
+"created": 1796867336479
+},
+{
+"id": "a20261210-27",
+"country": "KR",
+"cat": "event",
+"title": "인천 공공디자인 시민 설문",
+"org": "인천광역시 도시디자인과",
+"reward": "스타벅스 커피 쿠폰 5천 원권(100명)",
+"end": "2026-12-23",
+"how": "인천에 살거나 인천에서 일하거나 공부한다면 온라인 설문에 참여할 수 있어요. 추첨을 원하면 마지막에 이름과 연락처를 남겨요.",
+"url": "https://www.incheon.go.kr/IC010101/view?curPage=1&nttNo=2046398",
+"en": {
+"title": "Incheon public design survey",
+"org": "Incheon Metropolitan City",
+"reward": "KRW 5,000 Starbucks coffee vouchers for 100 respondents",
+"how": "Incheon residents and people who work, study or regularly spend time in the city can respond online. Leave your name and contact details at the end to enter the draw."
+},
+"created": 1796867336480
+},
+{
+"id": "a20261210-28",
+"country": "KR",
+"cat": "free",
+"title": "성동 AI 윤리 무료 온라인 강연",
+"org": "성동 AI·미래기술체험센터",
+"reward": "최재붕 교수 온라인 강연 무료 수강(선착순 300명)",
+"end": "2026-12-11",
+"how": "12월 11일 낮 12시까지 성동구청에서 온라인 회차를 신청해요. 12월 13일 오후 2~4시 강연을 볼 수 있는 링크를 문자로 받아요.",
+"url": "https://www.sd.go.kr/booking/webEduDetail.do?cpn=1&eduMngNo=1038&key=4833&searchCnd=eduName",
+"en": {
+"title": "Free online lecture on AI and fairness",
+"org": "Seongdong AI and Future Technology Experience Center",
+"reward": "Free livestream with Professor Choi Jae-bung for the first 300 registrants",
+"how": "Register for the online session by noon on December 11, Korea time. The center texts participants the link for the December 13 lecture, 2–4 p.m."
+},
+"created": 1796867336481
+},
+{
+"id": "a20261210-29",
+"country": "US",
+"cat": "event",
+"title": "Kinder Bueno game-day giveaway",
+"org": "Ferrero U.S.A., Inc.",
+"reward": "US$50,000 grand prize and instant-win prizes",
+"end": "2027-02-28",
+"how": "Residents aged 18+ in the 50 US states, DC or Puerto Rico can submit the free online form once a day for an instant-win play and a grand-prize entry.",
+"url": "https://www.kinder.com/us/en/xp/game-day-sweeps/index.php",
+"ko": {
+"title": "킨더 부에노 경기 관람 경품 이벤트",
+"org": "페레로 미국",
+"reward": "1등 5만 달러와 즉석 당첨 경품",
+"how": "미국 50개 주·워싱턴 DC·푸에르토리코에 거주하는 만 18세 이상이 대상이에요. 하루 한 번 무료 온라인 양식을 제출하면 즉석 당첨과 1등 추첨에 함께 응모해요."
+},
+"created": 1796867336482
+},
+{
+"id": "a20261210-30",
+"country": "JP",
+"cat": "contest",
+"title": "Misawa city photo contest",
+"org": "三沢市ケーブルテレビジョン",
+"reward": "Certificates, trophies and a choice of Misawa specialties for the top three photos",
+"end": "2026-12-31",
+"how": "Use the city's free online form to submit an original, unpublished JPEG taken in Misawa. Photos entered in other contests are ineligible. Files must be 1–10 MB.",
+"url": "https://www.city.misawa.lg.jp/index.cfm/19,54904,88,733,html",
+"ko": {
+"title": "미사와시 풍경 사진 공모전",
+"org": "미사와시 케이블TV",
+"reward": "입상작 3점에 상장·트로피·미사와 특산품",
+"how": "미사와시에서 직접 찍은 미발표 사진을 시청 온라인 양식으로 보내요. 다른 공모전에 낸 적이 없는 1~10MB JPEG 사진을 무료로 출품할 수 있어요."
+},
+"created": 1796867336483
+},
+{
+"id": "a20261210-31",
+"country": "JP",
+"cat": "point",
+"title": "d Point Club hashtag giveaway",
+"org": "NTT DOCOMO",
+"reward": "Limited-use d points: 110,000 for 2 winners, 11,000 for 15 and 1,100 for 392",
+"end": "2026-12-18",
+"how": "Follow @dpoint_club on a public X account and use the button on the campaign post to post the required hashtag. Winners need a registered d account and free d Point Club membership to receive points.",
+"url": "https://dpoint.docomo.ne.jp/cp_sns/dpc/dpcx_cp_dpoint2/",
+"ko": {
+"title": "도코모 d포인트 해시태그 이벤트",
+"org": "NTT 도코모",
+"reward": "기간·용도 한정 d포인트 11만 점(2명), 1만 1천 점(15명), 1,100점(392명)",
+"how": "공개 X 계정으로 @dpoint_club를 팔로우하고 행사 게시물의 버튼으로 지정 해시태그를 올려요. 당첨 포인트를 받으려면 d계정과 무료 d포인트클럽 가입·이용자 등록이 필요해요."
+},
+"created": 1796867336484
+},
+{
+"id": "a20261210-32",
+"country": "CN",
+"cat": "contest",
+"title": "Travel photography in China: 2026 open call",
+"org": "中国摄影出版传媒有限责任公司",
+"reward": "Selected works may appear in the annual photography book and touring exhibition",
+"end": "2026-12-31",
+"how": "Upload your own travel photo taken in China to the FOTOBANG call. Include the shooting date and location and a description of up to 200 Chinese characters. Entry is free.",
+"url": "https://zg.fotobang.com/activity/5LQ1aSiYR7lnpBZB",
+"ko": {
+"title": "중국 여행 사진·영상 공모전",
+"org": "중국촬영출판전매유한책임공사",
+"reward": "우수작 사진 연감 수록 및 순회 전시 기회",
+"how": "중국에서 직접 찍은 여행 사진을 FOTOBANG에 무료로 출품할 수 있어요. 사진에는 촬영 날짜와 장소, 200자 이내의 설명을 붙여요."
+},
+"created": 1796867336485
+},
+{
+"id": "a20261210-34",
+"country": "GB",
+"cat": "contest",
+"title": "LCE Photographer of the Year 2027",
+"org": "London Camera Exchange",
+"reward": "£500 in LCE vouchers for each category winner and an extra £2,500 in vouchers for the overall winner",
+"end": "2027-01-20",
+"how": "Photographers aged 18+ can upload one original image per category for free. Entries are accepted worldwide, but only UK residents can receive prizes.",
+"url": "https://poty.lcegroup.co.uk/faq/",
+"ko": {
+"title": "런던 카메라 익스체인지 올해의 사진가 공모전",
+"org": "런던 카메라 익스체인지",
+"reward": "부문별 우승자에게 상품권 500파운드, 종합 우승자에게 상품권 2,500파운드 추가",
+"how": "만 18세 이상이면 공식 사이트에 부문별로 직접 찍은 사진을 한 장씩 무료 출품할 수 있어요. 해외에서도 출품할 수 있지만 상품은 영국 거주자에게 지급해요."
+},
+"created": 1796867336487
+},
+{
+"id": "a20261210-35",
+"country": "GB",
+"cat": "event",
+"title": "Pepsi Christmas advent calendar",
+"org": "PepsiCo International Limited",
+"reward": "Pepsi merchandise, Winter Wonderland ticket pairs and £10 KFC or Pizza Hut vouchers",
+"end": "2026-12-24",
+"how": "UK residents aged 18+, excluding the Channel Islands and Isle of Man, can sign in to a free JOY account and open that day's door once between 7 a.m. and 11 p.m. GMT.",
+"url": "https://www.joy-pepsico.eu/en-gb/brands/pepsi/promotions/advent-calendar",
+"ko": {
+"title": "펩시 크리스마스 어드벤트 캘린더",
+"org": "펩시코 인터내셔널",
+"reward": "펩시 굿즈, 윈터 원더랜드 2인 입장권, KFC 또는 피자헛 10파운드 이용권",
+"how": "영국 거주 만 18세 이상이 대상이며 채널 제도·맨섬은 제외돼요. 무료 JOY 계정으로 로그인해 영국시간 오전 7시~오후 11시에 그날의 문을 한 번 열어요."
+},
+"created": 1796867336488
+},
+{
+"id": "a20261210-36",
+"country": "DE",
+"cat": "event",
+"title": "ProSafeCon Christmas quiz",
+"org": "ProSafeCon GmbH",
+"reward": "Amazon vouchers: one €50, two €20 and three €10 prizes",
+"end": "2026-12-31",
+"how": "German residents aged 16+ can solve seven quiz posts released through December 22. Submit the seven-character code and an email address once by December 31. Minors need guardian consent.",
+"url": "https://prosafecon.de/weihnachtsgewinnspiel-teilnahmebedingungen-2026/",
+"ko": {
+"title": "프로세이프콘 크리스마스 퀴즈",
+"org": "프로세이프콘",
+"reward": "아마존 상품권 50유로(1명), 20유로(2명), 10유로(3명)",
+"how": "독일 거주 만 16세 이상이 참여할 수 있어요. 12월 22일까지 공개되는 퀴즈 7개의 답을 순서대로 모아 코드와 이메일을 제출해요. 미성년자는 보호자 동의가 필요해요."
+},
+"created": 1796867336489
+},
+{
+"id": "a20261210-37",
+"country": "AU",
+"cat": "event",
+"title": "Hachette Christmas book pack",
+"org": "Hachette Australia",
+"reward": "One winner receives the publisher's Christmas book and puzzle pack",
+"end": "2027-01-04",
+"how": "Australian residents can complete the publisher's online entry form by 5 p.m. on January 4. Entrants under 18 need a parent or guardian's permission.",
+"url": "https://www.hachette.com.au/win/entryform?id=1514",
+"ko": {
+"title": "아셰트 크리스마스 도서 꾸러미",
+"org": "아셰트 오스트레일리아",
+"reward": "1명에게 소설·논픽션·퍼즐 등이 담긴 꾸러미",
+"how": "호주 거주자는 1월 4일 오후 5시까지 출판사 응모 양식을 작성해요. 만 18세 미만은 부모 또는 보호자 동의가 필요해요."
+},
+"created": 1796867336490
+},
+{
+"id": "a20261210-38",
+"country": "AU",
+"cat": "event",
+"title": "Maxwell & Williams Christmas Instagram giveaway",
+"org": "H.A.G. Imports Pty Ltd (Maxwell & Williams)",
+"reward": "One prize pack per day, with contents listed in each day's post",
+"end": "2026-12-12",
+"how": "Australian residents aged 18+ with a public Instagram account can follow @maxwellandwilliamsofficial, like that day's post, answer its question in a comment and tag at least one friend. Each draw closes at 11:59 p.m. AEDT on its day.",
+"url": "https://maxwellandwilliams.com.au/page/12-days-xmas-terms",
+"ko": {
+"title": "맥스웰 앤 윌리엄스 크리스마스 선물 추첨",
+"org": "맥스웰 앤 윌리엄스",
+"reward": "하루 한 명에게 해당 날짜 게시물의 선물 꾸러미",
+"how": "호주 거주 만 18세 이상이면 공개 인스타그램 계정으로 공식 계정을 팔로우하고 당일 게시물에 좋아요를 눌러요. 질문에 댓글로 답하며 친구 한 명 이상을 태그해요. 매일 호주 동부 서머타임 오후 11시 59분에 마감해요."
+},
+"created": 1796867336491
 }
 ];
