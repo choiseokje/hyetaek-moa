@@ -26,7 +26,7 @@ import hmrules as R  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 # 이 시각 이후에 넣은 항목에 설계 v1.3 규칙(한국 참여 가능, 해외 항목의 open·ko·근거, 마감일)을 적용한다.
-RULES_V2_MS = 1796990400000  # 2026-12-11 21:00 KST (자리값. 계획 A5에서 푸시 직전 시각으로 바꾼다)
+RULES_V2_MS = 1796908526455  # 2026-12-10 22:15 KST (설계 v1.3 규칙을 올린 시각, 계획 A5)
 # 이 시각 이후에 넣은 항목의 응모 안내(how, ko.how)가 다른 항목과 같으면 경고한다(협업메모 안건 1).
 QUALITY_CUTOFF_MS = 1796904000000  # 2026-12-10 21:00 KST
 NEW_TILES = R.CATS_NEW  # 새 6칸의 칸 키는 cat 값과 같다
