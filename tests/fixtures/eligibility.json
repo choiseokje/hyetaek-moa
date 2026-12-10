@@ -1,0 +1,43 @@
+{
+  "_note": "Shared by tests/test_hmrules.py (Python) and tests/parity.test.mjs (JS). Both must give the same answers. Spec 6.3.",
+  "join": [
+    {"item": {"country": "US"}, "home": "KR", "expect": false},
+    {"item": {"country": "US"}, "home": "US", "expect": true},
+    {"item": {"country": "US"}, "home": "all", "expect": true},
+    {"item": {"country": "GL"}, "home": "KR", "expect": true},
+    {"item": {"country": "GL"}, "home": "JP", "expect": true},
+    {"item": {"country": "GL", "open": null}, "home": "KR", "expect": true},
+    {"item": {"country": "US", "open": ["*"]}, "home": "KR", "expect": true},
+    {"item": {"country": "US", "open": ["*"], "except": ["KR"]}, "home": "KR", "expect": false},
+    {"item": {"country": "US", "open": ["*"], "except": ["KR"]}, "home": "JP", "expect": true},
+    {"item": {"country": "US", "open": ["*"], "except": ["KR"]}, "home": "all", "expect": true},
+    {"item": {"country": "GL", "open": ["US"]}, "home": "KR", "expect": false},
+    {"item": {"country": "GL", "open": ["US"]}, "home": "US", "expect": true},
+    {"item": {"country": "DE", "open": ["KR"]}, "home": "KR", "expect": true},
+    {"item": {"country": "DE", "open": ["KR"]}, "home": "DE", "expect": false},
+    {"item": {"country": "KR"}, "home": "KR", "expect": true},
+    {"item": {"country": "KR"}, "home": "US", "expect": false},
+    {"item": {"country": "US", "open": []}, "home": "KR", "expect": false},
+    {"item": {"country": "US", "open": []}, "home": "US", "expect": false},
+    {"item": {"country": "US", "open": "KR"}, "home": "KR", "expect": false},
+    {"item": {"country": "US", "open": {}}, "home": "KR", "expect": false},
+    {"item": {"country": "US", "open": ["kr"]}, "home": "KR", "expect": false},
+    {"item": {"country": "FR", "open": ["*"], "except": "KR"}, "home": "KR", "expect": false}
+  ],
+  "tile": [
+    {"cat": "event", "tile": "event"},
+    {"cat": "contest", "tile": "contest"},
+    {"cat": "hackathon", "tile": "hackathon"},
+    {"cat": "scholar", "tile": "scholar"},
+    {"cat": "edu", "tile": "edu"},
+    {"cat": "conf", "tile": "conf"},
+    {"cat": "exchange", "tile": "exchange"},
+    {"cat": "job", "tile": "job"},
+    {"cat": "free", "tile": "life"},
+    {"cat": "point", "tile": "life"},
+    {"cat": "coupon", "tile": "life"},
+    {"cat": "public", "tile": "life"},
+    {"cat": "foo", "tile": ""},
+    {"cat": "", "tile": ""}
+  ]
+}
