@@ -618,7 +618,7 @@ window.DEALS=[
 "reward": "LG 스탠바이미·치킨·커피 쿠폰 등",
 "end": "2026-12-29",
 "how": "지식배움터에 가입해 AI 강의를 수료하고 네이버폼을 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://form.naver.com/response/7TM0w3oCEgb",
 "created": 1796825000008
 },
 {
@@ -826,18 +826,6 @@ window.DEALS=[
 "created": 1796825000025
 },
 {
-"id": "k027",
-"country": "KR",
-"cat": "event",
-"title": "뷰티 설문 이벤트",
-"org": "러븀",
-"reward": "신세계상품권 30만원 등 33명",
-"end": "2026-12-27",
-"how": "프로필 링크에서 뷰티 설문 폼을 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000027
-},
-{
 "id": "k028",
 "country": "KR",
 "cat": "event",
@@ -860,18 +848,6 @@ window.DEALS=[
 "how": "팔로우 후 게시물을 리그램하고 친구를 태그해요.",
 "url": "https://www.eventhouse.kr/site/",
 "created": 1796825000029
-},
-{
-"id": "k030",
-"country": "KR",
-"cat": "event",
-"title": "숨은 오타 찾기 이벤트",
-"org": "놀자대게",
-"reward": "스타벅스 아메리카노 20명",
-"end": "2026-12-27",
-"how": "팔로우 후 찾은 오타를 댓글로 남겨요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000030
 },
 {
 "id": "k031",
@@ -1170,7 +1146,7 @@ window.DEALS=[
 "reward": "메가커피 기프티콘 20명",
 "end": "2026-12-28",
 "how": "사보 퀴즈와 설문에 참여하고 폼을 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://sabo.samchully.co.kr/202612/event.php",
 "created": 1796825000055
 },
 {
@@ -1220,18 +1196,6 @@ window.DEALS=[
 "how": "우수 혁신과제 투표에 참여해요.",
 "url": "https://www.eventhouse.kr/site/",
 "created": 1796825000060
-},
-{
-"id": "k061",
-"country": "KR",
-"cat": "event",
-"title": "새빛공원 페스티벌 의견조사",
-"org": "수원시",
-"reward": "메가커피 기프티콘",
-"end": "2026-12-30",
-"how": "의견조사에 참여해요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000061
 },
 {
 "id": "k062",
@@ -1647,10 +1611,10 @@ window.DEALS=[
 "cat": "contest",
 "title": "2026 쟈뎅 까페모리 숏폼 공모전",
 "org": "쟈뎅",
-"reward": "",
+"reward": "대상 아이폰 듀오 256GB 1명, 최우수상 소니 헤드셋 2명, 장려상 올리브영 5만 원권 30명",
 "end": "2026-12-27",
 "how": "공모전 안내 페이지에서 접수해요.",
-"url": "https://thinkyou.co.kr/contest/68494/",
+"url": "https://docs.google.com/forms/d/e/1FAIpQLSdhJADq8tmYTUoCOomf6F9cpRfFSDJ6vATnq6bh28kJ7Y0QZA/viewform?usp=send_form",
 "created": 1796825000097
 },
 {
@@ -1714,27 +1678,15 @@ window.DEALS=[
 "created": 1796825000103
 },
 {
-"id": "k104",
-"country": "KR",
-"cat": "contest",
-"title": "2026년 과학영재교육 페스티벌",
-"org": "과학기술정보통신부",
-"reward": "",
-"end": "2026-12-25",
-"how": "안내 페이지에서 신청해요.",
-"url": "https://thinkyou.co.kr/contest/68508/",
-"created": 1796825000104
-},
-{
 "id": "k105",
 "country": "KR",
 "cat": "contest",
 "title": "픽콘 캠퍼스 크루 4기 대학생 서포터즈",
 "org": "픽콘",
-"reward": "",
+"reward": "후기 3편 작성 시 활동 수료증",
 "end": "2026-12-27",
 "how": "서포터즈 모집 안내 페이지에서 지원해요.",
-"url": "https://thinkyou.co.kr/contest/68474/",
+"url": "https://pickcon.kr/crew/",
 "created": 1796825000105
 },
 {
@@ -1743,10 +1695,10 @@ window.DEALS=[
 "cat": "contest",
 "title": "모인 글로벌 프렌즈 24기 모집",
 "org": "모인",
-"reward": "",
+"reward": "콘텐츠 제작비 최대 6만 원, 미션 완료 시 공식 수료증 등",
 "end": "2026-12-29",
 "how": "대외활동 모집 안내 페이지에서 지원해요.",
-"url": "https://thinkyou.co.kr/extAct/68467/",
+"url": "https://themoin.com/blog/%EC%84%9C%ED%8F%AC%ED%84%B0%EC%A6%88-%EB%AA%A8%EC%A7%91-%EB%AA%A8%EC%9D%B8-%EA%B8%80%EB%A1%9C%EB%B2%8C-%ED%94%84%EB%A0%8C%EC%A6%88-%EB%AA%A8%EA%B8%80%EC%A6%88-24%EA%B8%B0-%EB%AA%A8%EC%A7%91/",
 "created": 1796825000106
 },
 {
@@ -2605,7 +2557,7 @@ window.DEALS=[
 "reward": "8-day cruise for two with airfare",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.vikingcruises.com/sweepstakes-details/europe-north-america-sweepstakes/terms.html",
 "ko": {
 "title": "Viking 경품 추첨",
 "reward": "8일 크루즈 2인 (항공 포함)",
@@ -2621,12 +2573,12 @@ window.DEALS=[
 "org": "Havila Voyages",
 "reward": "Four voyages for two",
 "end": "2026-12-31",
-"how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"how": "Answer the question and subscribe to the newsletter on the official entry form. Open to adults in eligible countries.",
+"url": "https://www.havilavoyages.com/en/advent-calendar",
 "ko": {
 "title": "Havila Voyages 경품 추첨",
 "reward": "노르웨이 연안 항해 2인 4명",
-"how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
+"how": "공식 양식에서 질문에 답하고 뉴스레터를 신청해요. 참가가 허용되는 국가의 만 18세 이상이 대상이에요."
 },
 "created": 1796825000161
 },
@@ -2954,23 +2906,6 @@ window.DEALS=[
 "created": 1796825000180
 },
 {
-"id": "u071",
-"country": "US",
-"cat": "event",
-"title": "Holiday Wish and Win Sweepstakes",
-"org": "The Tennessean",
-"reward": "$10,000 cash",
-"end": "2026-12-31",
-"how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://www.sweepstakesradar.com/listing/the-tennessean-holiday-wish-and-win-sweepstakes-10000-cash",
-"ko": {
-"title": "The Tennessean 경품 추첨",
-"reward": "현금 1만 달러",
-"how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
-},
-"created": 1796825000181
-},
-{
 "id": "u072",
 "country": "US",
 "cat": "event",
@@ -2993,13 +2928,13 @@ window.DEALS=[
 "cat": "event",
 "title": "2026 North America Tour Sweepstakes",
 "org": "Warren Miller",
-"reward": "Heli-ski experience for 4 ($13,666)",
+"reward": "Heli-ski experience for the winner and two guests ($13,666 prize package)",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://www.sweepstakesradar.com/listing/warren-miller-2026-north-america-tour-win-heli-ski-experience-for-4",
+"url": "https://warrenmiller.com/warren-miller-sweepstakes-official-rules",
 "ko": {
 "title": "Warren Miller 경품 추첨",
-"reward": "헬리스키 4인 체험",
+"reward": "당첨자 포함 3인 헬리스키 경품 패키지(13,666달러 상당)",
 "how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
 },
 "created": 1796825000184
@@ -3047,7 +2982,7 @@ window.DEALS=[
 "reward": "8-day Christmas markets tour of Austria and Germany plus daily prizes",
 "end": "2026-12-25",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://online-sweepstakes.com/best-sweepstakes-to-enter/",
+"url": "https://verymerrygiveaway.hallmarkchannel.com/rules",
 "ko": {
 "title": "Hallmark 경품 추첨",
 "reward": "오스트리아·독일 크리스마스 마켓 8일 여행과 매일 경품",
@@ -3097,12 +3032,12 @@ window.DEALS=[
 "org": "Ulta Beauty",
 "reward": "Trip for two to Ulta Beauty World 2027 in Anaheim",
 "end": "2026-12-26",
-"how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://online-sweepstakes.com/best-sweepstakes-to-enter/",
+"how": "Eligible Ulta Beauty Rewards members can use the free mail-in entry method in the official rules.",
+"url": "https://themagicstartswithyou.com/",
 "ko": {
 "title": "Ulta Beauty 경품 추첨",
 "reward": "애너하임 뷰티 행사 2인 여행",
-"how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
+"how": "응모 자격을 갖춘 울타 뷰티 리워즈 회원은 공식 약관에 나온 우편 방식으로 구매 없이 응모할 수 있어요."
 },
 "created": 1796825000191
 },
@@ -3132,7 +3067,7 @@ window.DEALS=[
 "reward": "Luxury cruise for two",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://online-sweepstakes.com/best-sweepstakes-to-enter/",
+"url": "https://theview.abcaudiencegiveaways.com/EmeraldCruises/rules",
 "ko": {
 "title": "ABC The View 경품 추첨",
 "reward": "럭셔리 크루즈 2인",
@@ -3289,14 +3224,14 @@ window.DEALS=[
 "cat": "free",
 "title": "花王 プレゼントキャンペーン",
 "org": "花王",
-"reward": "8x4 デオドラントパテ 無料サンプル（先着）",
-"end": "2026-12-31",
+"reward": "アンケート回答者全員に8x4デオドラントパテのサンプル（両脇1回分）",
+"end": "2027-12-31",
 "how": "アンケートに回答して応募。 日本在住の方が対象。",
-"url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149780",
+"url": "https://www.kao.co.jp/8x4/pate_cp/",
 "ko": {
 "title": "카오 경품 이벤트",
 "org": "카오",
-"reward": "데오드란트 무료 샘플 (선착순)",
+"reward": "설문 응답자 전원에게 8x4 데오도란트 양쪽 겨드랑이 1회분 샘플",
 "how": "설문에 답하고 응모해요. 일본 거주자 대상이에요."
 },
 "created": 1796825000202
@@ -3472,7 +3407,7 @@ window.DEALS=[
 "reward": "JCBギフトカード5,000円分 3名",
 "end": "2026-12-31",
 "how": "アンケートに回答して応募。 日本在住の方が対象。",
-"url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149770",
+"url": "https://ssl.kakaku.com/bb/report/?cid=bb_kensyo_tokaku",
 "ko": {
 "title": "가카쿠닷컴 경품 이벤트",
 "org": "가카쿠닷컴",
@@ -3508,7 +3443,7 @@ window.DEALS=[
 "reward": "QUOカード2,000円分 20名",
 "end": "2026-12-25",
 "how": "アンケートに回答して応募。 日本在住の方が対象。",
-"url": "https://kenshou.club/archives/986771",
+"url": "https://member.wacoal.jp/campaigns/19968",
 "ko": {
 "title": "와코루 경품 이벤트",
 "org": "와코루",
@@ -3850,7 +3785,7 @@ window.DEALS=[
 "reward": "佐賀牛モモ300g 5名",
 "end": "2026-12-31",
 "how": "公式サイトの応募フォームから応募。 日本在住の方が対象。",
-"url": "https://yura2kensyou.com/",
+"url": "https://jasaga.or.jp/present/",
 "ko": {
 "title": "JA 사가 경품 이벤트",
 "org": "JA 사가",
@@ -3904,7 +3839,7 @@ window.DEALS=[
 "reward": "食品詰め合わせ 100名",
 "end": "2026-12-28",
 "how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://www.knshow.com/keyword/%E5%B9%B4%E6%9C%AB/",
+"url": "https://www.asahi-gf.co.jp/campaign/",
 "ko": {
 "title": "아사히그룹식품 경품 이벤트",
 "org": "아사히그룹식품",
@@ -3937,35 +3872,17 @@ window.DEALS=[
 "cat": "event",
 "title": "Amazon プレゼントキャンペーン",
 "org": "Amazon",
-"reward": "Amazonポイント最大2万5000円分 7,000名",
+"reward": "全3回の抽選で合計最大25,000 Amazonポイント",
 "end": "2026-12-31",
 "how": "キャンペーンページからエントリー。 日本在住の方が対象。",
-"url": "https://www.knshow.com/keyword/%E5%B9%B4%E6%9C%AB/",
+"url": "https://www.amazon.co.jp/-/en/fmc/furusato/special/furusatomatsuri_week-termsandconditions_2612",
 "ko": {
 "title": "아마존 재팬 경품 이벤트",
 "org": "아마존 재팬",
-"reward": "아마존 포인트 최대 2만5천 엔 7,000명",
+"reward": "세 차례 추첨에서 합계 최대 25,000 아마존 포인트",
 "how": "캠페인 페이지에서 엔트리해요. 일본 거주자 대상이에요."
 },
 "created": 1796825000240
-},
-{
-"id": "j047",
-"country": "JP",
-"cat": "event",
-"title": "ステラおばさんのクッキー プレゼントキャンペーン",
-"org": "ステラおばさんのクッキー",
-"reward": "クッキー1枚無料引き換え券 1,000名",
-"end": "2026-12-31",
-"how": "キャンペーンページからエントリー。 日本在住の方が対象。",
-"url": "https://www.knshow.com/keyword/%E5%B9%B4%E6%9C%AB/",
-"ko": {
-"title": "스텔라 아줌마 쿠키 경품 이벤트",
-"org": "스텔라 아줌마 쿠키",
-"reward": "쿠키 1개 무료 교환권 1,000명",
-"how": "캠페인 페이지에서 엔트리해요. 일본 거주자 대상이에요."
-},
-"created": 1796825000241
 },
 {
 "id": "j048",
@@ -3984,42 +3901,6 @@ window.DEALS=[
 "how": "캠페인 페이지에서 엔트리해요. 일본 거주자 대상이에요."
 },
 "created": 1796825000242
-},
-{
-"id": "j049",
-"country": "JP",
-"cat": "free",
-"title": "ファンケル プレゼントキャンペーン",
-"org": "ファンケル",
-"reward": "化粧水＆乳液サンプル（店頭引換え）",
-"end": "2026-12-31",
-"how": "キャンペーンページからエントリー。 日本在住の方が対象。",
-"url": "https://www.knshow.com/keyword/%E5%B9%B4%E6%9C%AB/",
-"ko": {
-"title": "판클 경품 이벤트",
-"org": "판클",
-"reward": "스킨·로션 샘플 (매장 교환)",
-"how": "캠페인 페이지에서 엔트리해요. 일본 거주자 대상이에요."
-},
-"created": 1796825000243
-},
-{
-"id": "j050",
-"country": "JP",
-"cat": "event",
-"title": "ブックライブ プレゼントキャンペーン",
-"org": "ブックライブ",
-"reward": "ポイント最大100ポイントほか 1,000名",
-"end": "2026-12-31",
-"how": "キャンペーンページからエントリー。 日本在住の方が対象。",
-"url": "https://www.knshow.com/keyword/%E5%B9%B4%E6%9C%AB/",
-"ko": {
-"title": "북라이브 경품 이벤트",
-"org": "북라이브",
-"reward": "포인트 최대 100P 등 1,000명",
-"how": "캠페인 페이지에서 엔트리해요. 일본 거주자 대상이에요."
-},
-"created": 1796825000244
 },
 {
 "id": "j051",
@@ -4102,7 +3983,7 @@ window.DEALS=[
 "reward": "コラボオリジナル湯呑み2個セット 100名",
 "end": "2026-12-27",
 "how": "アプリ内から応募。 日本在住の方が対象。",
-"url": "https://kenshou.club/archives/category/net",
+"url": "https://www.akindo-sushiro.co.jp/campaign/detail.php?id=4515",
 "ko": {
 "title": "스시로 경품 이벤트",
 "org": "스시로",
@@ -4110,24 +3991,6 @@ window.DEALS=[
 "how": "앱 안에서 응모해요. 일본 거주자 대상이에요."
 },
 "created": 1796825000249
-},
-{
-"id": "c001",
-"country": "CN",
-"cat": "contest",
-"title": "2026首届全国“麒麟山文学”征文大奖赛",
-"org": "来宾市文学艺术界联合会",
-"reward": "首奖20000元+荣誉证书",
-"end": "2026-12-31",
-"how": "免费参赛，按征稿启事通过电子邮件投稿。",
-"url": "https://meetguang.com/competition/340",
-"ko": {
-"title": "제1회 전국 ‘기린산 문학’ 공모전",
-"org": "라이빈시 문학예술계연합회",
-"reward": "대상 2만 위안과 상장",
-"how": "무료 참가. 공고에 따라 이메일로 투고해요."
-},
-"created": 1796827200000
 },
 {
 "id": "c002",
@@ -4298,7 +4161,7 @@ window.DEALS=[
 "reward": "Five weekend escapes: one night for two at a boutique B&B or hotel with breakfast, plus one activity for two",
 "end": "2026-12-29",
 "how": "Enter your name, email, postal address and date of birth on the Asda competition page.",
-"url": "https://www.competitions-time.co.uk/multiple-winners",
+"url": "https://www.asda.com/groceries/event/crunchy-nut-weekend-escape-competition",
 "ko": {
 "title": "부티크 B&B·호텔 2인 1박 숙박권 추첨",
 "org": "아스다",
@@ -4512,7 +4375,7 @@ window.DEALS=[
 "reward": "Oztrail Fast Frame Blockout Lumos 12 Person Tent worth $1,799.99",
 "end": "2026-12-31",
 "how": "Enter on the Tentworld website with an email subscription.",
-"url": "https://www.ozbargain.com.au/node/987604",
+"url": "https://www.tentworld.com.au/tentworld-subscriber-giveaway",
 "ko": {
 "title": "Oztrail 12인용 텐트 추첨",
 "org": "텐트월드",
@@ -4602,7 +4465,7 @@ window.DEALS=[
 "reward": "신세계 상품권 5만 원(3명), GS25 상품권 5천 원(50명)",
 "end": "2026-12-27",
 "how": "다유 인스타그램 계정을 팔로우하면 응모돼요.",
-"url": "https://thinkyou.co.kr/eventOp/?mode=view&idx=7809",
+"url": "https://dayu.kr/events/insta-follow",
 "en": {
 "title": "Dayu Instagram follow event",
 "org": "Dayu",
