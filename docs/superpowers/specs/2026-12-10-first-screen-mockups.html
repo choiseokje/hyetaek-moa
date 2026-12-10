@@ -1,0 +1,147 @@
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+<style>
+.hm{--bg:#fffdf4;--ink:#17160f;--mut:#6b6757;--y:#ffd60a;--line:#e8e2c8;--b:#2350ff;--r:#e5372b;--g:#0e8a4a;font-family:Pretendard,system-ui,sans-serif;color:var(--ink)}
+.hm *{box-sizing:border-box}
+.wrap3{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:22px;align-items:start}
+.wrap3 .card{background:transparent;border:2px solid transparent;border-radius:22px;padding:10px;cursor:pointer}
+.wrap3 .card.selected{border-color:#2350ff;background:rgba(35,80,255,.06)}
+.ph{width:320px;height:640px;margin:0 auto;border:9px solid #17160f;border-radius:34px;background:var(--bg);overflow:hidden;position:relative;font-size:13px;line-height:1.35}
+.top{display:flex;align-items:center;justify-content:space-between;padding:14px 14px 8px}
+.logo{font-family:"Black Han Sans",sans-serif;font-size:21px;letter-spacing:-.5px}
+.logo i{display:inline-block;width:16px;height:16px;background:var(--y);border:2px solid var(--ink);border-radius:5px;margin-right:5px;vertical-align:-2px}
+.pill{font-size:10.5px;font-weight:700;background:#e9f7ef;color:var(--g);border:1.5px solid var(--g);border-radius:99px;padding:3px 8px}
+.kick{font-family:"Black Han Sans",sans-serif;font-size:15px;padding:4px 14px 8px}
+.dd{font-family:"Black Han Sans",sans-serif;font-size:15px;border:2px solid currentColor;border-radius:7px;padding:3px 5px 1px;transform:rotate(-6deg);display:inline-block;line-height:1;white-space:nowrap}
+.dd.r{color:var(--r)} .dd.b{color:var(--b)} .dd.k{color:var(--ink)}
+/* A */
+.hero{margin:0 12px;background:var(--y);border:2.5px solid var(--ink);border-radius:18px;padding:14px;position:relative;box-shadow:4px 4px 0 var(--ink)}
+.hero .dd{position:absolute;right:12px;top:12px;background:#fff}
+.hero .cat{font-size:11px;font-weight:800;opacity:.75}
+.hero h4{font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:27px;line-height:1.1;margin:6px 0 8px}
+.why{font-size:12.5px;font-weight:600;background:#fff;border-radius:10px;padding:7px 9px;margin:0 0 8px}
+.meta{font-size:11px;font-weight:700}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 12px 4px}
+.mini{border:2px solid var(--ink);border-radius:14px;padding:9px;background:#fff;min-height:92px;position:relative}
+.mini b{display:block;font-size:12.5px;line-height:1.25;margin-top:4px}
+.mini small{display:block;font-size:10.5px;color:var(--mut);margin-top:4px}
+.tag{display:inline-block;font-size:10px;font-weight:800;border-radius:6px;padding:2px 5px;background:#f1edda;margin:0 3px 3px 0}
+.tag.g{background:#e9f7ef;color:var(--g)} .tag.b{background:#e8edff;color:var(--b)} .tag.r{background:#fdeceb;color:var(--r)}
+.shelf{padding:10px 12px 0}
+.sh{display:flex;justify-content:space-between;align-items:baseline;font-family:"Black Han Sans",sans-serif;font-size:14px}
+.sh small{font-family:Pretendard,sans-serif;font-size:10.5px;color:var(--mut);font-weight:700}
+.row{display:flex;gap:7px;margin-top:6px;overflow:hidden}
+.chipcard{flex:0 0 118px;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:8px;font-size:11.5px;font-weight:700;line-height:1.25}
+.chipcard small{display:block;color:var(--mut);font-weight:600;font-size:10px;margin-top:4px}
+/* B */
+.ask{margin:4px 12px 10px;background:#fff;border:2.5px solid var(--ink);border-radius:18px;padding:13px;font-size:15px;font-weight:700;line-height:2.05}
+.sel{background:var(--y);border:2px solid var(--ink);border-radius:8px;padding:1px 7px;white-space:nowrap}
+.ch{display:inline-block;border:1.5px solid var(--line);border-radius:99px;padding:0 9px;font-size:12px;line-height:24px;margin:0 2px;background:#faf8ee}
+.ch.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.count{padding:0 14px 8px;font-weight:700;font-size:12.5px}
+.count b{font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:20px;color:var(--b)}
+.lc{margin:0 12px 8px;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:10px 11px;position:relative}
+.lc .dd{position:absolute;right:10px;top:10px}
+.lc b{display:block;font-size:13.5px;margin:3px 60px 4px 0;line-height:1.3}
+.lc small{font-size:11px;color:var(--mut);font-weight:600}
+/* C */
+.search{margin:2px 12px 10px;border:2px solid var(--ink);border-radius:12px;padding:9px 11px;color:var(--mut);font-weight:600;background:#fff}
+.grid9{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:0 12px 12px}
+.tile{border:1.5px solid var(--line);border-radius:12px;background:#fff;padding:8px 7px 7px;font-size:11px;font-weight:800;line-height:1.2;min-height:56px;display:flex;flex-direction:column;justify-content:space-between}
+.tile span{font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:18px}
+.tile.y{background:var(--y);border-color:var(--ink)}
+.rows{margin:0 12px}
+.rw{display:flex;align-items:center;gap:9px;border-bottom:1.5px solid var(--line);padding:8px 0}
+.rw .dd{font-size:12px;flex:0 0 auto}
+.rw div{flex:1;min-width:0}
+.rw b{display:block;font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rw small{font-size:10.5px;color:var(--mut);font-weight:600}
+.note{font-size:13px;line-height:1.55;margin-top:12px}
+.note h3{font-size:17px;margin:0 0 4px}
+.note p{margin:0;color:#555}
+.warn{font-size:12.5px;background:#fff8d6;border:1px solid #e6cf6a;border-radius:10px;padding:8px 12px;margin:0 0 18px;color:#5b4a00}
+</style>
+
+<div class="hm">
+<h2>첫 화면, 어떤 느낌이 "센스 있다"에 가까운가요?</h2>
+<p class="subtitle">세 시안 모두 지금 사이트의 노란색·굵은 글씨를 그대로 썼습니다. 비교할 것은 색이 아니라 <b>무엇을 먼저 보여 주는가</b>입니다.</p>
+<div class="warn">카드 속 기회는 화면 느낌을 보여 주려고 만든 <b>예시</b>입니다. 실제 혜택이 아닙니다.</div>
+
+<div class="cards wrap3">
+
+<!-- A -->
+<div class="card" data-choice="a-curation" onclick="toggleSelect(this)">
+<div class="ph">
+  <div class="top"><span class="logo"><i></i>혜택모아</span><span class="pill">한국에서 참여 가능</span></div>
+  <div class="kick">이번 주, 놓치면 아까운 3개</div>
+  <div class="hero">
+    <span class="dd r">D-12</span>
+    <div class="cat">공모전 · 전 세계 누구나</div>
+    <h4>사진 한 장으로<br>상금 700만 원</h4>
+    <p class="why">“휴대폰 사진도 받아요. 영어 설명은 두 줄이면 끝.”</p>
+    <div class="meta">상금 $5,000 · 제출 사진 1장 · 참가비 없음</div>
+  </div>
+  <div class="two">
+    <div class="mini"><span class="tag b">교류</span><b>2주 청년 교류, 항공·숙박 지원</b><small>D-30 · 영어 면접</small></div>
+    <div class="mini"><span class="tag g">무료 교육</span><b>AI 기초 강좌 + 수료증 무료</b><small>상시 · 한국어 자막</small></div>
+  </div>
+  <div class="shelf">
+    <div class="sh">장학금·펠로십 <small>전체 23 ›</small></div>
+    <div class="row"><div class="chipcard">대학원 전액 장학<small>D-41 · 영어</small></div><div class="chipcard">여름 연구 펠로십<small>D-55 · 영어</small></div><div class="chipcard">예술가 레지던시<small>D-18</small></div></div>
+  </div>
+  <div class="shelf">
+    <div class="sh">채용·인턴 프로그램 <small>전체 11 ›</small></div>
+    <div class="row"><div class="chipcard">국제기구 6개월 인턴<small>D-25 · 영어</small></div><div class="chipcard">글로벌 기업 겨울 인턴<small>D-9</small></div></div>
+  </div>
+</div>
+<div class="note"><h3>A. 이번 주 고른 기회</h3><p>잡지처럼 "이번 주 3개"를 크게 보여 주고 한 줄 코멘트를 붙입니다. 아래에는 카테고리별 줄이 이어집니다. 고르는 맛이 있지만, 매주 골라 코멘트를 쓰는 일이 생깁니다.</p></div>
+</div>
+
+<!-- B -->
+<div class="card" data-choice="b-forme" onclick="toggleSelect(this)">
+<div class="ph">
+  <div class="top"><span class="logo"><i></i>혜택모아</span><span class="pill">한국에서 참여 가능</span></div>
+  <div class="ask">
+    나는 <span class="sel">대학생 ▾</span> 이고,<br>
+    <span class="ch on">사진</span><span class="ch on">글</span><span class="ch">영상</span><span class="ch">아이디어</span><span class="ch">코딩</span><br>
+    으로 도전할래요.<br>시간은 <span class="sel">30분 이내 ▾</span>
+  </div>
+  <div class="count">나에게 맞는 기회 <b>23</b>개</div>
+  <div class="lc"><span class="dd r">D-12</span><span class="tag">사진</span><span class="tag g">영어 필요 없음</span><b>국제 사진 공모전</b><small>상금 약 700만 원 · 10분이면 응모</small></div>
+  <div class="lc"><span class="dd b">D-20</span><span class="tag">글</span><span class="tag b">영어</span><b>청년 에세이 국제 공모</b><small>상금 약 140만 원 · A4 2장</small></div>
+  <div class="lc"><span class="dd k">D-31</span><span class="tag">사진</span><span class="tag g">한국어 가능</span><b>여행 사진 SNS 챌린지</b><small>항공권 2매 · 게시물 1개</small></div>
+  <div class="lc"><span class="dd k">상시</span><span class="tag">아무나</span><span class="tag g">무료</span><b>AI 기초 강좌 + 수료증</b><small>4시간 · 한국어 자막</small></div>
+</div>
+<div class="note"><h3>B. 나에게 맞는 것만</h3><p>로그인 없이 "나는 ○○이고 ○○로 도전할래요"를 고르면 바로 걸러 줍니다. 경쟁 사이트에 없는 경험이지만, 항목마다 제출물·소요 시간·언어 정보를 꼭 모아야 합니다.</p></div>
+</div>
+
+<!-- C -->
+<div class="card" data-choice="c-board" onclick="toggleSelect(this)">
+<div class="ph">
+  <div class="top"><span class="logo"><i></i>혜택모아</span><span class="pill">한국에서 참여 가능</span></div>
+  <div class="search">어떤 기회를 찾나요?</div>
+  <div class="grid9">
+    <div class="tile">경품·응모<span>42</span></div>
+    <div class="tile y">공모전<span>18</span></div>
+    <div class="tile">해커톤<span>6</span></div>
+    <div class="tile">장학금<span>9</span></div>
+    <div class="tile">무료 교육<span>14</span></div>
+    <div class="tile">행사<span>7</span></div>
+    <div class="tile">교류·봉사<span>5</span></div>
+    <div class="tile">채용·인턴<span>11</span></div>
+    <div class="tile">내 나라 혜택<span>91</span></div>
+  </div>
+  <div class="sh" style="padding:0 12px 2px">마감 임박</div>
+  <div class="rows">
+    <div class="rw"><span class="dd r">D-2</span><div><b>글로벌 기업 겨울 인턴 프로그램</b><small>채용·인턴 · 영어 서류</small></div></div>
+    <div class="rw"><span class="dd r">D-3</span><div><b>국제 로고 디자인 공모</b><small>상금 약 280만 원 · 이미지 1장</small></div></div>
+    <div class="rw"><span class="dd b">D-5</span><div><b>온라인 국제 해커톤</b><small>상금 약 1,400만 원 · 팀 2~4명</small></div></div>
+    <div class="rw"><span class="dd b">D-6</span><div><b>편의점 신제품 체험단</b><small>내 나라 혜택 · 20명</small></div></div>
+  </div>
+</div>
+<div class="note"><h3>C. 카테고리 한눈에</h3><p>9개 카테고리와 개수를 먼저 보여 주고, 그 아래 마감 임박 목록을 둡니다. 가장 만들기 쉽고 익숙하지만, 이벤트하우스 같은 목록형 사이트와 차이가 덜 납니다.</p></div>
+</div>
+
+</div>
+<p class="subtitle" style="margin-top:20px">마음에 드는 시안을 눌러 고르고, 터미널에 느낌을 말해 주세요. "A의 첫 카드 + C의 카테고리"처럼 섞어도 됩니다.</p>
+</div>
