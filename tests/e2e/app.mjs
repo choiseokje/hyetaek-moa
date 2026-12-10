@@ -18,7 +18,8 @@ export const skip = findBrowser() ? false : 'no Chrome or Edge installed';
 export async function startApp(fixture, { delayMs = 0, status } = {}) {
   const override = { file: path.join(ROOT, 'tests', 'fixtures', fixture) };
   if (status) override.status = status;
-  const site = await serve(ROOT, { overrides: { '/deals.js': override }, delayMs });
+  if (delayMs) override.delayMs = delayMs;
+  const site = await serve(ROOT, { overrides: { '/deals.js': override } });
   const browser = await launch({ profileRoot: path.join(ROOT, 'tests', 'e2e', '.profiles') });
   return { site, browser, close: async () => { await browser?.close(); await site?.close(); } };
 }

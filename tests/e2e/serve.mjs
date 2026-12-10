@@ -32,6 +32,7 @@ export async function serve(root, { overrides = {}, host = '127.0.0.1', port = 0
       let o = Object.hasOwn(overrides, pathname) ? overrides[pathname] : undefined;
       if (o !== undefined) {
         if (typeof o === 'string' || Buffer.isBuffer(o)) o = { body: o };
+        if (o.delayMs) await new Promise((r) => setTimeout(r, o.delayMs)); // slow-network tests
         return send(o.status ?? 200, o.file ? await readFile(o.file) : o.body, o.type ?? typeOf(o.file ?? pathname));
       }
       const file = path.join(root, pathname.endsWith('/') ? pathname + 'index.html' : pathname);
