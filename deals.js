@@ -145,7 +145,7 @@ window.DEALS=[
 "reward": "음료+디저트 세트 50명",
 "end": "2026-12-21",
 "how": "인스타그램을 팔로우하고 기억에 남는 콘텐츠를 댓글로 쓴 뒤 구글 폼을 제출해요.",
-"url": "https://www.suto.co.kr/cpevent/673392",
+"url": "https://www.instagram.com/p/DgcFzcBPCxu/",
 "en": {
 "title": "2026 year-in-review Instagram event"
 },
@@ -339,22 +339,6 @@ window.DEALS=[
 "created": 1796813000024
 },
 {
-"id": "g05",
-"country": "GB",
-"cat": "event",
-"title": "Top Sante Advent Competition",
-"org": "Top Sante",
-"reward": "",
-"end": "2026-12-24",
-"how": "Visit the competition website and fill in the online entry form. Free to enter.",
-"url": "https://awesomefreebies.co.uk/competition/win-top-sante-advent-competition",
-"ko": {
-"title": "탑 상테 어드벤트 경품 이벤트",
-"how": "이벤트 사이트에서 온라인 응모 양식을 작성해요. 무료 응모예요."
-},
-"created": 1796813000025
-},
-{
 "id": "g06",
 "country": "GB",
 "cat": "event",
@@ -430,11 +414,11 @@ window.DEALS=[
 "org": "GewinnArena",
 "reward": "",
 "end": "2026-12-24",
-"how": "Register for free first, then open a door each day. Minimum age 18.",
-"url": "https://www.gewinnspiele-markt.de/gewinnspiel-aktuell-2026-11-30-18-00-00-00.html",
+"how": "Open the daily draw from 1 to 24 December. One free online entry per round is available under the host’s terms.",
+"url": "https://www.gewinnarena.de/preise/adventskalender-gewinnspiele/",
 "ko": {
 "title": "GewinnArena 어드벤트 캘린더 경품 2026",
-"how": "먼저 무료 가입한 뒤 매일 캘린더 문을 열어요. 만 18세 이상."
+"how": "12월 1~24일 날짜에 해당하는 추첨을 열어요. 주최측 안내에 따라 각 회차에 온라인으로 1회 무료 응모할 수 있어요."
 },
 "created": 1796813000030
 },
@@ -481,7 +465,7 @@ window.DEALS=[
 "reward": "A$18,636 prize pool",
 "end": "2026-12-21",
 "how": "Free to enter. Open to Australian residents aged 18 or over.",
-"url": "https://www.competitions.com.au/win-blackwoods-christmas-prizes/77046/",
+"url": "https://info.blackwoods.com.au/12days2026terms",
 "ko": {
 "title": "블랙우즈 크리스마스 경품 12개 중 1개",
 "reward": "총 18,636 호주달러",
@@ -526,18 +510,6 @@ window.DEALS=[
 "created": 1796813000036
 },
 {
-"id": "k001",
-"country": "KR",
-"cat": "event",
-"title": "복지제도 퀴즈 이벤트",
-"org": "한국사회보장정보원",
-"reward": "투썸 아메리카노 40명",
-"end": "2026-12-22",
-"how": "채널을 팔로우하고 퀴즈 3문제 정답을 댓글로 남겨요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000001
-},
-{
 "id": "k002",
 "country": "KR",
 "cat": "free",
@@ -570,20 +542,8 @@ window.DEALS=[
 "reward": "교촌치킨·배스킨라빈스 등 500명",
 "end": "2026-12-20",
 "how": "채널 구독 후 이벤트 페이지 게임에 참여하고 인증을 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://eventworld.co.kr/ulsanTV_50k",
 "created": 1796825000004
-},
-{
-"id": "k005",
-"country": "KR",
-"cat": "event",
-"title": "의회 슬로건 퀴즈",
-"org": "인천광역시의회",
-"reward": "다이소 모바일금액권 1만원 80명",
-"end": "2026-12-20",
-"how": "SNS 팔로우 후 정답 댓글을 캡처해 네이버폼으로 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000005
 },
 {
 "id": "k006",
@@ -630,7 +590,7 @@ window.DEALS=[
 "reward": "네이버페이 1만원권 250명",
 "end": "2026-12-22",
 "how": "SNS 팔로우 후 만족도 댓글을 남기고 설문에 참여해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://docs.google.com/forms/d/e/1FAIpQLSer5svNIxdIAvZyer8WhShEMBpy9j-CVBhc3_HZT8nu2ARFPA/viewform",
 "created": 1796825000009
 },
 {
@@ -644,18 +604,6 @@ window.DEALS=[
 "how": "댓글을 쓰고 인스타그램 팔로우 후 캡처를 DM으로 보내요.",
 "url": "https://www.eventhouse.kr/site/",
 "created": 1796825000010
-},
-{
-"id": "k011",
-"country": "KR",
-"cat": "event",
-"title": "모두의 AI 실험실 바이브코딩 체험",
-"org": "한국지능정보사회진흥원",
-"reward": "아이폰 18 PRO·아이패드 등 103명",
-"end": "2026-12-23",
-"how": "AI 실험실을 체험하고 참여인증 게시판에 등록해요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000011
 },
 {
 "id": "k012",
@@ -678,7 +626,7 @@ window.DEALS=[
 "reward": "갤럭시 워치9·아메리카노 1,000명 등",
 "end": "2026-12-23",
 "how": "혁신사례를 확인하고 투표 창에서 선택해 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148977592&pWise=main&pWiseMain=L5",
 "created": 1796825000013
 },
 {
@@ -687,10 +635,10 @@ window.DEALS=[
 "cat": "event",
 "title": "수산부산물 영상퀴즈",
 "org": "한국어촌어항공단",
-"reward": "커피상품권 등 68명",
+"reward": "퀴즈 두 문항 정답자 중 48명에게 커피 모바일 교환권 5,000원권",
 "end": "2026-12-22",
 "how": "인스타그램 퀴즈 정답 댓글 또는 유튜브 영상 시청 후 댓글을 남겨요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://www.instagram.com/p/DgromY4kUTk/",
 "created": 1796825000014
 },
 {
@@ -750,7 +698,7 @@ window.DEALS=[
 "reward": "네이버페이 1만원권 240명",
 "end": "2026-12-20",
 "how": "인스타그램·페이스북 팔로우 후 키워드 게시글에 댓글을 달고 캡처를 폼으로 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://www.instagram.com/p/DgggmbaHwRc/",
 "created": 1796825000019
 },
 {
@@ -802,18 +750,6 @@ window.DEALS=[
 "created": 1796825000023
 },
 {
-"id": "k024",
-"country": "KR",
-"cat": "event",
-"title": "연말인사 댓글 이벤트",
-"org": "나비닭",
-"reward": "닭가슴살 1kg 5명",
-"end": "2026-12-21",
-"how": "팔로우·좋아요 후 친구 태그와 연말인사 댓글을 남겨요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000024
-},
-{
 "id": "k025",
 "country": "KR",
 "cat": "event",
@@ -860,18 +796,6 @@ window.DEALS=[
 "how": "영상을 보고 소감 댓글을 쓴 뒤 폼을 제출해요.",
 "url": "https://www.eventhouse.kr/site/",
 "created": 1796825000031
-},
-{
-"id": "k032",
-"country": "KR",
-"cat": "event",
-"title": "신제품 이름 댓글 이벤트",
-"org": "햄킷",
-"reward": "로제 마라탕 2팩 10명",
-"end": "2026-12-22",
-"how": "팔로우 후 댓글을 쓰고 친구를 태그해요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000032
 },
 {
 "id": "k033",
@@ -1026,7 +950,7 @@ window.DEALS=[
 "reward": "선물 100명",
 "end": "2026-12-22",
 "how": "퀴즈를 풀고 폼을 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://culture.mpva.go.kr/actv/cult/198",
 "created": 1796825000045
 },
 {
@@ -1206,7 +1130,7 @@ window.DEALS=[
 "reward": "GS25 3만원권 20명",
 "end": "2026-12-24",
 "how": "유튜브 구독 후 폼을 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://www.youtube.com/watch?v=VmqOQ45cItM",
 "created": 1796825000062
 },
 {
@@ -1268,18 +1192,6 @@ window.DEALS=[
 "how": "유튜브 구독 후 폼을 제출해요.",
 "url": "https://www.eventhouse.kr/site/",
 "created": 1796825000067
-},
-{
-"id": "k068",
-"country": "KR",
-"cat": "event",
-"title": "홍보대사 맞추기 퀴즈",
-"org": "서울특별시 서대문구",
-"reward": "애플워치 1명·올리브영 상품권 30명 등",
-"end": "2026-12-21",
-"how": "유튜브 구독 후 정답 댓글을 쓰고 폼을 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000068
 },
 {
 "id": "k069",
@@ -1594,18 +1506,6 @@ window.DEALS=[
 "created": 1796825000095
 },
 {
-"id": "k096",
-"country": "KR",
-"cat": "contest",
-"title": "제13회 주거복지활동 우수사례 공모",
-"org": "한국주거복지포럼",
-"reward": "",
-"end": "2026-12-24",
-"how": "공모 안내 페이지에서 접수해요.",
-"url": "https://thinkyou.co.kr/contest/68495/",
-"created": 1796825000096
-},
-{
 "id": "k097",
 "country": "KR",
 "cat": "contest",
@@ -1635,10 +1535,10 @@ window.DEALS=[
 "cat": "contest",
 "title": "2026 지역 중소기업 숏폼 영상 공모전",
 "org": "중소벤처기업부",
-"reward": "",
+"reward": "총 24점, 상금 총 6,000만 원",
 "end": "2026-12-24",
 "how": "공모전 안내 페이지에서 접수해요.",
-"url": "https://thinkyou.co.kr/contest/68487/",
+"url": "https://www.rapa.or.kr/ft/ny/bd04/view.do?boardSeq=7670",
 "created": 1796825000100
 },
 {
@@ -1652,18 +1552,6 @@ window.DEALS=[
 "how": "공모전 안내 페이지에서 접수해요.",
 "url": "https://thinkyou.co.kr/contest/68486/",
 "created": 1796825000101
-},
-{
-"id": "k102",
-"country": "KR",
-"cat": "contest",
-"title": "2026 LangChain Personal Agent Hackathon",
-"org": "LangChain KR",
-"reward": "",
-"end": "2026-12-21",
-"how": "해커톤 안내 페이지에서 신청해요.",
-"url": "https://thinkyou.co.kr/contest/68464/",
-"created": 1796825000102
 },
 {
 "id": "k103",
@@ -2013,7 +1901,7 @@ window.DEALS=[
 "reward": "Five $1,000 e-gift cards",
 "end": "2026-12-22",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://xeroshoes.com/pages/contest-rules",
 "ko": {
 "title": "Xero Shoes 경품 추첨",
 "reward": "1,000달러 기프트카드 5명",
@@ -2030,7 +1918,7 @@ window.DEALS=[
 "reward": "A tool prize every day",
 "end": "2026-12-24",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.knipex-tools.com/knipex-advent-calendar-north-america-conditions-participation",
 "ko": {
 "title": "KNIPEX Tools 경품 추첨",
 "reward": "공구 경품 매일 추첨",
@@ -2045,13 +1933,13 @@ window.DEALS=[
 "title": "24 Days of DHL Virtual Advent Calendar",
 "org": "DHL",
 "reward": "Daily prizes from DHL partners",
-"end": "2026-12-24",
-"how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"end": "2026-12-26",
+"how": "Answer the daily question and submit the form. Entries close at 00:05 on December 26 (GMT+13).",
+"url": "https://inmotion.dhl/doc/AdventCalendar/TCs_IT.pdf#page=1",
 "ko": {
 "title": "DHL 경품 추첨",
 "reward": "매일 파트너 경품 추첨",
-"how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
+"how": "날짜별 문제에 답하고 신청서를 제출해요. GMT+13 기준 12월 26일 0시 5분에 마감해요."
 },
 "created": 1796825000128
 },
@@ -2061,13 +1949,13 @@ window.DEALS=[
 "cat": "event",
 "title": "Hager Advent Calendar 2026",
 "org": "Hager",
-"reward": "Bluetooth speakers, tool sets and bottles",
+"reward": "Daily prizes include bottles, screwdrivers and Bluetooth speakers; playing more than ten days also enters the iPhone 17 draw",
 "end": "2026-12-24",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://hager.com/global/en/media-and-publications/media-articles/advent-calendar-2026",
 "ko": {
 "title": "Hager 경품 추첨",
-"reward": "블루투스 스피커·공구 세트 등",
+"reward": "물병·드라이버·블루투스 스피커 등 일일 경품, 10일 초과 참여 시 아이폰 17 추첨",
 "how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
 },
 "created": 1796825000129
@@ -2081,7 +1969,7 @@ window.DEALS=[
 "reward": "One troy ounce of fine silver",
 "end": "2026-12-24",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.bourne2treasure.com/pages/giveaway-rules",
 "ko": {
 "title": "Bourne2Treasure 경품 추첨",
 "reward": "순은 1트로이온스",
@@ -3165,24 +3053,6 @@ window.DEALS=[
 "created": 1796825000198
 },
 {
-"id": "j005",
-"country": "JP",
-"cat": "event",
-"title": "長野県農業協同組合中央会 プレゼントキャンペーン",
-"org": "長野県農業協同組合中央会",
-"reward": "JA松本ハイランドのナガイモ 4名",
-"end": "2026-12-22",
-"how": "クイズに答えてフォームから応募。 日本在住の方が対象。",
-"url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149784",
-"ko": {
-"title": "나가노현 농협중앙회 경품 이벤트",
-"org": "나가노현 농협중앙회",
-"reward": "마(나가이모) 4명",
-"how": "퀴즈를 풀고 양식으로 응모해요. 일본 거주자 대상이에요."
-},
-"created": 1796825000199
-},
-{
 "id": "j006",
 "country": "JP",
 "cat": "event",
@@ -3705,24 +3575,6 @@ window.DEALS=[
 "created": 1796825000229
 },
 {
-"id": "j036",
-"country": "JP",
-"cat": "event",
-"title": "ロッテ プレゼントキャンペーン",
-"org": "ロッテ",
-"reward": "雪見だいふくセット 100名ほか",
-"end": "2026-12-21",
-"how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://yura2kensyou.com/",
-"ko": {
-"title": "롯데 경품 이벤트",
-"org": "롯데",
-"reward": "유키미 다이후쿠 세트 100명 등",
-"how": "X에서 공식 계정을 팔로우하고 캠페인 글을 리포스트해요. 일본 거주자 대상이에요."
-},
-"created": 1796825000230
-},
-{
 "id": "j037",
 "country": "JP",
 "cat": "event",
@@ -3911,7 +3763,7 @@ window.DEALS=[
 "reward": "コンボ ピュア キャット 1,000名",
 "end": "2026-12-25",
 "how": "キャンペーンページからエントリー。 日本在住の方が対象。",
-"url": "https://www.knshow.com/keyword/%E5%B9%B4%E6%9C%AB/",
+"url": "https://www.npf.co.jp/campaign/detail/19",
 "ko": {
 "title": "일본펫푸드 경품 이벤트",
 "org": "일본펫푸드",
@@ -4393,7 +4245,7 @@ window.DEALS=[
 "reward": "Kiandra Quilt 300 and PrimaLoft Boxfoot Liner worth $744.90",
 "end": "2026-12-23",
 "how": "Enter on the We Are Explorers website with an email subscription.",
-"url": "https://www.ozbargain.com.au/node/987828",
+"url": "https://weareexplorers.co/terms-conditions-win-a-kiandra-quilt/",
 "ko": {
 "title": "Kiandra Quilt 300과 PrimaLoft Boxfoot Liner 추첨",
 "org": "위 아 익스플로러스",
@@ -4411,7 +4263,7 @@ window.DEALS=[
 "reward": "Deebot Neo 4.0 Plus robot vacuum worth $999",
 "end": "2026-12-22",
 "how": "Enter through the Gleam form (like/follow/comment/share actions).",
-"url": "https://www.ozbargain.com.au/node/987939",
+"url": "https://www.gadgetguy.com.au/win-ecovacs-deebot-neo-4-0-plus/",
 "ko": {
 "title": "Deebot Neo 4.0 Plus 로봇청소기 추첨",
 "org": "가젯 가이 · 에코백스",
