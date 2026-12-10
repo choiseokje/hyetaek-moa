@@ -4347,7 +4347,7 @@ window.DEALS=[
 "org": "NeuraViz Technologies",
 "who": "Individuals aged 18 or older worldwide, in any profession.",
 "reward": "First prize INR 50,000, with seven further prizes.",
-"how": "Register by email and submit an idea for solving a real problem using AI. Shortlisted entrants submit a proposal and finalists a demonstration. Winners may be invited to an in-person interview.",
+"how": "Create a profile on the online registration form, confirm your email address and submit an idea for solving a real problem using AI. Shortlisted entrants submit a proposal and finalists give a demonstration. Winners may be invited to an in-person interview.",
 "end": "2027-02-01",
 "url": "https://neuraviz.com/aichallenge2026/register",
 "open": [
@@ -4362,8 +4362,8 @@ window.DEALS=[
 "title": "뉴라비즈 AI 아이디어 챌린지",
 "org": "뉴라비즈 테크놀로지스",
 "who": "국적·전공과 관계없이 전 세계 만 18세 이상 개인",
-"reward": "1등 5만 인도 루피(약 71만 원) 외 7명에게 상금을 지급해요.",
-"how": "이메일로 등록하고 한국 시각 2월 1일 03시 29분까지 AI로 해결할 문제와 아이디어를 제출해요. 선정 단계에 따라 상세 제안과 시연을 진행하며, 수상자는 대면 인터뷰에 초청될 수 있어요."
+"reward": "1등은 5만 인도 루피(2026년 12월 10일 기준 약 71만 원)를 받고, 2~8등도 상금을 받아요.",
+"how": "온라인 양식에서 참가자 정보를 입력하고 이메일 인증을 마쳐요. 한국 시각 2월 1일 오전 3시 29분까지 AI로 해결할 문제와 아이디어를 제출해요. 다음 단계에 진출하면 상세 제안서와 시연을 차례로 준비하고, 수상자는 대면 인터뷰에 초청될 수 있어요."
 },
 "created": 1796909699244
 },
@@ -4405,7 +4405,7 @@ window.DEALS=[
 "title": "AICD Global Hackathon 2027 · South Korea round",
 "org": "AI Community Days",
 "reward": "Certificates for submitting teams; regional final for the country winner and a trophy for the global winner",
-"how": "Apply as a team of 2–5 with an app and AI agent idea. Choose South Korea if most members live there (team lead breaks ties); selected teams build after kickoff and demo live in English.",
+"how": "Apply with an app and AI agent idea in English or French by January 5 at 23:59 Paris time. Choose South Korea if most members live there (the team lead breaks ties). A Korean round needs at least five eligible teams and a country lead before January 3, 2027, plus a confirmed jury. Otherwise, teams enter the Asia and the Middle East open round. Selected teams start building on January 16 and give a live 20-minute demo.",
 "end": "2027-01-06",
 "url": "https://www.aicommunitydays.ai/hackathon/south-korea",
 "open": [
@@ -4422,7 +4422,7 @@ window.DEALS=[
 "title": "AICD 글로벌 해커톤 2027 한국 예선 · 앱과 AI 에이전트",
 "org": "AI 커뮤니티 데이즈",
 "reward": "제출팀 참가 인증서, 한국 예선 우승팀 대륙 결선 진출, 세계 우승팀 트로피",
-"how": "한국에 가장 많은 팀원이 거주하는 2~5명이 앱·AI 에이전트 아이디어를 영어 또는 프랑스어로 신청해요. 접수는 한국 시각 1월 6일 07:59까지이며, 선발팀은 1월 16일부터 구현해 한국 예선에서 영어로 20분간 시연해요.",
+"how": "한국에 가장 많은 팀원이 거주하는 2~5인 팀은 영어 또는 프랑스어로 앱과 AI 에이전트 아이디어를 신청해요. 접수는 한국 시각 1월 6일 오전 7시 59분까지예요. 한국 예선이 열리려면 2027년 1월 3일 전에 자격을 갖춘 5팀 이상과 한국 운영 책임자가 나서고 심사위원단도 확정돼야 해요. 조건을 충족하지 못하면 아시아·중동 공개 예선에 참가해요. 선발팀은 1월 16일부터 개발해 20분간 실시간으로 시연해요.",
 "who": "학생·직장인 등 2~5인 팀. 거주국 동률이면 팀장 거주국 기준이에요."
 },
 "created": 1796909785406
@@ -4524,12 +4524,12 @@ window.DEALS=[
 "org": "DIGICREA Consortium",
 "reward": "Tuition-free study and €1,400 per month for 24 months for selected full-time scholarship holders.",
 "who": "Relevant arts, film, music, computing or related bachelor's degree or eligible final-year students; English at B2 or above and no previous EMJM scholarship.",
-"how": "Choose either sound/music or image in the eCandidat portal. Submit an English portfolio and application including a two-minute introduction, CV and certified degree documents; deadline February 17 at 23:00 French time.",
+"how": "Choose the sound/music or image track in eCandidat. Submit an English portfolio, a two-minute introduction, a CV, certified degree documents and at least two recommendation letters in English. Applications close on February 17 at 23:00 French time.",
 "ko": {
 "title": "유럽 DIGICREA 디지털 창작 석사 장학금",
 "reward": "등록금 면제와 24개월간 월 1,400유로(약 201만 원)를 지원해요.",
 "who": "관련 예술·영화·음악·컴퓨터과학 등 학사 또는 학위 취득 예정자, 영어 B2 이상, 이전 EMJM 장학금 수혜자는 제외",
-"how": "음향·음악 또는 이미지 트랙 하나를 골라 포트폴리오·2분 이내 소개 영상·학력 증빙 등을 제출해요. 한국 시각 2월 18일 07시 마감이며, 현지 여비·숙식은 지급받은 장학금으로 부담해요."
+"how": "음향·음악 또는 이미지 트랙 하나를 골라 영문 포트폴리오, 2분 이내 소개 영상, 이력서, 학력 증빙과 영문 추천서 2통 이상을 제출해요. 한국 시각 2월 18일 오전 7시 마감이며, 현지 여비와 숙식은 지급받은 장학금으로 부담해요."
 },
 "end": "2027-02-18",
 "url": "https://master-digicrea.univ-st-etienne.fr/en/join-digicrea/how-to-apply.html",
@@ -4725,19 +4725,19 @@ window.DEALS=[
 "org": "International Telecommunication Union",
 "reward": "Two years advising the ITU Secretary-General, with funded travel to Geneva for a board meeting and the 2027 global youth summit.",
 "who": "Applicants worldwide aged 18–28 on June 1, 2027, with an interest in digital technologies and development. The working language is English.",
-"how": "Apply through the English form. The call closes January 15 at 23:59 CET. Travel for the June 2027 Geneva meeting is fully funded; the FAQ does not list lodging separately.",
+"how": "Apply through the English form by January 15 at 23:59 CET. Board members meet four times a year and take part online and in person. Travel to the June 2027 Geneva meeting is fully funded. The FAQ does not list lodging separately.",
 "ko": {
 "title": "국제전기통신연합(ITU) 사무총장 청년자문위원 2기",
 "reward": "전 세계 청년 12명이 2년 동안 디지털 정책을 제안해요. 2027년 6월 제네바 이사회와 청년 정상회의 참석 여비를 전액 지원해요.",
 "who": "2027년 6월 1일 기준 만 18~28세로 디지털 기술과 개발에 관심이 있고 영어로 활동할 수 있는 청년",
-"how": "공식 공고의 ‘Apply Now’에서 영어 신청서를 제출해요. 한국 시각 1월 16일 오전 7시 59분 마감이에요. 연 4회 회의에 참여하고 제네바 방문 여비는 지원되며 숙박비는 별도 명시가 없어요."
+"how": "공식 공고의 ‘Apply Now’에서 한국 시각 1월 16일 오전 7시 59분까지 영어 신청서를 제출해요. 위원은 연 4회 회의에 참여하고 온라인과 대면으로 활동해요. 2027년 6월 제네바 대면 회의 여비는 전액 지원하며, FAQ에 숙박비는 따로 명시돼 있지 않아요."
 },
 "end": "2027-01-16",
 "url": "https://www.itu.int/en/action/youth/Pages/itu-secretary-generals-youth-advisory-board.aspx",
 "open": [
 "*"
 ],
-"mode": "onsite",
+"mode": "both",
 "submit": [
 "form"
 ],
@@ -4752,11 +4752,11 @@ window.DEALS=[
 "org": "2027 충청 유니버시아드대회 조직위원회",
 "reward": "국제 선수단 안내와 경기 운영에 참여하며 대회 유니폼·기념품과 공식 활동인증서를 받고 1365 봉사시간을 인정받아요.",
 "who": "2009년 8월 1일 이전 출생자로 소양·직무·현장교육에 참여 가능한 사람. 해외동포와 외국인은 일상 한국어 회화가 가능해야 해요.",
-"how": "자원봉사 누리집에서 로그인해 12월 31일까지 신청해요. 대회는 2027년 8월 1~12일 충청권에서 열려요. 식사·교통 지원과 일부 숙박 지원이 있지만 타 시도·해외 거주자는 남는 여비와 체재비를 부담할 수 있어야 해요.",
+"how": "자원봉사 누리집에 로그인해 12월 31일까지 신청해요. 대회는 2027년 8월 1~12일 충청권에서 열려요. 식비와 교통비를 지원하고 숙박은 일부 지원해요. 다른 시·도나 해외 거주자는 활동 기간 교통비·항공료·체재비를 스스로 부담할 수 있어야 해요.",
 "en": {
 "title": "Chungcheong 2027 FISU World University Games volunteer programme",
 "who": "Applicants born before August 1, 2009, who can attend the required training. Foreign nationals and overseas Koreans must speak conversational Korean.",
-"how": "Register on the official volunteer website by December 31. The Games take place August 1–12, 2027. Meals, local transport and limited lodging support are available. Nonlocal applicants must be able to cover their remaining travel and living costs.",
+"how": "Register on the official volunteer website by December 31. The Games take place August 1–12, 2027. Meal and transport allowances and limited lodging support are available. Applicants living in other provinces or cities, or overseas, must be able to pay their own transport, airfare and living expenses during service.",
 "reward": "Team liaison or Games operations experience, an official uniform and souvenirs, volunteer service credit and a certificate."
 },
 "end": "2026-12-31",
