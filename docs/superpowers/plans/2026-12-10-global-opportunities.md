@@ -4,9 +4,9 @@
 
 **목적**　승인된 설계(v1.3)를 실제로 만들기 위한 작업 순서, 파일, 함수 이름, 시험과 확인 방법을 정한다. 구현하는 에이전트는 이 문서와 설계 문서만 보고 작업할 수 있어야 한다.
 
-**최종 버전** v1.0　·　**최종 수정 일시** 2026-12-10 21:37 (KST)　·　**작성자** Claude Code
+**최종 버전** v1.1　·　**최종 수정 일시** 2026-12-10 22:02 (KST)　·　**작성자** Claude Code
 
-**최신 버전 의견 반영**　최초 작성. 설계 v1.3과 협업메모 안건 1의 사용자 결정, 사전 조사(위험 점검 3건, 요구사항 162개, 화면 시제품 2종, 테스트 도구 2종, 해외 기회 출처)를 반영했다.
+**최신 버전 의견 반영**　사용자 결정("1. 가 2. 직접 진행")에 따라 공개 조건을 "새 6칸 중 4칸 이상이 3건 이상"으로 바꾸고(A2·D3·C1), 진행 방식을 직접 진행으로 정했다. 협업메모 안건 번호를 2(계획)·3(첫 채우기)·4(공개)로 맞췄다.
 
 | 주체 | 이 계획에서의 권한 |
 | --- | --- |
@@ -212,7 +212,7 @@ D는 A가 끝나면 바로 시작해도 된다. 다만 D8(공개)은 C가 끝나
     - `SOURCES`에 있던 경쟁 사이트 10개: `wevity.com`, `sweepstakesbible.com`, `sweepstakesfanatics.com`, `chance.com`, `loquax.co.uk`, `theprizefinder.com`, `mystipendium.de`, `sparwelt.de`, `schnaeppchenfuchs.com`, `compaigns.com.au`
     - Task A4 Step 3의 "해외 기회 출처" 표에서 `모음`으로 표시한 사이트
   - `work/evidence/*.jsonl`: 한 줄에 `{"id","url","quote","checked":"YYYY-MM-DD","by"}`. `quote`는 공식 규정의 참여 자격 문장 원문이다. 형식이 틀린 줄은 `ERROR evidence`로 막는다. 폴더가 없으면 빈 것으로 본다.
-  - `--gate`: 새 6칸마다 한국 참여 가능 항목 중 `end == ""`이거나 `end ≥ 오늘 + 7일`인 것이 3건 이상이어야 종료 코드 0이다. 칸마다 `GATE <칸키> ok|short total=.. overseas=.. always=.. ending7=..`를 출력한다.
+  - `--gate`(사용자 결정 "가"): 새 6칸마다 한국 참여 가능 항목 중 `end == ""`이거나 `end ≥ 오늘 + 7일`인 것을 센다. 3건 이상인 칸이 **4칸 이상**이면 종료 코드 0이다. 칸마다 `GATE <칸키> ok|short total=.. overseas=.. always=.. ending7=..`를, 마지막에 `GATE result ok|short (n/6)`을 출력한다.
 
 - [ ] **Step 1: 사본과 시험 만들기.** `deals.js`를 `tests/fixtures/deals.2026-12-10.js`로 복사한다. `tests/test_check_cli.py`는 `subprocess.run([sys.executable, "-X", "utf8", "tools/check.py", "--file", ..., "--today", "2026-12-10"])`으로 돌리고, 시험용 `deals.js`는 임시 폴더에 만든다.
   - `test_current_data_passes`: 사본 → 종료 0, 첫 줄 `RESULT: PASS`, stderr 빈 문자열, `Traceback` 없음, `KR_TILES` 줄의 JSON에서 `event == 57`, `contest == 21`, `life == 13`, 새 6칸 0 (2026-12-10 사본 기준. 구현 시점 사본이 다르면 그 사본으로 다시 센 값을 쓴다)
@@ -220,7 +220,7 @@ D는 A가 끝나면 바로 시작해도 된다. 다만 D8(공개)은 C가 끝나
   - `test_warning_keeps_exit_zero`: `created`가 `QUALITY_CUTOFF_MS` 이후이고 `how`가 다른 항목과 같은 항목 → 종료 0, 그 id의 `WARN` 줄 1개
   - `test_tile_warning`: 사본(새 6칸 0건) → 종료 0, `WARN - tiles:` 줄 1개에 새 6칸 이름이 모두 있음
   - `test_flags_dont_change_exit`: `--agg`, `--xyz` → 종료 코드가 플래그 없을 때와 같음
-  - `test_gate`: 새 6칸마다 `end`가 오늘+10일인 한국 참여 가능 항목 3개 → `--gate` 종료 0. 한 칸만 2개 → 종료 1이고 `GATE scholar short`
+  - `test_gate`: 새 6칸 중 4칸에 `end`가 오늘+10일인 한국 참여 가능 항목 3개씩, 나머지 2칸은 0개 → `--gate` 종료 0, `GATE result ok (4/6)`. 3칸만 3개씩 → 종료 1, `GATE result short (3/6)`. 마감이 5일 남은 항목은 세지 않는다
   - `test_envelope`: 머리줄 앞에 아무 문장 한 줄, `NaN` 값, `window.DEALS=` 없음 → 각각 종료 1, `ERROR - envelope`
   - `test_aggregator_entry_blocks`: `url`이 `aggregators.txt` 항목과 맞음 → `ERROR <id> url`
   - `test_evidence_required_after_v2`: `created = RULES_V2_MS + 1`, `country:"US"`, `open:["*"]`, `ko`·`mode` 있음, 근거 없음 → `ERROR <id> evidence`. 같은 id로 `work/evidence/x.jsonl`(임시 폴더)에 줄을 넣으면 통과. 근거 폴더 위치는 `--evidence DIR` 플래그로 바꿀 수 있게 한다(기본 `work/evidence`).
@@ -319,12 +319,12 @@ D는 A가 끝나면 바로 시작해도 된다. 다만 D8(공개)은 C가 끝나
     - 잘 된 검색어: `"<프로그램 이름> 2027 application deadline"`, `"open call 2027 deadline 31 December 2026"`, `"2027학년도 … 신청기간"`. 검색 범위는 공식 도메인으로 좁힌다.
     - 마감 시각은 공식 페이지에 적힌 시간대 그대로 근거에 남기고, `end`는 한국 날짜로 바꿔 쓴다.
     - 모음 사이트(`tools/aggregators.txt`에 더함): `opportunitiesforyouth.org`, `opportunitiescorners.com`, `opportunitiesforafricans.com`, `opportunitiesinfo.com`, `opportunityinside.com`, `opportunitiesfeed.com`, `oyaop.com`, `for9a.com`, `internshala.com`, `ilmkidunya.com`, `studyabroad.pk`, `scholarshipscentral.com`, `globalscholarships.com`, `scholarshipsads.com`, `scholarshipunion.com`, `scholarshiptab.com`, `scholarshipscorner.website`, `brightscholarship.com`, `scholyhub.com`, `icanstudent.com`, `applykite.com`, `globaladmissions.com`, `daadscholarship.com`, `erasmuscatalogue.com`, `indiascholarships.in`, `impactpool.org`, `unjobnet.org`, `untalent.org`, `inthiswork.com`, `heysuccess.com`, `unvacancies.org`, `on-the-move.org`, `artistcommunities.org`, `fundsforngos.org`, `conferencealerts.co.in`, `conferenceineurope.org`, `euagenda.eu`, `theteams.kr`, `studygov.kr`, `mlh.com/seasons/2027/events`(목록 페이지만)
-  - 완료: `python tools/check.py --gate`의 결과를 보고에 붙인다. 협업메모 안건 2의 상태를 "의견 대기 · 다음 담당: Claude Code"로 바꾼다.
+  - 완료: `python tools/check.py --gate`의 결과를 보고에 붙인다. 협업메모 안건 3의 상태를 "의견 대기 · 다음 담당: Claude Code"로 바꾼다.
 
 - [ ] **Step 4: `AGENTS.md`, `CLAUDE.md`, 협업메모.**
   - `AGENTS.md`에 "첫 채우기 요청은 `work/global-seed/TASK.md`"를 넣는다. `AGG_CUTOFF_MS` 문장은 `tools/aggregators.txt`(Codex가 줄을 더할 수 있음)로 바꾼다.
   - `CLAUDE.md` 3·5번 머리에 한 줄을 넣는다: "2026-12-11부터 설계(링크)를 적용하는 중이다. 수집 규칙은 DAILY_COLLECT.md v2가 우선한다." 전면 수정은 E에서 한다.
-  - 협업메모에 안건 2 "새 6칸 첫 채우기"를 연다. 상태 "결정 대기 · 다음 담당: 사용자(Codex에게 TASK 전달)".
+  - 협업메모에 안건 3 "새 6칸 첫 채우기"를 연다. 상태 "결정 대기 · 다음 담당: 사용자(Codex에게 TASK 전달)".
 
 - [ ] **Step 5: 통과 확인.** `python -m unittest discover -s tests -p "test_*.py"` → OK
 
@@ -336,7 +336,7 @@ D는 A가 끝나면 바로 시작해도 된다. 다만 D8(공개)은 C가 끝나
 - [ ] **Step 2:** 모든 시험을 돌린다(파이썬, JS 단위, `guard.test.mjs`) → 모두 통과. `python tools/check.py` → `RESULT: PASS`.
 - [ ] **Step 3:** `git pull --rebase origin main` → `git -c push.negotiate=true push origin main`
 - [ ] **Step 4:** 공유 폴더에서 `git pull --ff-only origin main`을 한다. `git status -sb`가 `## main...origin/main`인지 확인한다.
-- [ ] **Step 5:** 사용자에게 Codex 전달 문구를 준다("협업메모 안건 2와 `work/global-seed/TASK.md`를 읽고 첫 채우기를 해 줘"). 결정은 협업메모 안건 2에 사용자 대신 적는다.
+- [ ] **Step 5:** 사용자에게 Codex 전달 문구를 준다("협업메모 안건 3과 `work/global-seed/TASK.md`를 읽고 첫 채우기를 해 줘"). 결정은 협업메모 안건 3에 사용자 대신 적는다.
 
 ---
 
@@ -344,8 +344,8 @@ D는 A가 끝나면 바로 시작해도 된다. 다만 D8(공개)은 C가 끝나
 
 ### Task B1: 새 6칸 첫 채우기
 
-- [ ] `work/global-seed/TASK.md`대로 한다. 끝나면 `python tools/check.py --gate` 결과와 칸별 건수를 협업메모 안건 2에 남긴다.
-- 확인 기준: `--gate`가 종료 0이거나, 모자란 칸과 이유가 보고돼 있다.
+- [ ] `work/global-seed/TASK.md`대로 한다. 끝나면 `python tools/check.py --gate` 결과와 칸별 건수를 협업메모 안건 3에 남긴다.
+- 확인 기준: `--gate`가 종료 0(4칸 이상 충족)이거나, 모자란 칸과 이유가 보고돼 있다.
 
 ## C. 점검 (Claude Code)
 
@@ -358,9 +358,8 @@ D는 A가 끝나면 바로 시작해도 된다. 다만 D8(공개)은 C가 끝나
   - 링크가 응모 페이지인가
 
   페이지 읽기는 웹 조회 에이전트에 맡겨도 된다. 사이트가 막아 둔 것은 우회하지 않고 "확인 불가"로 둔다.
-- [ ] **Step 3:** 판정을 협업메모 안건 2에 표로 남긴다(id, 세 판정, 근거). 틀린 항목은 Codex에게 고치거나 빼 달라고 안건에 적는다("다음 담당: Codex").
-- [ ] **Step 4:** Codex가 반영한 뒤 `python tools/check.py --gate`를 다시 돌린다. 종료 0이면 안건 2를 "완료"로 옮긴다.
-  - 첫 채우기와 매일 수집을 세 번 더 거쳐도 3건 미만인 칸이 있으면 사용자에게 묻는다: 그 칸을 흐리게 두고 공개할지, 기다릴지.
+- [ ] **Step 3:** 판정을 협업메모 안건 3에 표로 남긴다(id, 세 판정, 근거). 틀린 항목은 Codex에게 고치거나 빼 달라고 안건에 적는다("다음 담당: Codex").
+- [ ] **Step 4:** Codex가 반영한 뒤 `python tools/check.py --gate`를 다시 돌린다. 종료 0(4칸 이상 충족)이면 안건 3을 "완료"로 옮긴다. 첫 채우기와 매일 수집을 세 번 더 거쳐도 4칸이 안 되면 사용자에게 알리고 기다린다.
 
 ## D. 새 화면 (Claude Code — A 뒤에 시작, 공개는 C 뒤)
 
@@ -458,7 +457,7 @@ D는 A가 끝나면 바로 시작해도 된다. 다만 D8(공개)은 C가 끝나
 
 - [ ] **Step 1: 시험 쓰기.**
   - `"tile counts match check.py"`: 사본 `tests/fixtures/deals.2026-12-10.js`를 쓰고 날짜를 2026-12-10으로 고정, 사는 곳 KR → 9칸의 숫자가 `python tools/check.py --file 사본 --today 2026-12-10`의 `KR_TILES`와 모두 같다(시험 안에서 `child_process`로 실행).
-  - `"zero tiles look empty but stay"`: 새 6칸 숫자가 0이고 `.zero` 클래스가 있다.
+  - `"zero tiles look empty but stay"`: 새 6칸 숫자가 0이고 `.zero` 클래스가 있다. 교류·레지던시·봉사와 채용·인턴 칸이 0이면 칸 안에 `1~3월 모집 시기에 채워요`가 보이고, 다른 칸이 0이면 `곧 채워요`가 보인다. 0인 칸을 누르면 같은 안내가 목록 자리에 나온다(사용자 결정 "가").
   - `"loading shows no numbers"`: `deals.js` 응답을 3초 늦추면, 그동안 타일 숫자가 `–`이다.
   - `"tile toggles and back returns"`: 공모전 → 해시 `#c-contest`, `aria-pressed="true"`, 목록 제목 `공모전` → `history.back()` → 해시 `#all`, 선택 없음. 같은 칸을 다시 눌러도 `#all`.
   - `"life sub-filter"`: `deals.tiles.js`(KR 기준 free 2, point 1, public 1) → 생활 혜택 4건, 포인트 칩 → 1건
@@ -552,10 +551,10 @@ D는 A가 끝나면 바로 시작해도 된다. 다만 D8(공개)은 C가 끝나
 
 ### Task D8: 공개
 
-- [ ] **Step 1:** C1이 끝났는지 확인한다(협업메모 안건 2가 "완료").
+- [ ] **Step 1:** C1이 끝났는지 확인한다(협업메모 안건 3이 "완료").
 - [ ] **Step 2:** `git pull --rebase origin main`을 하고, 받은 `main` 기준으로 `python tools/check.py --gate` → 종료 0. 모든 시험 → 통과.
 - [ ] **Step 3:** 사용자에게 공개 허락을 받는다(미리보기를 본 뒤 "올려도 됩니다").
-- [ ] **Step 4:** 07:30~08:30이 아닌 때에 푸시한다. 공유 폴더에서 `git pull --ff-only`를 하고, 사용자에게 "1~2분 뒤 Ctrl+F5로 확인"을 안내한다. 협업메모에 안건 3 "새 화면 공개"를 열고 결과를 적는다.
+- [ ] **Step 4:** 07:30~08:30이 아닌 때에 푸시한다. 공유 폴더에서 `git pull --ff-only`를 하고, 사용자에게 "1~2분 뒤 Ctrl+F5로 확인"을 안내한다. 협업메모에 안건 4 "새 화면 공개"를 열고 결과를 적는다.
 
 ## E. 마무리 (Claude Code)
 
@@ -568,7 +567,7 @@ D는 A가 끝나면 바로 시작해도 된다. 다만 D8(공개)은 C가 끝나
   - 6번: 데이터 집계, 중국·대만 10건 요청은 설계 8.3으로 대체됨을 적는다
   - 9번: 시험 명령
 - [ ] 머리 안내 한 줄("설계 적용 중")을 지운다. 첫 화면 버전 정보와 변경이력을 맞춘다.
-- [ ] 협업메모 안건 3을 "완료"로 옮긴다. `python -m unittest discover -s tests -p "test_*.py"`(문서 시험 포함) → OK. 커밋·푸시하고 공유 폴더를 맞춘다.
+- [ ] 협업메모 안건 4를 "완료"로 옮긴다. `python -m unittest discover -s tests -p "test_*.py"`(문서 시험 포함) → OK. 커밋·푸시하고 공유 폴더를 맞춘다.
 
 ---
 
@@ -582,19 +581,14 @@ D는 A가 끝나면 바로 시작해도 된다. 다만 D8(공개)은 C가 끝나
 4. **목록 모양은 줄형**: 시안 C와 같고, 휴대폰 첫 화면에 3건 이상 보인다.
 5. **매일 수집 보강**: 푸시가 거절되면 `pull --rebase`로 한 번 다시 시도한다. 잠금 파일이 있거나 `deals.js`가 고쳐진 채면 멈추고 보고한다. 지금 지침대로면 이런 일이 생겼을 때 매일 수집이 계속 멈출 수 있다(모의 실험에서 확인).
 
-## 사용자가 정할 것 (1개)
+## 사용자 결정 (2026-12-10)
 
-**채우기 어려운 칸의 공개 조건.** 출처 조사 결과 해커톤·장학금·무료 교육·행사는 이번 달에 3건 이상 채울 수 있다. 하지만 교류·봉사와 채용·인턴은 모집 시기가 대부분 1~3월이라 이번 달에는 3건이 어렵다. 설계 8.4는 "새 6칸이 각각 3건 이상일 때 공개"다.
-
-| 선택 | 내용 | 장단점 |
-| --- | --- | --- |
-| 가 (권장) | 4칸이 3건 이상이면 공개한다. 부족한 칸은 흐리게 두고 "1~3월 모집 시기에 채워요" 안내를 단다 | 연말 전에 공개할 수 있다. 빈 칸이 2개 보인다 |
-| 나 | 6칸 모두 3건이 될 때까지 기다린다(설계 그대로) | 첫인상이 꽉 차 있다. 공개가 1~2월로 밀릴 수 있다 |
-
-정해지면 `--gate`의 기준(A2)과 빈 칸 표시(D3)에 반영한다.
+1. **채우기 어려운 칸의 공개 조건 → "가"**: 새 6칸 중 4칸 이상이 3건 이상이면 공개한다. 출처 조사에서 교류·봉사와 채용·인턴은 모집 시기가 대부분 1~3월이라 이번 달에 3건이 어렵다고 나왔다. 부족한 칸은 흐리게 두고 "1~3월 모집 시기에 채워요"를 안내한다. A2(`--gate`)와 D3(빈 칸 표시)에 반영했다. 설계 8.4를 이 결정이 대신한다.
+2. **진행 방식 → 직접 진행**: Claude Code가 작업을 차례로 구현하고(superpowers:executing-plans), 마지막에 전체 검토를 한 번 받는다.
 
 ## 변경이력
 
 | 버전 | 일시 (KST) | 작업자 | 변경 내용 및 의견 반영 결과 |
 | --- | --- | --- | --- |
 | v1.0 | 2026-12-10 21:37 | Claude Code | 최초 작성. 설계 v1.3, 협업메모 안건 1의 결정, 사전 조사 결과로 작업 A1~E1과 시험·명령을 정했다. |
+| v1.1 | 2026-12-10 22:02 | Claude Code (결정: 사용자) | 사용자 결정("1. 가 2. 직접 진행")에 따라 공개 조건을 4칸 이상 충족으로 바꾸고 빈 칸 안내 문구를 정했다(A2·C1·D3). 협업메모 안건 번호를 맞췄다. |
