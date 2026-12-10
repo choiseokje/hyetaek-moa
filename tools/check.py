@@ -28,7 +28,7 @@ AGGREGATORS = (
     "bhuntr.com", "onelife.tw", "luckyohlulu.tw",
 )
 # 이 시각 이후에 넣은 항목은 모음 사이트 링크면 오류. 그 전 항목은 정리 대상으로 집계만 한다.
-AGG_CUTOFF_MS = 1796868000000  # 2026-12-10 11:00 KST
+AGG_CUTOFF_MS = 0
 
 
 def is_aggregator(url):
