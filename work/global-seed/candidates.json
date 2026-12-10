@@ -627,5 +627,235 @@
       "who": "건축주, 인테리어 수요자, 언론, 학생 등 일반 참관객이에요."
     },
     "created": 1796909785420
+  },
+  {
+    "id": "w20261210-23",
+    "cat": "exchange",
+    "country": "GL",
+    "title": "ITU Secretary-General’s Youth Advisory Board, second cohort",
+    "org": "International Telecommunication Union",
+    "reward": "Two years advising the ITU Secretary-General, with funded travel to Geneva for a board meeting and the 2027 global youth summit.",
+    "who": "Applicants worldwide aged 18–28 on June 1, 2027, with an interest in digital technologies and development. The working language is English.",
+    "how": "Apply through the English form. The call closes January 15 at 23:59 CET. Travel for the June 2027 Geneva meeting is fully funded; the FAQ does not list lodging separately.",
+    "ko": {
+      "title": "국제전기통신연합(ITU) 사무총장 청년자문위원 2기",
+      "reward": "전 세계 청년 12명이 2년 동안 디지털 정책을 제안해요. 2027년 6월 제네바 이사회와 청년 정상회의 참석 여비를 전액 지원해요.",
+      "who": "2027년 6월 1일 기준 만 18~28세로 디지털 기술과 개발에 관심이 있고 영어로 활동할 수 있는 청년",
+      "how": "공식 공고의 ‘Apply Now’에서 영어 신청서를 제출해요. 한국 시각 1월 16일 오전 7시 59분 마감이에요. 연 4회 회의에 참여하고 제네바 방문 여비는 지원되며 숙박비는 별도 명시가 없어요."
+    },
+    "end": "2027-01-16",
+    "url": "https://www.itu.int/en/action/youth/Pages/itu-secretary-generals-youth-advisory-board.aspx",
+    "open": [
+      "*"
+    ],
+    "mode": "onsite",
+    "submit": [
+      "form"
+    ],
+    "apply_lang": "en",
+    "created": 1796910092250
+  },
+  {
+    "id": "w20261210-24",
+    "cat": "exchange",
+    "country": "KR",
+    "title": "2027 충청 유니버시아드 국제 선수단 안내·대회 자원봉사",
+    "org": "2027 충청 유니버시아드대회 조직위원회",
+    "reward": "국제 선수단 안내와 경기 운영에 참여하며 대회 유니폼·기념품과 공식 활동인증서를 받고 1365 봉사시간을 인정받아요.",
+    "who": "2009년 8월 1일 이전 출생자로 소양·직무·현장교육에 참여 가능한 사람. 해외동포와 외국인은 일상 한국어 회화가 가능해야 해요.",
+    "how": "자원봉사 누리집에서 로그인해 12월 31일까지 신청해요. 대회는 2027년 8월 1~12일 충청권에서 열려요. 식사·교통 지원과 일부 숙박 지원이 있지만 타 시도·해외 거주자는 남는 여비와 체재비를 부담할 수 있어야 해요.",
+    "en": {
+      "title": "Chungcheong 2027 FISU World University Games volunteer programme",
+      "who": "Applicants born before August 1, 2009, who can attend the required training. Foreign nationals and overseas Koreans must speak conversational Korean.",
+      "how": "Register on the official volunteer website by December 31. The Games take place August 1–12, 2027. Meals, local transport and limited lodging support are available. Nonlocal applicants must be able to cover their remaining travel and living costs.",
+      "reward": "Team liaison or Games operations experience, an official uniform and souvenirs, volunteer service credit and a certificate."
+    },
+    "end": "2026-12-31",
+    "url": "https://volunteer.2027chungcheong.com/kor/contents/20",
+    "open": [
+      "*"
+    ],
+    "mode": "onsite",
+    "submit": [
+      "form"
+    ],
+    "apply_lang": "ko",
+    "created": 1796910092251
+  },
+  {
+    "id": "w20261210-25",
+    "cat": "exchange",
+    "country": "US",
+    "title": "Hansen Leadership Institute 2027 international fellowship",
+    "org": "Hansen Leadership Institute",
+    "reward": "Three weeks of international leadership and peacebuilding training in San Diego, with international flights, housing, meals and all program costs covered.",
+    "who": "International applicants aged 20–25 on July 1, 2027, who have completed at least one year of university. Those no longer enrolled must have graduated in 2025 or 2026.",
+    "how": "Create a portal account and complete the English application and references by January 15 at 11:55 p.m. Pacific time. Fellows must attend June 29–July 20 in person; passport fees and personal spending are at the participant’s expense.",
+    "ko": {
+      "title": "미국 핸슨 리더십 연구소 평화·리더십 국제교류 펠로십",
+      "reward": "샌디에이고에서 3주간 각국 청년과 리더십·평화구축을 배우며 국제선 항공권, 숙박·식사와 프로그램 비용 전액을 지원받아요.",
+      "who": "2027년 7월 1일 기준 만 20~25세로 대학 1년 이상 이수한 국제 지원자. 재학 중이 아니라면 2025년 또는 2026년 졸업자여야 해요.",
+      "how": "영문 지원서에 추천인을 등록하고 추천서까지 한국 시각 1월 16일 오후 4시 55분까지 제출해요. 6월 29일~7월 20일 전 일정에 참석해야 하며 항공·숙식은 지원되고 여권 발급비와 개인 용돈은 본인 부담이에요."
+    },
+    "end": "2027-01-16",
+    "url": "https://hansenleadershipinstitute.org/apply-now/",
+    "open": [
+      "*"
+    ],
+    "except": [
+      "US"
+    ],
+    "mode": "onsite",
+    "submit": [
+      "form"
+    ],
+    "apply_lang": "en",
+    "created": 1796910092253
+  },
+  {
+    "id": "w20261210-26",
+    "country": "JP",
+    "cat": "conf",
+    "title": "Biological, Artificial, and Quantum Intelligence 2027 International Workshop",
+    "org": "Okinawa Institute of Science and Technology",
+    "who": "Researchers and students from academia, research institutes or industry interested in intelligence and related fields.",
+    "reward": "Free admission to the three-day international research workshop in Okinawa.",
+    "how": "Register for the March 2–4 meeting by February 5. Places may fill sooner and organizers confirm acceptance. General attendees arrange and pay for their own travel and lodging.",
+    "end": "2027-02-05",
+    "url": "https://www.oist.jp/conference/baq2027",
+    "open": [
+      "*"
+    ],
+    "mode": "onsite",
+    "submit": [
+      "form"
+    ],
+    "apply_lang": "en",
+    "ko": {
+      "title": "오키나와 생물·인공·양자 지능 국제 워크숍 BAQ 2027",
+      "org": "오키나와과학기술대학원대학(OIST)",
+      "who": "생물·인공·양자 지능에 관심 있는 대학·연구소·산업계 연구자와 학생",
+      "reward": "3월 2~4일 오키나와에서 열리는 국제 워크숍의 영어 강연과 연구 발표를 무료로 들어요.",
+      "how": "2월 5일까지 공식 등록 양식을 작성하고 주최 측의 참가 확정을 받아요. 약 50명 정원으로 조기에 닫힐 수 있고, 일반 참가자의 여비와 숙박비는 본인 부담이에요."
+    },
+    "created": 1796910092256
+  },
+  {
+    "id": "w20261210-27",
+    "country": "AT",
+    "cat": "job",
+    "title": "Vienna BioCenter Summer School 2027 — Open Program research placements",
+    "org": "Vienna BioCenter",
+    "reward": "Two months of research, about EUR 820 net per month, accommodation, reimbursed travel, visa cost coverage and a Vienna transport pass.",
+    "how": "Create a University of Vienna account, rank up to three research groups, submit the online form and upload Part 2, enrolment proof and transcripts. The employment contract covers medical insurance during the placement. Arrange any pre-arrival visa insurance separately.",
+    "end": "2027-01-12",
+    "url": "https://training.vbc.ac.at/how-to-apply/",
+    "open": [
+      "*"
+    ],
+    "submit": [
+      "form",
+      "writing"
+    ],
+    "apply_lang": "en",
+    "mode": "onsite",
+    "who": "Life science or related undergraduates and master’s students with at least two years of university study by 30 June 2027, at least three months of research experience and continued enrolment for the full July–August program.",
+    "ko": {
+      "title": "빈 바이오센터 2027 여름 연구 인턴 오픈 프로그램",
+      "org": "빈 바이오센터",
+      "reward": "빈 현지 연구에 월 약 820유로(약 118만 원), 숙소, 왕복 여비 환급, 비자 비용과 대중교통권을 지원해요.",
+      "how": "빈 대학교 계정에서 희망 연구팀을 최대 세 곳 고르고 지원 양식·별도 PDF·재학증명·성적표를 한국 시각 1월 12일 오전 7시까지 제출해요. 체류 중 보험은 고용계약에 포함되며 출국 전 비자 신청용 보험은 별도예요.",
+      "who": "생명과학·관련 전공 학부·석사생 중 6월 말까지 대학 2년을 이수하고 연구 경험 3개월 이상이며 7~8월 내내 재학·참여할 수 있는 학생이에요."
+    },
+    "created": 1796910092258
+  },
+  {
+    "id": "w20261210-28",
+    "country": "KR",
+    "cat": "conf",
+    "title": "호텔페어 2027 서울 코엑스 무료 일반 관람",
+    "org": "메쎄이상",
+    "reward": "1월 20~22일 호텔·숙박 산업 전시회를 전시 기간 동안 무료로 관람해요.",
+    "how": "숙박업 소속을 증명하기 어려운 예비 창업자·일반 관람객은 일반 사전등록을 선택해 1월 19일 오후 11시 59분까지 각자 신청해요. 카카오톡 바코드를 서울 코엑스 키오스크에 스캔해 입장하고, 여비·숙박 지원은 안내에 명시돼 있지 않아요.",
+    "end": "2027-01-19",
+    "url": "https://hotelfair.co.kr/registration/",
+    "open": [
+      "KR"
+    ],
+    "submit": [
+      "form"
+    ],
+    "apply_lang": "ko",
+    "mode": "onsite",
+    "who": "예비 숙박업 창업자와 일반 관람객도 신청할 수 있어요.",
+    "en": {
+      "title": "Hotel Fair 2027 at COEX — free general admission",
+      "org": "Messe Esang",
+      "reward": "Free admission to the hospitality exhibition in Seoul on 20–22 January.",
+      "how": "Prospective hosts and general visitors can register individually by 23:59 KST on 19 January and collect an admission badge with the KakaoTalk barcode. Travel and lodging support are not specified.",
+      "who": "Prospective accommodation hosts and general visitors, including those without industry credentials."
+    },
+    "ko": {
+      "who": "예비 숙박업 창업자와 일반 관람객도 신청할 수 있어요."
+    },
+    "created": 1796910092259
+  },
+  {
+    "id": "w20261210-29",
+    "country": "JP",
+    "cat": "conf",
+    "title": "RIKEN AI for Science 2027 — general registration",
+    "org": "RIKEN",
+    "reward": "Free admission to an international AI for Science symposium in Kobe, 7–10 March. Meals and the banquet are optional extras.",
+    "how": "Give a brief summary of your research in the online registration form. General registration closes on 17 January JST or at 350 participants, with presenters prioritised. Young presenters may apply separately for travel or lodging support by 20 December; that is also the registration deadline for visa-required attendees.",
+    "end": "2027-01-17",
+    "url": "https://www2.bdr.riken.jp/sympo/agis-bdr-r-ccs/registration-e.html",
+    "open": [
+      "*"
+    ],
+    "submit": [
+      "form",
+      "writing"
+    ],
+    "apply_lang": "en",
+    "mode": "onsite",
+    "who": "Researchers interested in AI-enabled science, including international early-career researchers. Places are reviewed by the programme committee.",
+    "ko": {
+      "title": "일본 RIKEN ‘AI for Science’ 국제 심포지엄 무료 일반 등록",
+      "org": "일본 이화학연구소(RIKEN)",
+      "reward": "3월 7~10일 고베에서 AI와 과학 연구에 관한 국제 심포지엄을 무료로 들어요. 점심과 만찬 신청은 선택·유료예요.",
+      "how": "영문 등록 양식에 본인의 연구를 짧게 소개해요. 일반 마감은 한국 날짜 1월 17일이며 350명에 도달하면 일찍 닫혀요. 비자가 필요한 참가자의 등록과 신진 발표자의 별도 여비·숙박 지원 신청은 12월 20일 마감이에요.",
+      "who": "AI와 과학 연구에 관심 있는 국내외 연구자가 대상이며 주최 측이 심사하고 발표자를 우선해요."
+    },
+    "created": 1796910092260
+  },
+  {
+    "id": "w20261210-30",
+    "country": "JP",
+    "cat": "conf",
+    "title": "RIKEN BDR–CuSTOM Joint Organoid Symposium 2027 — general registration",
+    "org": "RIKEN Center for Biosystems Dynamics Research and Cincinnati Children’s CuSTOM",
+    "reward": "Free scientific meeting in Kobe, 15–17 March. Lunch and banquet tickets are optional.",
+    "how": "Register online with a short summary of your work. General and poster registrations close on 31 January JST; presenters take priority and the meeting is capped at 250. Travel and accommodation grants for selected early-career presenters and registrations requiring a visa have a separate 13 December deadline.",
+    "end": "2027-01-31",
+    "url": "https://www2.bdr.riken.jp/joint-organoid/2027/registration-e.html",
+    "open": [
+      "*"
+    ],
+    "submit": [
+      "form",
+      "writing"
+    ],
+    "apply_lang": "en",
+    "mode": "onsite",
+    "who": "Scientists, clinicians and students worldwide with an interest in organoid science.",
+    "ko": {
+      "title": "RIKEN·신시내티 어린이병원 오가노이드 국제 심포지엄 일반 등록",
+      "org": "일본 이화학연구소 BDR·미국 신시내티 어린이병원 CuSTOM",
+      "reward": "3월 15~17일 일본 고베에서 오가노이드 연구 학술행사를 무료로 관람해요. 점심과 만찬은 별도예요.",
+      "how": "연구 내용을 짧게 적어 일반 또는 포스터 참가를 한국 날짜 1월 31일까지 신청해요. 250명 한도에 발표자가 우선이며, 비자 필요자의 등록과 일부 신진 발표자에게 주는 교통·숙박비 지원은 별도로 12월 13일 마감이에요.",
+      "who": "오가노이드 연구에 관심 있는 전 세계 연구자·임상의·학생이 대상이에요."
+    },
+    "created": 1796910092261
   }
 ]
