@@ -29,6 +29,9 @@ AGGREGATORS = (
 )
 # 이 시각 이후에 넣은 항목은 모음 사이트 링크면 오류. 그 전 항목은 정리 대상으로 집계만 한다.
 AGG_CUTOFF_MS = 0
+# 이 시각 이후에 넣은 항목의 응모 안내(how, ko.how)가 다른 항목과 글자까지 같으면 경고한다.
+# 막지는 않는다(2026-12-10 사용자 결정, work/collab-memo.md 안건 1).
+QUALITY_CUTOFF_MS = 1796904000000  # 2026-12-10 21:00 KST
 
 
 def is_aggregator(url):
@@ -88,6 +91,27 @@ for d in deals:
         errors.append(f"{did}: 주최+제목+경품이 같은 항목이 이미 있음")
     seen_keys.add(key)
 
+def _norm(s):
+    return re.sub(r"\s+", " ", str(s or "")).strip()
+
+
+def _hows(d):
+    ko = d.get("ko") if isinstance(d.get("ko"), dict) else {}
+    return {t for t in (_norm(d.get("how")), _norm(ko.get("how"))) if t}
+
+
+how_ids = {}
+for d in deals:
+    for t in _hows(d):
+        how_ids.setdefault(t, []).append(d.get("id", "?"))
+warnings = []
+for d in deals:
+    if not (isinstance(d.get("created"), (int, float)) and d["created"] >= QUALITY_CUTOFF_MS):
+        continue
+    others = sorted({i for t in _hows(d) for i in how_ids[t] if i != d.get("id")})
+    if others:
+        warnings.append(f"{d.get('id', '?')}: 응모 안내가 다른 항목({', '.join(others[:3])}{' 외' if len(others) > 3 else ''})과 같음. 이 혜택의 대상·방법·횟수를 공식 규정대로 적어 주세요")
+
 today = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
 active = [d for d in deals if d.get("end", "") == "" or d.get("end", "") >= today]
 expired = len(deals) - len(active)
@@ -104,6 +128,10 @@ if agg:
     if "--agg" in sys.argv:  # 남은 항목 목록: python tools/check.py --agg
         for d in sorted(agg, key=lambda d: d["end"] or "9999", reverse=True):
             print(f"  {d['id']}\t{d['end']}\t{d['country']}\t{d['org']}\t{d['title'][:40]}")
+if warnings:
+    print(f"\n경고 {len(warnings)}건 (올리는 것을 막지는 않음):")
+    for w in warnings[:30]:
+        print(" -", w)
 if errors:
     print(f"\n오류 {len(errors)}건:")
     for e in errors[:50]:
