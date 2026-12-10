@@ -1,46 +1,24 @@
-// guard.test.mjs - the current screen must hide categories it does not know (plan Task A3, spec 8.9).
+// guard.test.mjs - categories the screen does not know never show up, and counts match the list (plan A3, rewritten in D2).
 //   node --test tests/e2e/guard.test.mjs
-// Serves the repository root with tests/fixtures/deals.guard.js in place of deals.js:
-// 3 old-category items (KR event, KR contest, GL free) and 2 new-category items (GL hackathon, GL scholar).
+// A3 checked the old screen; from D2 on the same guard lives in the new screen's active() (HM.tileOf(cat) !== "").
 import { after, before, describe, test } from 'node:test';
 import assert from 'node:assert/strict';
-import path from 'node:path';
-import { findBrowser, freezeDateScript, launch, seedStorageScript } from './cdp.mjs';
-import { serve } from './serve.mjs';
+import { openApp, skip, startApp, T } from './app.mjs';
 
-const ROOT = path.resolve(import.meta.dirname, '..', '..');
-const NOW = Date.parse('2026-12-10T09:00:00+09:00');
-const CDN = ['*://cdn.jsdelivr.net/*', '*://fonts.googleapis.com/*', '*://fonts.gstatic.com/*'];
-const MOBILE = { width: 390, height: 844, mobile: true };
-const T = { timeout: 60000 };
-const skip = findBrowser() ? false : 'no Chrome or Edge installed';
+let ctx;
 
-let browser, site;
+describe('unknown categories stay hidden', { skip }, () => {
+  before(async () => { ctx = await startApp('deals.ui.js'); });
+  after(async () => { await ctx?.close(); });
 
-describe('interim guard on the current screen', { skip }, () => {
-  before(async () => {
-    site = await serve(ROOT, { overrides: { '/deals.js': { file: path.join(ROOT, 'tests', 'fixtures', 'deals.guard.js') } } });
-    browser = await launch({ profileRoot: path.join(ROOT, 'tests', 'e2e', '.profiles') });
-  });
-  after(async () => { await browser?.close(); await site?.close(); });
-
-  test('new categories are hidden on the old screen', T, async (t) => {
-    const page = await browser.newPage({ viewport: MOBILE, timezone: 'Asia/Seoul', blockUrls: CDN });
-    t.after(() => page.close());
-    await page.addInitScript(freezeDateScript(NOW));
-    await page.addInitScript(seedStorageScript(site.origin, { 'hm.ctry': 'KR', 'hm.lang': 'ko' }));
-    await page.goto(site.url);
-    await page.waitFor('document.querySelectorAll("#list article.tk").length > 0');
+  test('an item with an unknown cat is not listed and the count matches the list', T, async (t) => {
+    const page = await openApp(ctx, t, { storage: { 'hm.ctry': 'all', 'hm.v': '2' } });
     const r = await page.evaluate(() => ({
-      cards: document.querySelectorAll('#list article.tk').length,
-      cats: [...document.querySelectorAll('#list article.tk .cat')].map((e) => e.textContent),
-      allChip: document.querySelector('#chips button[data-c="all"] i')?.textContent,
-      sAll: document.querySelector('#sAll')?.textContent,
+      ids: [...new Set([...document.querySelectorAll('#list [data-id]')].map((e) => e.dataset.id))],
+      cnt: document.querySelector('#cnt').textContent,
     }));
-    assert.equal(r.cards, 3, JSON.stringify(r));
-    assert.ok(!r.cats.includes('기타'), JSON.stringify(r.cats));
-    assert.equal(r.allChip, '3');
-    assert.equal(r.sAll, '3');
+    assert.ok(!r.ids.includes('x1'), r.ids.join(','));
+    assert.equal(r.cnt, `${r.ids.length}건`);
     assert.deepEqual(page.errors, []);
   });
 });
