@@ -510,18 +510,6 @@ window.DEALS=[
 "created": 1796813000036
 },
 {
-"id": "k002",
-"country": "KR",
-"cat": "free",
-"title": "글로우스틱 체험 이벤트",
-"org": "바이유어",
-"reward": "글로우스틱 K01 샤인 15명",
-"end": "2026-12-13",
-"how": "계정을 팔로우하고 이모지 댓글을 남겨요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000002
-},
-{
 "id": "k003",
 "country": "KR",
 "cat": "event",
@@ -566,7 +554,7 @@ window.DEALS=[
 "reward": "투썸 아메리카노 100명",
 "end": "2026-12-13",
 "how": "인스타그램 팔로우 후 응원 댓글을 쓰고 캡처를 폼으로 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://www.youtube.com/post/Ugkx9v6GaVzusvG9lCLqNf1tE_WnjiyJs6lz",
 "created": 1796825000007
 },
 {
@@ -592,18 +580,6 @@ window.DEALS=[
 "how": "SNS 팔로우 후 만족도 댓글을 남기고 설문에 참여해요.",
 "url": "https://docs.google.com/forms/d/e/1FAIpQLSer5svNIxdIAvZyer8WhShEMBpy9j-CVBhc3_HZT8nu2ARFPA/viewform",
 "created": 1796825000009
-},
-{
-"id": "k010",
-"country": "KR",
-"cat": "event",
-"title": "아이와의 행복한 순간 댓글 이벤트",
-"org": "카카오뱅크",
-"reward": "그림액자 5명·투썸 홀케이크 30명",
-"end": "2026-12-13",
-"how": "댓글을 쓰고 인스타그램 팔로우 후 캡처를 DM으로 보내요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000010
 },
 {
 "id": "k012",
@@ -654,18 +630,6 @@ window.DEALS=[
 "created": 1796825000015
 },
 {
-"id": "k016",
-"country": "KR",
-"cat": "event",
-"title": "희망 콘텐츠 댓글 이벤트",
-"org": "청년안심주택",
-"reward": "네이버페이 3만원 등 80명",
-"end": "2026-12-13",
-"how": "인스타그램 팔로우 후 보고 싶은 콘텐츠를 댓글로 남겨요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000016
-},
-{
 "id": "k017",
 "country": "KR",
 "cat": "event",
@@ -710,7 +674,7 @@ window.DEALS=[
 "reward": "투썸 아메리카노 30명",
 "end": "2026-12-14",
 "how": "프로필 링크에서 만족도 설문을 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://www.instagram.com/p/DgoyDIHPitO/",
 "created": 1796825000020
 },
 {
@@ -722,7 +686,7 @@ window.DEALS=[
 "reward": "GS25 1만원권 10명",
 "end": "2026-12-14",
 "how": "유튜브 구독 후 댓글을 쓰고 폼을 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://www.youtube.com/post/Ugkx-qcgUGSb0ClaGkHnu49kyXHdtfn76qLe",
 "created": 1796825000022
 },
 {
@@ -736,30 +700,6 @@ window.DEALS=[
 "how": "팔로우·좋아요 후 댓글을 쓰고 캡처를 폼으로 제출해요.",
 "url": "https://www.nh-amundi.com/customer/notice/99b3fde1cb24a83b49a8?currentPage=1&searchWord=",
 "created": 1796825000025
-},
-{
-"id": "k028",
-"country": "KR",
-"cat": "event",
-"title": "돌봄봉사자 퀴즈",
-"org": "케어뱅크",
-"reward": "메가커피 10명",
-"end": "2026-12-14",
-"how": "팔로우·좋아요 후 정답을 댓글로 남겨요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000028
-},
-{
-"id": "k029",
-"country": "KR",
-"cat": "event",
-"title": "겨울축제 리그램 이벤트",
-"org": "영양군체육회",
-"reward": "투썸 아메리카노 100명",
-"end": "2026-12-14",
-"how": "팔로우 후 게시물을 리그램하고 친구를 태그해요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000029
 },
 {
 "id": "k033",
@@ -796,18 +736,6 @@ window.DEALS=[
 "how": "투표 후 폼을 제출해요.",
 "url": "https://busanpa.com/board/view.bpa?boardId=BBS_0000031&dataSid=37211&menuCd=DOM_000000105002001000",
 "created": 1796825000036
-},
-{
-"id": "k037",
-"country": "KR",
-"cat": "event",
-"title": "혁신진단지수 설문",
-"org": "공무원연금공단",
-"reward": "생활용품 20명",
-"end": "2026-12-14",
-"how": "설문 후 폼을 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000037
 },
 {
 "id": "k039",
@@ -854,7 +782,7 @@ window.DEALS=[
 "reward": "모바일 기프티콘 24명",
 "end": "2026-12-13",
 "how": "투표 후 폼을 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://www.cnosm.or.kr/board/view?boardId=BOARD00123&menuKey=LAb6CuIhDg&titleId=ssMj4gVFs4",
 "created": 1796825000042
 },
 {
@@ -865,8 +793,8 @@ window.DEALS=[
 "org": "하나투어",
 "reward": "홀케이크·조각케이크 55명",
 "end": "2026-12-14",
-"how": "사전알림을 신청해요.",
-"url": "https://www.eventhouse.kr/site/",
+"how": "12월 14일 오전 10시까지 하나투어에서 마케팅 수신에 동의하고 사전알림 이벤트에 응모해요.",
+"url": "https://www.hanatour.com/promotion/plan/PM006B086D82",
 "created": 1796825000043
 },
 {
@@ -928,18 +856,6 @@ window.DEALS=[
 "how": "설문 후 폼을 제출해요.",
 "url": "https://blog.naver.com/koddi11/224507506946",
 "created": 1796825000051
-},
-{
-"id": "k052",
-"country": "KR",
-"cat": "event",
-"title": "오토닉스와의 추억 남기기",
-"org": "오토닉스",
-"reward": "메가커피 5천원권 50명",
-"end": "2026-12-13",
-"how": "댓글을 쓰고 폼을 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000052
 },
 {
 "id": "k053",
@@ -1046,7 +962,7 @@ window.DEALS=[
 "reward": "치킨 1명·커피 교환권 20명",
 "end": "2026-12-14",
 "how": "영상을 보고 감상평 댓글을 쓴 뒤 폼을 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://www.youtube.com/post/Ugkx-lWTdZoajrENqIE38Nl-aLJqE8Yc8Fyz",
 "created": 1796825000064
 },
 {
@@ -1070,7 +986,7 @@ window.DEALS=[
 "reward": "커피 쿠폰 100명",
 "end": "2026-12-14",
 "how": "라이브를 시청하고 댓글을 남겨요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://www.youtube.com/post/UgkxYLbBF4HZ-_3A7V7ZxR_1eesa43InqsPv",
 "created": 1796825000069
 },
 {
@@ -1096,18 +1012,6 @@ window.DEALS=[
 "how": "축하 댓글을 남겨요.",
 "url": "https://www.youtube.com/watch?v=lo7l_ER1bSE",
 "created": 1796825000073
-},
-{
-"id": "k077",
-"country": "KR",
-"cat": "event",
-"title": "영상 시청 이벤트",
-"org": "LS ELECTRIC",
-"reward": "네이버페이 1만원권 40명",
-"end": "2026-12-14",
-"how": "유튜브 구독 후 댓글을 쓰고 폼을 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000077
 },
 {
 "id": "k079",
@@ -1218,30 +1122,6 @@ window.DEALS=[
 "created": 1796825000087
 },
 {
-"id": "k088",
-"country": "KR",
-"cat": "free",
-"title": "리얼그램 감마리놀렌산 60캡슐 체험단",
-"org": "11번가",
-"reward": "1박스 30명",
-"end": "2026-12-13",
-"how": "11번가에서 신청하고, 선정되면 상품평만 쓰면 돼요.",
-"url": "https://conceptten10.github.io/",
-"created": 1796825000088
-},
-{
-"id": "k089",
-"country": "KR",
-"cat": "free",
-"title": "미우미우 미우틴 인텐스 시향 체험단",
-"org": "롯데ON",
-"reward": "1.2ml 시향 샘플 50명",
-"end": "2026-12-13",
-"how": "온앤더클럽 회원만 응모할 수 있고 상품평 리뷰가 필수예요.",
-"url": "https://conceptten10.github.io/",
-"created": 1796825000089
-},
-{
 "id": "k090",
 "country": "KR",
 "cat": "contest",
@@ -1307,10 +1187,10 @@ window.DEALS=[
 "cat": "contest",
 "title": "우리 동네 무명 공간 명칭 공모",
 "org": "가평군",
-"reward": "",
+"reward": "최우수 20만원 1명, 우수 각 10만원 3명",
 "end": "2026-12-14",
-"how": "공모 안내 페이지에서 접수해요.",
-"url": "https://thinkyou.co.kr/contest/68492/",
+"how": "가평군의 이름 없는 공공 공간과 명칭을 제안해요. 12월 14일 18시까지 방문·우편·이메일로 접수해요.",
+"url": "https://blog.naver.com/ecopiagp/224504100427",
 "created": 1796825000098
 },
 {
@@ -1398,18 +1278,6 @@ window.DEALS=[
 "created": 1796825000108
 },
 {
-"id": "k109",
-"country": "KR",
-"cat": "contest",
-"title": "사진공모전 너의 곁에 세븐일레븐",
-"org": "세븐일레븐",
-"reward": "",
-"end": "2026-12-13",
-"how": "공모전 안내 페이지에서 접수해요.",
-"url": "https://thinkyou.co.kr/",
-"created": 1796825000109
-},
-{
 "id": "k110",
 "country": "KR",
 "cat": "contest",
@@ -1480,12 +1348,12 @@ window.DEALS=[
 "org": "Be Great Golf",
 "reward": "Eight-item golf prize package ($1,143)",
 "end": "2026-12-14",
-"how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"how": "For a no-purchase entry, handwrite the information required by the official rules and mail it in a separate envelope. It must be postmarked by December 14 and received by December 21.",
+"url": "https://begreatgolf.com/official-rules/",
 "ko": {
 "title": "Be Great Golf 경품 추첨",
 "reward": "골프 용품 8종 세트",
-"how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
+"how": "구매 없이 응모하려면 규정에 적힌 정보를 손글씨로 써서 우편으로 보내요. 12월 14일 소인까지 유효하며 21일까지 도착해야 해요."
 },
 "created": 1796825000114
 },
@@ -1498,7 +1366,7 @@ window.DEALS=[
 "reward": "2026 Ram 1500 truck",
 "end": "2026-12-14",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://ram.hotwheelssweepstakes.com/rules.aspx",
 "ko": {
 "title": "Mattel (Hot Wheels) 경품 추첨",
 "reward": "2026년형 램 1500 트럭",
@@ -2714,23 +2582,6 @@ window.DEALS=[
 "created": 1796825000191
 },
 {
-"id": "u082",
-"country": "US",
-"cat": "event",
-"title": "Secret Santa Holiday Giveaway 2026",
-"org": "Wheel of Fortune",
-"reward": "Cash, a Disney vacation, gift cards or merchandise",
-"end": "2026-12-15",
-"how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://online-sweepstakes.com/best-sweepstakes-to-enter/",
-"ko": {
-"title": "Wheel of Fortune 경품 추첨",
-"reward": "현금·디즈니 여행·기프트카드 등",
-"how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
-},
-"created": 1796825000192
-},
-{
 "id": "u083",
 "country": "US",
 "cat": "event",
@@ -2755,12 +2606,12 @@ window.DEALS=[
 "org": "Lowe's",
 "reward": "$500,000 home-building credit or $300,000 cash",
 "end": "2026-12-15",
-"how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://online-sweepstakes.com/best-sweepstakes-to-enter/",
+"how": "Sign in to the Lowe’s app and enter through the Member Events dashboard by December 15. No purchase is required.",
+"url": "https://www.lowes.com/pdf/Lowes_Home_for_the_Holidays.pdf#page=1",
 "ko": {
 "title": "Lowe's 경품 추첨",
 "reward": "주택 건축 크레딧 50만 달러 또는 현금 30만 달러",
-"how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
+"how": "로우스 앱에 로그인해 회원 이벤트 화면에서 12월 15일까지 무료로 응모해요."
 },
 "created": 1796825000194
 },
@@ -2826,13 +2677,13 @@ window.DEALS=[
 "org": "焼肉きんぐ",
 "reward": "アプリクーポン10,000円分 10名",
 "end": "2026-12-15",
-"how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149785",
+"how": "公式Xをフォローし、対象投稿に石焼かに飯と厚切りラムタンのどちらが好きかを返信。",
+"url": "https://www.yakiniku-king.jp/news/6942/",
 "ko": {
 "title": "야키니쿠 킹 경품 이벤트",
 "org": "야키니쿠 킹",
 "reward": "앱 쿠폰 1만 엔 10명",
-"how": "X에서 공식 계정을 팔로우하고 캠페인 글을 리포스트해요. 일본 거주자 대상이에요."
+"how": "공식 X를 팔로우한 뒤 게 돌솥밥과 두툼한 양 혀 중 선호하는 메뉴를 답글로 남겨요."
 },
 "created": 1796825000198
 },
@@ -3079,7 +2930,7 @@ window.DEALS=[
 "reward": "ダスキン台所用スポンジ3色セット 30名",
 "end": "2026-12-14",
 "how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149769",
+"url": "https://x.com/Nac_irpr/status/2129803090459005055",
 "ko": {
 "title": "나크 경품 이벤트",
 "org": "나크",
@@ -3115,7 +2966,7 @@ window.DEALS=[
 "reward": "NUIAS アイライナー 100名",
 "end": "2026-12-15",
 "how": "アプリ内から応募。 日本在住の方が対象。",
-"url": "https://kenshou.club/archives/986765",
+"url": "https://lipscosme.com/sample_campaigns/12414",
 "ko": {
 "title": "LIPS 경품 이벤트",
 "org": "LIPS",
@@ -3123,24 +2974,6 @@ window.DEALS=[
 "how": "앱 안에서 응모해요. 일본 거주자 대상이에요."
 },
 "created": 1796825000216
-},
-{
-"id": "j023",
-"country": "JP",
-"cat": "event",
-"title": "ベルメゾンネット プレゼントキャンペーン",
-"org": "ベルメゾンネット",
-"reward": "春の新作ファッション モニター 11名",
-"end": "2026-12-14",
-"how": "会員登録・ログインのうえ応募。 日本在住の方が対象。",
-"url": "https://kenshou.club/archives/986789",
-"ko": {
-"title": "벨메종넷 경품 이벤트",
-"org": "벨메종넷",
-"reward": "봄 신상 패션 모니터 11명",
-"how": "회원 가입·로그인 후 응모해요. 일본 거주자 대상이에요."
-},
-"created": 1796825000217
 },
 {
 "id": "j024",
@@ -3238,14 +3071,14 @@ window.DEALS=[
 "cat": "event",
 "title": "原神 プレゼントキャンペーン",
 "org": "原神",
-"reward": "原神グッズ 10名",
+"reward": "原神グッズ",
 "end": "2026-12-15",
 "how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://kenshou.club/archives/987142",
+"url": "https://twitter.com/Genshin_7/status/2130482563643003090",
 "ko": {
 "title": "원신 경품 이벤트",
 "org": "원신",
-"reward": "원신 굿즈 10명",
+"reward": "원신 공식 굿즈",
 "how": "X에서 공식 계정을 팔로우하고 캠페인 글을 리포스트해요. 일본 거주자 대상이에요."
 },
 "created": 1796825000223
@@ -3331,7 +3164,7 @@ window.DEALS=[
 "reward": "ガリガリ君リッチ 5本 100名",
 "end": "2026-12-14",
 "how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://yura2kensyou.com/",
+"url": "https://x.com/akagi_cp/status/2130135291067277689",
 "ko": {
 "title": "아카기유업 경품 이벤트",
 "org": "아카기유업",
@@ -3348,13 +3181,13 @@ window.DEALS=[
 "org": "ローソン",
 "reward": "QUOカードPay 200円分 10,000名ほか",
 "end": "2026-12-14",
-"how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://yura2kensyou.com/",
+"how": "ローソン公式Xをフォローし、指定のメンションとハッシュタグを付けて黄金チキン味の予想や感想を投稿。",
+"url": "https://www.lawson.co.jp/lab/karaagekun/art/1534204_5304.html",
 "ko": {
 "title": "로손 경품 이벤트",
 "org": "로손",
 "reward": "QUO 카드 Pay 200엔 10,000명 등",
-"how": "X에서 공식 계정을 팔로우하고 캠페인 글을 리포스트해요. 일본 거주자 대상이에요."
+"how": "로손 공식 X를 팔로우하고 지정 멘션과 해시태그를 붙여 황금치킨 맛에 대한 예상이나 감상을 올려요."
 },
 "created": 1796825000229
 },
