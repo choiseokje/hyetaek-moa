@@ -2,9 +2,9 @@
 
 **목적**　Codex가 사람의 질문 없이 매일 `deals.js`를 갱신(마감 항목 정리 + 새 혜택 추가)하고, 검증을 통과하면 `main`에 올리도록 작업 순서와 규칙을 정한다.
 
-**최종 버전** v1.0　·　**최종 수정 일시** 2026-12-10 10:17 (KST)　·　**작성자** Claude Code
+**최종 버전** v1.1　·　**최종 수정 일시** 2026-12-10 10:45 (KST)　·　**작성자** Claude Code
 
-**최신 버전 의견 반영**　최초 작성. 사용자 요청에 따라 Claude 데스크톱 예약 작업의 기존 지침을 Codex가 GitHub 저장소(`deals.js`)를 직접 갱신하는 방식으로 바꿔 옮겼다.
+**최신 버전 의견 반영**　사용자 의견("사용자, Claude Code, Codex가 같이 진행")에 따라 시작 전 `git status` 확인, `deals.js`만 커밋, 강제 푸시 금지를 추가했다.
 
 | 주체 | 이 지침에서의 권한 |
 | --- | --- |
@@ -26,9 +26,10 @@
 
 ## 1. 준비
 
-1. 저장소 루트에서 `git pull --ff-only origin main`으로 최신 상태를 받는다. 실패하면 중단하고 보고한다.
-2. `python tools/check.py`를 실행해 시작 상태가 정상인지 확인한다. 오류가 있으면 고치지 말고 보고하고 멈춘다.
-3. 오늘 날짜는 **Asia/Seoul 기준**이다.
+1. `git status`를 본다. 이 폴더는 사용자·Claude Code·Codex가 함께 쓴다([CLAUDE.md](CLAUDE.md) 9번). `deals.js`에 커밋되지 않은 변경이 있으면 남의 작업일 수 있으니 손대지 말고 보고한 뒤 멈춘다. 다른 파일의 변경은 그대로 두고 커밋에 넣지 않는다.
+2. 저장소 루트에서 `git pull --ff-only origin main`으로 최신 상태를 받는다. 실패하면 중단하고 보고한다.
+3. `python tools/check.py`를 실행해 시작 상태가 정상인지 확인한다. 오류가 있으면 고치지 말고 보고하고 멈춘다.
+4. 오늘 날짜는 **Asia/Seoul 기준**이다.
 
 ## 2. 정리 (마감 지난 항목 삭제)
 
@@ -98,8 +99,8 @@ window.DEALS=[ { ... }, ... ];        // JSON 배열
 1. `python tools/check.py`를 실행한다. **오류가 있으면 올리지 않는다.** 한 번 고쳐 보고 그래도 안 되면 변경을 되돌리고(`git checkout -- deals.js`) 보고한다.
 2. `git diff --stat`으로 변경이 `deals.js` 한 파일인지, 삭제·추가 건수가 예상과 맞는지 본다.
 3. 추가·삭제가 하나도 없으면 커밋하지 않고 "변경 없음"으로 보고한다.
-4. 커밋 메시지: `Daily update YYYY-MM-DD: +N added, -M expired`
-5. `git push origin main`. (Windows에서 막히면 `git -c push.negotiate=true push origin main`.) 푸시가 거절되면(충돌 등) 다시 `git pull --ff-only` 후 한 번만 재시도하고, 그래도 안 되면 보고한다.
+4. `git add deals.js`만 하고 커밋한다(`git add -A` 금지). 커밋 메시지: `Daily update YYYY-MM-DD: +N added, -M expired`
+5. `git push origin main`. (Windows에서 막히면 `git -c push.negotiate=true push origin main`.) 푸시가 거절되면(충돌 등) 다시 `git pull --ff-only` 후 한 번만 재시도하고, 그래도 안 되면 보고한다. 강제 푸시(`--force`)나 `git reset --hard`는 쓰지 않는다.
 6. 사이트(choiseokje.github.io)를 직접 가져와 확인하지 않는다. 필요하면 사용자에게 확인을 부탁한다.
 
 ## 6. 보고 (한국어, 짧게)
@@ -120,3 +121,4 @@ window.DEALS=[ { ... }, ... ];        // JSON 배열
 | 버전 | 일시 (KST) | 작업자 | 변경 내용 및 의견 반영 결과 |
 | --- | --- | --- | --- |
 | v1.0 | 2026-12-10 10:17 | Claude Code | 최초 작성. 사용자가 삭제한 Claude 데스크톱 예약 작업의 지침을 바탕으로, 저장 대상을 아티팩트 DB에서 `deals.js`로, 수집 나라에 중국·대만을, 검증·푸시 절차를 추가해 Codex용으로 다시 썼다. |
+| v1.1 | 2026-12-10 10:45 | Claude Code | 사용자 의견("사용자, Claude Code, Codex가 같이 진행")에 따라 1번에 공동 폴더 확인(`git status`)을, 5번에 `deals.js`만 커밋·강제 푸시 금지를 추가했다. |
