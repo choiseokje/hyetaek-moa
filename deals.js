@@ -498,7 +498,7 @@ window.DEALS=[
 "reward": "¥50,000 JCB gift card × 5, ¥1,000 QUO card × 100",
 "end": "2026-12-31",
 "how": "Answer the one-question quiz on the official poster and submit your name, address and email.",
-"url": "https://note.com/cater0/n/n6e06420364b6?hl=ko",
+"url": "https://baj.or.jp/public_relations/battery-quiz/index.html",
 "ko": {
 "title": "전지의 달 PR 캠페인 퀴즈",
 "org": "일본 전지공업회",
@@ -822,7 +822,7 @@ window.DEALS=[
 "reward": "배달의민족 상품권 3천원 500명",
 "end": "2026-12-31",
 "how": "팔로우·좋아요 후 댓글을 쓰고 캡처를 폼으로 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://www.nh-amundi.com/customer/notice/99b3fde1cb24a83b49a8?currentPage=1&searchWord=",
 "created": 1796825000025
 },
 {
@@ -978,7 +978,7 @@ window.DEALS=[
 "reward": "상품권 1만원 50명",
 "end": "2026-12-31",
 "how": "공공데이터 수요조사에 참여해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://www.mofa.go.kr/www/brd/m_4075/view.do?page=1&pitem=10&seq=369480",
 "created": 1796825000039
 },
 {
@@ -1002,7 +1002,7 @@ window.DEALS=[
 "reward": "다이슨·헤드폰 등 61명",
 "end": "2026-12-31",
 "how": "지도 화면을 캡처해 폼으로 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://kakaomap.tistory.com/473",
 "created": 1796825000041
 },
 {
@@ -1174,27 +1174,15 @@ window.DEALS=[
 "created": 1796825000055
 },
 {
-"id": "k056",
-"country": "KR",
-"cat": "event",
-"title": "월간 통상 12월 퀴즈",
-"org": "산업통상부",
-"reward": "커피 기프티콘",
-"end": "2026-12-31",
-"how": "퀴즈를 풀고 폼을 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000056
-},
-{
 "id": "k057",
 "country": "KR",
 "cat": "event",
 "title": "성인지통계 퀴즈",
 "org": "성인지통계",
-"reward": "문화상품권 30명",
+"reward": "30명 추첨(경품 종류 미기재)",
 "end": "2026-12-31",
 "how": "퀴즈를 풀어 응모해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://gsis.kwdi.re.kr/gsis/kr/event/enterQuiz.html",
 "created": 1796825000057
 },
 {
@@ -1340,18 +1328,6 @@ window.DEALS=[
 "how": "라이브를 시청하고 댓글을 남겨요.",
 "url": "https://www.eventhouse.kr/site/",
 "created": 1796825000069
-},
-{
-"id": "k070",
-"country": "KR",
-"cat": "event",
-"title": "대구는 맛있다TV 구독 이벤트",
-"org": "대구광역시",
-"reward": "스타벅스 기프티콘 100명",
-"end": "2026-12-31",
-"how": "유튜브 구독 후 댓글을 쓰고 폼을 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000070
 },
 {
 "id": "k071",
@@ -2170,7 +2146,7 @@ window.DEALS=[
 "reward": "$500 in gear each month",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.nobleoutfitters.com/pages/giveaway-rules",
 "ko": {
 "title": "Noble Outfitters 경품 추첨",
 "reward": "매달 500달러 상당 의류·장비",
@@ -2187,7 +2163,7 @@ window.DEALS=[
 "reward": "$100,000 credit toward a new vehicle",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.fcaentertowin.com/rules.pdf",
 "ko": {
 "title": "Stellantis (FCA US) 경품 추첨",
 "reward": "신차 구입 크레딧 10만 달러",
@@ -2204,7 +2180,7 @@ window.DEALS=[
 "reward": "Monthly gift basket ($125)",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://snackworks.th12ty.com/rules.pdf#page=1",
 "ko": {
 "title": "Mondelēz 경품 추첨",
 "reward": "매달 스낵 선물 바구니",
@@ -2220,12 +2196,12 @@ window.DEALS=[
 "org": "Always Discreet (P&G)",
 "reward": "Two Super Bowl LXI tickets plus travel money",
 "end": "2026-12-31",
-"how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"how": "Use the free email entry method in the official rules. Open to eligible residents of the contiguous US and DC aged 18 or older.",
+"url": "https://alwaysdiscreetsweepstakes.com/",
 "ko": {
 "title": "Always Discreet (P&G) 경품 추첨",
 "reward": "슈퍼볼 티켓 2장과 여행 경비",
-"how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
+"how": "공식 약관에 안내된 무료 이메일 방식으로 응모해요. 미국 본토 48개 주와 워싱턴 D.C.의 만 18세 이상 거주자가 대상이에요."
 },
 "created": 1796825000134
 },
@@ -2238,7 +2214,7 @@ window.DEALS=[
 "reward": "1990 Mazda Miata with AriZona design ($10,000)",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://drinkarizona.com/pages/hot-wheels-x-arizona-sweeps-terms",
 "ko": {
 "title": "AriZona Beverages 경품 추첨",
 "reward": "애리조나 디자인 1990년식 마쓰다 미아타",
@@ -2255,7 +2231,7 @@ window.DEALS=[
 "reward": "$1,000 Home Depot eGift card",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.behr.com/binaries/content/assets/behrbrxm/web/pdfs/2026-rate-and-win-rules-and-regs.pdf#page=1",
 "ko": {
 "title": "Behr Paint 경품 추첨",
 "reward": "홈디포 기프트카드 1,000달러",
@@ -2306,7 +2282,7 @@ window.DEALS=[
 "reward": "Coleman 13B travel trailer",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://go.campingworld.com/2026-cw-giveaway/rules/",
 "ko": {
 "title": "Camping World 경품 추첨",
 "reward": "콜맨 여행용 트레일러",
@@ -2323,7 +2299,7 @@ window.DEALS=[
 "reward": "Set of 4 tires ($1,200)",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://continentaltire.com/monthly-sweepstakes-rules",
 "ko": {
 "title": "Continental Tire 경품 추첨",
 "reward": "타이어 4개 세트",
@@ -2340,7 +2316,7 @@ window.DEALS=[
 "reward": "$100 Visa gift card each month",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.driscolls.com/recipe-sweepstakes-rules",
 "ko": {
 "title": "Driscoll's 경품 추첨",
 "reward": "매달 비자 기프트카드 100달러",
@@ -2357,7 +2333,7 @@ window.DEALS=[
 "reward": "Ten $250 store credits",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://edikted.com/pages/edikted-customer-survey-sweepstakes-official-rules-december-2026",
 "ko": {
 "title": "Edikted 경품 추첨",
 "reward": "스토어 크레딧 250달러 10명",
@@ -2374,7 +2350,7 @@ window.DEALS=[
 "reward": "A year of formula ($1,200)",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.enfamil.com/free-formula-sweepstakes/",
 "ko": {
 "title": "Enfamil 경품 추첨",
 "reward": "분유 1년 치",
@@ -2388,13 +2364,13 @@ window.DEALS=[
 "cat": "event",
 "title": "Fandango's SMS Sweepstakes",
 "org": "Fandango",
-"reward": "Gift cards and subscriptions, 3 winners",
+"reward": "$100 gift card, one-year FanClub subscription and merchandise for 3 winners per period (6 total)",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.fandangomovietickets.com/smssweepstakes/",
 "ko": {
 "title": "Fandango 경품 추첨",
-"reward": "기프트카드 등 3명",
+"reward": "기간별 3명(전체 6명)에게 100달러 상품권, 팬클럽 1년 구독권과 기념품",
 "how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
 },
 "created": 1796825000144
@@ -2425,7 +2401,7 @@ window.DEALS=[
 "reward": "A year of pet food each month",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://petofthemonth.hillspet.com/",
 "ko": {
 "title": "Hill's Pet Nutrition 경품 추첨",
 "reward": "매달 반려동물 사료 1년 치",
@@ -2459,7 +2435,7 @@ window.DEALS=[
 "reward": "$2,500 tailgating prize plus $50 gift cards",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.kellanovaus.com/us/en/snack-and-score-sweepstakes.html",
 "ko": {
 "title": "Kellanova 경품 추첨",
 "reward": "2,500달러 경품과 50달러 기프트카드",
@@ -2476,7 +2452,7 @@ window.DEALS=[
 "reward": "Trip for two to Netflix House Las Vegas",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://wkkelloggwonka.com/",
 "ko": {
 "title": "WK Kellogg Co 경품 추첨",
 "reward": "넷플릭스 하우스 라스베이거스 2인 여행",
@@ -2493,7 +2469,7 @@ window.DEALS=[
 "reward": "Super Bowl LXI trip for two ($11,150)",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.kraftheinz.com/kraft-singles/thesinglegreatestcall/rules",
 "ko": {
 "title": "Kraft Singles 경품 추첨",
 "reward": "슈퍼볼 2인 여행",
@@ -2507,13 +2483,13 @@ window.DEALS=[
 "cat": "event",
 "title": "Minties Intervention Sweepstakes",
 "org": "Minties",
-"reward": "200 prizes of $40",
+"reward": "Minties dog treats and merchandise worth $40 each for 200 winners",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.minterventions.com/rules",
 "ko": {
 "title": "Minties 경품 추첨",
-"reward": "40달러 경품 200명",
+"reward": "200명에게 각 40달러 상당의 반려견 간식과 굿즈",
 "how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
 },
 "created": 1796825000151
@@ -2527,7 +2503,7 @@ window.DEALS=[
 "reward": "$500 gift certificate each month",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.morfurniture.com/pages/giveaway",
 "ko": {
 "title": "Mor Furniture 경품 추첨",
 "reward": "매달 가구 상품권 500달러",
@@ -2544,30 +2520,13 @@ window.DEALS=[
 "reward": "Monthly $50 Visa gift cards",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.fandangomovietickets.com/movieinnercircle/",
 "ko": {
 "title": "Fandango 경품 추첨",
 "reward": "매달 비자 기프트카드 50달러",
 "how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
 },
 "created": 1796825000153
-},
-{
-"id": "u044",
-"country": "US",
-"cat": "event",
-"title": "Assemble in NYC Sweepstakes",
-"org": "Pop Secret",
-"reward": "NYC trip for 2 ($6,495)",
-"end": "2026-12-31",
-"how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
-"ko": {
-"title": "Pop Secret 경품 추첨",
-"reward": "뉴욕 2인 여행",
-"how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
-},
-"created": 1796825000154
 },
 {
 "id": "u045",
@@ -2578,7 +2537,7 @@ window.DEALS=[
 "reward": "$1,500 prepaid gift card each month",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.shoppersvoice.com/rules/",
 "ko": {
 "title": "Shopper's Voice 경품 추첨",
 "reward": "매달 선불 기프트카드 1,500달러",
@@ -2595,7 +2554,7 @@ window.DEALS=[
 "reward": "50,000 Atmos Rewards points each month",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://zoo.sandiegozoo.org/alaska-airlines-skyfari-now-boarding-sweepstakes-terms",
 "ko": {
 "title": "San Diego Zoo Wildlife Alliance 경품 추첨",
 "reward": "매달 항공 포인트 5만 점",
@@ -2612,7 +2571,7 @@ window.DEALS=[
 "reward": "3-night Hilton Galveston stay",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://texashighways.com/travel-guide-sweepstakes-rules/",
 "ko": {
 "title": "Texas Highways 경품 추첨",
 "reward": "갤버스턴 힐튼 3박",
