@@ -257,21 +257,6 @@ window.DEALS=[
 "created": 1796813000018
 },
 {
-"id": "r13",
-"country": "KR",
-"cat": "contest",
-"title": "통합 진에어 항공기 디자인 & 음원 공모전",
-"org": "진에어",
-"reward": "",
-"end": "2026-12-31",
-"how": "항공기 디자인 또는 음원 부문으로 응모해요.",
-"url": "https://thinkyou.co.kr/",
-"en": {
-"title": "Jin Air aircraft design and music contest"
-},
-"created": 1796813000019
-},
-{
 "id": "r14",
 "country": "KR",
 "cat": "contest",
@@ -280,7 +265,7 @@ window.DEALS=[
 "reward": "",
 "end": "2026-12-31",
 "how": "청소년 장편소설 또는 소설집 원고를 12월 31일까지 응모해요.",
-"url": "https://yoill.com/",
+"url": "https://www.sakyejul.net/bbs/m/publishing_contest_data_view.php?ep=ep993587793575e55ff04653&gp=all&item=ct17239787669a7eab2d5be7&type=publishing_contest",
 "en": {
 "title": "25th Sakyejul Literary Award"
 },
@@ -426,13 +411,14 @@ window.DEALS=[
 "cat": "event",
 "title": "HÖRZU Adventskalender Gewinnspiel 2026",
 "org": "HÖRZU",
-"reward": "",
-"end": "2026-12-31",
+"reward": "Daily draws include a Nikon camera and five sebamed skincare sets",
+"end": "2027-01-27",
 "how": "Take part in the HÖRZU advent calendar draw online.",
-"url": "https://www.gewinnspiele-markt.de/gewinnspiel-aktuell-2026-11-30-18-00-00-00.html",
+"url": "https://www.funke.fun/gewinnspiele/hoerzu/adventskalender",
 "ko": {
 "title": "HÖRZU 어드벤트 캘린더 경품 2026",
-"how": "HÖRZU 어드벤트 캘린더 추첨에 온라인으로 참여해요."
+"how": "HÖRZU 어드벤트 캘린더 추첨에 온라인으로 참여해요.",
+"reward": "날짜별 추첨 경품으로 니콘 카메라, 세바메드 스킨케어 세트(5명) 등"
 },
 "created": 1796813000029
 },
@@ -458,13 +444,13 @@ window.DEALS=[
 "cat": "event",
 "title": "Thienemann Verlage Jahresgewinnspiel",
 "org": "Thienemann Verlage",
-"reward": "Family prizes plus 5 book bundles",
+"reward": "Seven-night Familotel family stay or one of five sets of five books",
 "end": "2026-12-31",
 "how": "Fill in the host's entry form. Runs from 1 October to 31 December.",
-"url": "https://gewinnspiele-in-deutschland.de/",
+"url": "https://www.thienemann.de/gewinnspiele/jahresgewinnspiel?cHash=ecf6124dc6c8cd5bc4374a02d0c942a0&tx_salesforcethie_raffle%5Baction%5D=raffle&tx_salesforcethie_raffle%5Bcontroller%5D=Newsletter",
 "ko": {
 "title": "티네만 출판사 연간 경품 이벤트",
-"reward": "가족 경품과 도서 묶음 5세트",
+"reward": "파밀로텔 가족 7박 숙박권 또는 도서 5권 세트(5명)",
 "how": "주최측 응모 양식을 작성해요. 10월 1일부터 12월 31일까지 진행돼요."
 },
 "created": 1796813000031
@@ -502,23 +488,6 @@ window.DEALS=[
 "how": "무료 응모. 만 18세 이상 호주 거주자 대상이에요."
 },
 "created": 1796813000033
-},
-{
-"id": "g14",
-"country": "AU",
-"cat": "event",
-"title": "Win 1 of 3 $20k Aussie Escapes and instant prizes",
-"org": "Coca-Cola",
-"reward": "A$97,500 prize pool",
-"end": "2026-12-31",
-"how": "Enter through the listing page. Open to residents of all Australian states and territories.",
-"url": "https://www.competitions.com.au/win-aussie-escapes-more-instant-prizes/75118/",
-"ko": {
-"title": "2만 호주달러 호주 여행 3건과 즉석 경품",
-"reward": "총 97,500 호주달러",
-"how": "목록 페이지를 통해 응모해요. 호주 전 지역 거주자 대상이에요."
-},
-"created": 1796813000034
 },
 {
 "id": "g15",
@@ -855,18 +824,6 @@ window.DEALS=[
 "how": "팔로우·좋아요 후 댓글을 쓰고 캡처를 폼으로 제출해요.",
 "url": "https://www.eventhouse.kr/site/",
 "created": 1796825000025
-},
-{
-"id": "k026",
-"country": "KR",
-"cat": "event",
-"title": "대학협력 퀴즈",
-"org": "국립창원대학교 남해캠퍼스",
-"reward": "GS25 모바일상품권 1만원 10명",
-"end": "2027-01-04",
-"how": "팔로우·유튜브 구독 후 정답 댓글을 캡처해 네이버폼으로 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
-"created": 1796825000026
 },
 {
 "id": "k027",
@@ -1666,10 +1623,10 @@ window.DEALS=[
 "cat": "contest",
 "title": "2027년 SBS문화재단 극본공모",
 "org": "SBS문화재단",
-"reward": "",
+"reward": "최우수상 5,000만 원, 가작 1,500만 원 등",
 "end": "2027-01-18",
-"how": "공모 안내 페이지에서 접수해요.",
-"url": "https://thinkyou.co.kr/contest/68504/",
+"how": "2027년 1월 6일 오전 10시부터 1월 18일 오후 4시까지 재단 홈페이지에서 한글 파일로 접수해요.",
+"url": "https://foundation.sbs.co.kr/drama/introduce/",
 "created": 1796825000093
 },
 {
@@ -1690,10 +1647,10 @@ window.DEALS=[
 "cat": "contest",
 "title": "롯데 디자인 챌린지 2027",
 "org": "롯데지주",
-"reward": "",
+"reward": "대상 1,500만 원(1팀), 최우수상 500만 원·우수상 200만 원·특별상 50만 원 상당 상품(각 6팀)",
 "end": "2027-02-03",
-"how": "공모전 안내 페이지에서 접수해요.",
-"url": "https://thinkyou.co.kr/contest/68496/",
+"how": "한국·일본 거주 대학생·대학원생 또는 졸업 3년 이내인 분이 개인이나 2인 팀으로 2027년 1월 18일부터 2월 3일까지 접수해요.",
+"url": "https://www.lottedesignchallenge.com/",
 "created": 1796825000095
 },
 {
@@ -1731,18 +1688,6 @@ window.DEALS=[
 "how": "공모 안내 페이지에서 접수해요.",
 "url": "https://thinkyou.co.kr/contest/68492/",
 "created": 1796825000098
-},
-{
-"id": "k099",
-"country": "KR",
-"cat": "contest",
-"title": "제6회 하나아트버스 발달장애인 미술공모전",
-"org": "하나금융그룹",
-"reward": "",
-"end": "2027-01-24",
-"how": "공모전 안내 페이지에서 접수해요.",
-"url": "https://thinkyou.co.kr/contest/68491/",
-"created": 1796825000099
 },
 {
 "id": "k100",
@@ -1870,10 +1815,10 @@ window.DEALS=[
 "cat": "contest",
 "title": "2026–27 스토리리그 AI 영상 예고편 공모전",
 "org": "티엔제이인터내셔널",
-"reward": "",
+"reward": "총상금 400만 원(200만 원 1팀, 100만 원 1팀, 50만 원 2팀)",
 "end": "2027-01-30",
 "how": "공모전 안내 페이지에서 접수해요.",
-"url": "https://thinkyou.co.kr/",
+"url": "https://storyleague.co.kr/",
 "created": 1796825000110
 },
 {
@@ -2735,7 +2680,7 @@ window.DEALS=[
 "reward": "Resort stay for up to 8 ($4,932)",
 "end": "2027-01-04",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://sweepstakes.tributer.com/rules",
 "ko": {
 "title": "Tributer Resort 경품 추첨",
 "reward": "골프 리조트 숙박 패키지",
@@ -2752,7 +2697,7 @@ window.DEALS=[
 "reward": "$1,500 gift card",
 "end": "2027-01-10",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.eddiebauer.com/pages/2026-winter-sweepstakes-official-rules",
 "ko": {
 "title": "Eddie Bauer 경품 추첨",
 "reward": "기프트카드 1,500달러",
@@ -2769,7 +2714,7 @@ window.DEALS=[
 "reward": "2026 F-150 Lariat PowerBoost Hybrid",
 "end": "2027-01-10",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://fordtailgaterules.com/",
 "ko": {
 "title": "Ford 경품 추첨",
 "reward": "2026년형 F-150 라리아트 하이브리드",
@@ -2786,7 +2731,7 @@ window.DEALS=[
 "reward": "Cruise voucher up to $5,000",
 "end": "2027-01-12",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://mdecker.dreamvacations.com/vacation/rules",
 "ko": {
 "title": "Dream Vacations / CruiseOne 경품 추첨",
 "reward": "크루즈 바우처 최대 5,000달러",
@@ -2820,7 +2765,7 @@ window.DEALS=[
 "reward": "4-day Orlando trip for 4 ($4,950)",
 "end": "2027-01-18",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.visitorlando.com/win-a-trip/sweepstakes-rules/",
 "ko": {
 "title": "Visit Orlando 경품 추첨",
 "reward": "올랜도 4인 4일 여행",
@@ -2837,7 +2782,7 @@ window.DEALS=[
 "reward": "5 baking cookbooks",
 "end": "2027-01-25",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.tasteofhome.com/taste-of-home-reader-survey-2026-sweepstakes-654-official-rules/",
 "ko": {
 "title": "Taste of Home 경품 추첨",
 "reward": "베이킹 요리책 5명",
@@ -2851,13 +2796,13 @@ window.DEALS=[
 "cat": "event",
 "title": "Lady Moon Monthly Giveaway",
 "org": "The Acoustic Shoppe",
-"reward": "Signed Eastman mandolin ($449)",
+"reward": "Signed Eastman mandolin and accessories ($599.46 total)",
 "end": "2027-01-30",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://theacousticshoppe.com/pages/lady-moon-giveaway-rules",
 "ko": {
 "title": "The Acoustic Shoppe 경품 추첨",
-"reward": "사인 만돌린",
+"reward": "사인 만돌린과 액세서리 등 총 599.46달러 상당",
 "how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
 },
 "created": 1796825000169
@@ -2871,7 +2816,7 @@ window.DEALS=[
 "reward": "40 prizes of $500 plus weekly prizes",
 "end": "2027-02-14",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.bestsliderinfootball.com/#/rules",
 "ko": {
 "title": "King's Hawaiian 경품 추첨",
 "reward": "500달러 40명과 주간 경품",
@@ -2888,7 +2833,7 @@ window.DEALS=[
 "reward": "Super Bowl LXI trip for two plus gift cards",
 "end": "2027-02-14",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://toyotasgamedaygiveaways.com/rules.pdf",
 "ko": {
 "title": "Toyota 경품 추첨",
 "reward": "슈퍼볼 2인 여행과 기프트카드",
@@ -3072,33 +3017,16 @@ window.DEALS=[
 "cat": "event",
 "title": "$2 Million Prize Drop",
 "org": "Microsoft Rewards",
-"reward": "$1,000,000 cash or a Mercedes-Benz budget",
-"end": "2027-01-16",
+"reward": "Grand prize: $1 million cash; first prize includes a $175,000 Mercedes-Benz vehicle budget",
+"end": "2027-01-15",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://www.sweepstakesradar.com/listing/microsoft-rewards-2-million-prize-drop-win-1-million-cash-or-mercedes-benz",
+"url": "https://promos.microsoftrewards.com/US/en/MS/18/rules?ocid=AID_ema_PRO_SE74483_FY27_HOL_CW_Reminder_en_US_cmmpdarsyjr",
 "ko": {
 "title": "Microsoft Rewards 경품 추첨",
-"reward": "현금 100만 달러 또는 메르세데스-벤츠",
+"reward": "대상은 현금 100만 달러, 1등상에는 메르세데스-벤츠 구매 예산 17만 5천 달러 포함",
 "how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
 },
 "created": 1796825000182
-},
-{
-"id": "u073",
-"country": "US",
-"cat": "event",
-"title": "Backyard Renovation Sweepstakes",
-"org": "Martha Stewart",
-"reward": "$25,000 cash",
-"end": "2027-01-31",
-"how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://www.sweepstakesradar.com/listing/martha-stewart-sweepstakes-win-25000-cash",
-"ko": {
-"title": "Martha Stewart 경품 추첨",
-"reward": "현금 2만5천 달러",
-"how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
-},
-"created": 1796825000183
 },
 {
 "id": "u074",
@@ -3126,7 +3054,7 @@ window.DEALS=[
 "reward": "2-night Orlando trip ($3,000)",
 "end": "2027-01-11",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://www.sweepstakesradar.com/listing/sony-music-nashville-kameron-marlowe-golf-flyaway-2-night-orlando-trip",
+"url": "https://www.sonymusicnashville.com/kameron-marlowes-golf-flyaway-sweepstakes/",
 "ko": {
 "title": "Sony Music Nashville 경품 추첨",
 "reward": "올랜도 2박 여행",
@@ -3150,23 +3078,6 @@ window.DEALS=[
 "how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
 },
 "created": 1796825000186
-},
-{
-"id": "u077",
-"country": "US",
-"cat": "event",
-"title": "BHG Sweepstakes",
-"org": "BHG",
-"reward": "$25,000 cash. Ages 21+",
-"end": "2027-01-31",
-"how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://online-sweepstakes.com/best-sweepstakes-to-enter/",
-"ko": {
-"title": "BHG 경품 추첨",
-"reward": "현금 2만5천 달러 (만 21세 이상)",
-"how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
-},
-"created": 1796825000187
 },
 {
 "id": "u078",
@@ -3404,7 +3315,7 @@ window.DEALS=[
 "reward": "シルコット 除菌ウェットティッシュ 60名",
 "end": "2027-01-13",
 "how": "クイズに答えてフォームから応募。 日本在住の方が対象。",
-"url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149782",
+"url": "https://www.unicharm.co.jp/ja/member/present.html",
 "ko": {
 "title": "유니참 경품 이벤트",
 "org": "유니참",
@@ -3576,24 +3487,6 @@ window.DEALS=[
 "created": 1796825000210
 },
 {
-"id": "j017",
-"country": "JP",
-"cat": "event",
-"title": "花王 プレゼントキャンペーン",
-"org": "花王",
-"reward": "ディープクリーン ミニサイズ 150名",
-"end": "2027-01-11",
-"how": "アンケートに回答して応募。 日本在住の方が対象。",
-"url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149772",
-"ko": {
-"title": "카오 경품 이벤트",
-"org": "카오",
-"reward": "딥클린 미니 사이즈 150명",
-"how": "설문에 답하고 응모해요. 일본 거주자 대상이에요."
-},
-"created": 1796825000211
-},
-{
 "id": "j018",
 "country": "JP",
 "cat": "event",
@@ -3710,7 +3603,7 @@ window.DEALS=[
 "reward": "人気ブランド香水 合計9名",
 "end": "2027-01-11",
 "how": "メールマガジンを購読して応募。 日本在住の方が対象。",
-"url": "https://kenshou.club/archives/553002",
+"url": "https://www.brandkousui.com/event/present.html",
 "ko": {
 "title": "향수학원 경품 이벤트",
 "org": "향수학원",
@@ -3746,7 +3639,7 @@ window.DEALS=[
 "reward": "ペアリフト券 83組170名",
 "end": "2027-01-04",
 "how": "アンケートに回答して応募。 日本在住の方が対象。",
-"url": "https://kenshou.club/archives/986777",
+"url": "https://ad-kowa.com/egg/",
 "ko": {
 "title": "에그 2027 경품 이벤트",
 "org": "에그 2027",
@@ -4013,14 +3906,14 @@ window.DEALS=[
 "cat": "event",
 "title": "久光製薬 プレゼントキャンペーン",
 "org": "久光製薬",
-"reward": "デジタルギフト1,000円分 1,000名",
+"reward": "プレミアム賞品または1,000円分デジタルギフト（ギフト982名、合計1,000名）",
 "end": "2027-01-11",
 "how": "クイズに答えてフォームから応募。 日本在住の方が対象。",
-"url": "https://yura2kensyou.com/",
+"url": "https://www.hisamitsu.info/feitas/campaign/",
 "ko": {
 "title": "히사미쓰제약 경품 이벤트",
 "org": "히사미쓰제약",
-"reward": "디지털 기프트 1,000엔 1,000명",
+"reward": "프리미엄 경품 또는 1,000엔 디지털 기프트(기프트 982명, 전체 1,000명)",
 "how": "퀴즈를 풀고 양식으로 응모해요. 일본 거주자 대상이에요."
 },
 "created": 1796825000236
@@ -4482,7 +4375,7 @@ window.DEALS=[
 "reward": "10 bean-to-cup machines worth £749.99 each",
 "end": "2027-01-31",
 "how": "Answer the question and enter your name and email on the Union competition page.",
-"url": "https://www.competitions-time.co.uk/multiple-winners",
+"url": "https://unionroasted.com/pages/delonghi-competition",
 "ko": {
 "title": "프리미엄 전자동 커피머신 10명 추첨",
 "org": "유니언 (unionroasted.com)",
@@ -4786,7 +4679,7 @@ window.DEALS=[
 "reward": "대상(1팀): 팀원 전원 해외 청년교류프로그램 경비 지원, 최우수상 80만 원, 우수상 50만 원, 장려상(2팀)",
 "end": "2027-01-31",
 "how": "만 19~34세 청년이 4~5인 팀을 꾸려 신청 폼으로 접수해요. 2027년 3월 1일 써밋에 참여할 수 있어야 해요.",
-"url": "https://superookie.com/activities/6b16131a86dc93467331a1d2",
+"url": "https://docs.google.com/forms/d/e/1FAIpQLSczWerhYos8qX0a4FKvtNkBJ8cbi8QBGdsNV8fL91xYmvqCLQ/viewform?usp=send_form",
 "en": {
 "title": "One Korea Youth Challenge 2027 youth contest",
 "reward": "Grand prize (1 team): fully funded overseas youth exchange program for all members; KRW 800,000 and KRW 500,000 runner-up prizes; 2 encouragement awards",
