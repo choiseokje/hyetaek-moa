@@ -77,36 +77,6 @@ window.DEALS=[
 "created": 1796813000004
 },
 {
-"id": "s06",
-"country": "KR",
-"cat": "contest",
-"title": "씽굿에서 분야별 공모전 찾기",
-"org": "씽굿",
-"reward": "상금·수상 경력",
-"end": "",
-"how": "분야와 응모 대상을 골라 접수 중인 공모전을 찾아요.",
-"url": "https://www.thinkcontest.com",
-"en": {
-"title": "Browse contests by field on Thinkgood"
-},
-"created": 1796813000005
-},
-{
-"id": "s07",
-"country": "KR",
-"cat": "contest",
-"title": "링커리어 서포터즈·대외활동 모집",
-"org": "링커리어",
-"reward": "활동비·수료증",
-"end": "",
-"how": "모집 중인 서포터즈와 대외활동을 확인하고 지원서를 내요.",
-"url": "https://linkareer.com",
-"en": {
-"title": "Linkareer supporter and student programs"
-},
-"created": 1796813000006
-},
-{
 "id": "r01",
 "country": "KR",
 "cat": "event",
@@ -442,7 +412,7 @@ window.DEALS=[
 "reward": "Prizes worth over €180,000",
 "end": "2026-12-24",
 "how": "Enter free through the online form on toom's site. 18+, residents of Germany, no purchase needed.",
-"url": "https://gewinnguide.de/gewinnspiele/toom-adventskalender-gewinnspiel/",
+"url": "https://toom.de/teilnahmebedingungen/adventskalender/",
 "ko": {
 "title": "toom 어드벤트 캘린더 경품 2026",
 "reward": "총 18만 유로 이상 경품",
@@ -577,7 +547,7 @@ window.DEALS=[
 "reward": "Original ¥1,000 QUO card",
 "end": "2026-12-13",
 "how": "No quiz; just fill in the form. Closes at 23:59 on Sunday 13 December.",
-"url": "https://note.com/cater0/n/n6e06420364b6?hl=ko",
+"url": "https://x.com/FUTABA_SACRE/status/2109826456666726670",
 "ko": {
 "title": "댄디 QUO 카드 증정 캠페인",
 "org": "후타바식품",
@@ -1063,7 +1033,7 @@ window.DEALS=[
 "reward": "상품권 5만원 60명",
 "end": "2026-12-31",
 "how": "방문 목적을 선택하고 응모해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://www.koreanair.com/contents/promotion/list/2026/vie2026?pageNum=1",
 "created": 1796825000040
 },
 {
@@ -1132,10 +1102,10 @@ window.DEALS=[
 "cat": "event",
 "title": "2026 10대 뉴스 선정",
 "org": "서울특별시",
-"reward": "치킨·투썸 기프티콘 350명",
+"reward": "소정의 경품(추첨)",
 "end": "2026-12-18",
 "how": "10대 뉴스를 고르고 정보를 입력해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://mediahub.seoul.go.kr/archives/2020274",
 "created": 1796825000046
 },
 {
@@ -1180,10 +1150,10 @@ window.DEALS=[
 "cat": "event",
 "title": "뉴스레터 독자 의견조사",
 "org": "한국장애인개발원",
-"reward": "모바일 상품권 1만원 80명",
-"end": "2026-12-15",
+"reward": "모바일 상품권 1만 원(추첨)",
+"end": "2026-12-13",
 "how": "뉴스레터를 읽고 설문을 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://www.koddi.or.kr/bbs/notice01_view.jsp?brdNum=7431033",
 "created": 1796825000050
 },
 {
@@ -1279,7 +1249,7 @@ window.DEALS=[
 "reward": "네이버페이 5천원권 50명",
 "end": "2026-12-21",
 "how": "누리집을 둘러보고 폼을 제출해요.",
-"url": "https://www.eventhouse.kr/site/",
+"url": "https://mediahub.seoul.go.kr/archives/2020271",
 "created": 1796825000058
 },
 {
@@ -1663,7 +1633,7 @@ window.DEALS=[
 "reward": "",
 "end": "2027-01-15",
 "how": "공모전 안내 페이지에서 접수해요.",
-"url": "https://thinkyou.co.kr/contest/68086/",
+"url": "https://www.chest-contest.co.kr",
 "created": 1796825000090
 },
 {
@@ -2000,7 +1970,7 @@ window.DEALS=[
 "reward": "Four round-trip tickets and a $500 Visa gift card. ME, NH and MA residents",
 "end": "2026-12-15",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://amtrakdowneaster.com/25-year-giveaway/",
 "ko": {
 "title": "Amtrak Downeaster 경품 추첨",
 "reward": "왕복 승차권 4장과 500달러 기프트카드 (메인·뉴햄프셔·매사추세츠 거주자)",
@@ -2068,7 +2038,7 @@ window.DEALS=[
 "reward": "Permanent-jewelry starter kit ($4,812)",
 "end": "2026-12-15",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://permanentjewelry.sunstonewelders.com/pages/build-your-world-2026",
 "ko": {
 "title": "Sunstone Welders 경품 추첨",
 "reward": "주얼리 용접 스타터 키트",
@@ -2085,7 +2055,7 @@ window.DEALS=[
 "reward": "Product selections for 12 winners",
 "end": "2026-12-17",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.maybelline.com/terms-of-use/maybe-a-maybelline-giveaway",
 "ko": {
 "title": "Maybelline New York 경품 추첨",
 "reward": "메이블린 제품 세트 12명",
@@ -2102,7 +2072,7 @@ window.DEALS=[
 "reward": "Music-gear package ($2,129)",
 "end": "2026-12-17",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://americansongwriter.com/american-songwriter-holiday-giveaway-2026/",
 "ko": {
 "title": "American Songwriter 경품 추첨",
 "reward": "음악 장비 패키지",
@@ -2119,7 +2089,7 @@ window.DEALS=[
 "reward": "2026 Mustang GT plus $5,000 in parts",
 "end": "2026-12-18",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.mustang50fever.com",
 "ko": {
 "title": "Ford Performance 경품 추첨",
 "reward": "2026년형 머스탱 GT와 부품 5,000달러",
@@ -2153,7 +2123,7 @@ window.DEALS=[
 "reward": "$10,000 cash plus weekly $500 prizes",
 "end": "2026-12-20",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.ramseysolutions.com/company/policies/ramsey-cash-giveaway-official-rules",
 "ko": {
 "title": "Ramsey Solutions 경품 추첨",
 "reward": "현금 1만 달러와 주간 500달러",
@@ -2357,7 +2327,7 @@ window.DEALS=[
 "reward": "Monthly prize package worth up to $750",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://bubbafoods.com/bubba-burger-2026-monthly-sweepstakes-official-rules/",
 "ko": {
 "title": "BUBBA Foods 경품 추첨",
 "reward": "매달 최대 750달러 상당 패키지",
@@ -2374,7 +2344,7 @@ window.DEALS=[
 "reward": "$600 Callaway gift card",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.callawaygolf.com/gift-card-sweeps",
 "ko": {
 "title": "Callaway Golf 경품 추첨",
 "reward": "캘러웨이 기프트카드 600달러",
@@ -2493,7 +2463,7 @@ window.DEALS=[
 "reward": "$20,000 cash, LA trip and cereal",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.biggestfancontest.com",
 "ko": {
 "title": "General Mills 경품 추첨",
 "reward": "현금 2만 달러와 LA 여행",
@@ -2527,7 +2497,7 @@ window.DEALS=[
 "reward": "A year of matcha, 15 prizes",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.jadeleafmatcha.com/pages/gold-tin-free-entry",
 "ko": {
 "title": "Jade Leaf 경품 추첨",
 "reward": "말차 1년 치 15명",
@@ -2714,30 +2684,13 @@ window.DEALS=[
 "reward": "Hawaii trip for two (up to $5,000)",
 "end": "2026-12-31",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://www.hawaiianbros.com/rewards/sweepstakes-official-rules",
 "ko": {
 "title": "Hawaiian Bros 경품 추첨",
 "reward": "하와이 2인 여행",
 "how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
 },
 "created": 1796825000158
-},
-{
-"id": "u049",
-"country": "US",
-"cat": "event",
-"title": "Ultimate Super Bowl LXI Sweepstakes",
-"org": "U.S. Bank",
-"reward": "Super Bowl LXI trip for two ($19,750)",
-"end": "2026-12-31",
-"how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
-"ko": {
-"title": "U.S. Bank 경품 추첨",
-"reward": "슈퍼볼 2인 여행",
-"how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
-},
-"created": 1796825000159
 },
 {
 "id": "u050",
@@ -2850,7 +2803,7 @@ window.DEALS=[
 "reward": "100 prizes ($23,428 in total)",
 "end": "2027-01-14",
 "how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://giveowl.com/c/us/",
+"url": "https://files.bbystatic.com/321f0db124febb70417fc8f83fd44ded/file_by_path/BestBuy_US/dam/Official-Rules-Best-Buy-Gamers-Ultimate-PlayStation-Sweepstakes-oct26-656c1217-68bc-4272-8999-5280c7a510ea.pdf",
 "ko": {
 "title": "Best Buy 경품 추첨",
 "reward": "플레이스테이션 세트 등 100명",
@@ -3541,7 +3494,7 @@ window.DEALS=[
 "reward": "楽天ポイント5,000ポイント 100名",
 "end": "2026-12-23",
 "how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149790",
+"url": "https://network.mobile.rakuten.co.jp/campaign/member/",
 "ko": {
 "title": "라쿠텐 모바일 경품 이벤트",
 "org": "라쿠텐 모바일",
@@ -3559,7 +3512,7 @@ window.DEALS=[
 "reward": "コラボラバーチャーム 25名",
 "end": "2026-12-25",
 "how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149778",
+"url": "https://www.kepco.co.jp/kirakiradaisakusen2026/",
 "ko": {
 "title": "간사이전력 경품 이벤트",
 "org": "간사이전력",
@@ -3613,7 +3566,7 @@ window.DEALS=[
 "reward": "Amazonギフトカード10万円分 1名",
 "end": "2026-12-17",
 "how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://www.ken-kaku.com/cgi-bin/present/present.cgi?id=12149773",
+"url": "https://www.famitsu.com/article/202611/94563",
 "ko": {
 "title": "패미통닷컴 경품 이벤트",
 "org": "패미통닷컴",
@@ -3811,7 +3764,7 @@ window.DEALS=[
 "reward": "ハウス食品製品詰め合わせ 10名",
 "end": "2027-01-25",
 "how": "エピソードを投稿して応募。 日本在住の方が対象。",
-"url": "https://kenshou.club/archives/987167",
+"url": "https://housefoods.jp/event/index.html",
 "ko": {
 "title": "하우스식품 경품 이벤트",
 "org": "하우스식품",
@@ -4007,9 +3960,9 @@ window.DEALS=[
 "title": "JA愛知みなみ鉢物部会 プレゼントキャンペーン",
 "org": "JA愛知みなみ鉢物部会",
 "reward": "シクラメン 5名",
-"end": "2026-12-20",
+"end": "2026-12-15",
 "how": "公式サイトの応募フォームから応募。 日本在住の方が対象。",
-"url": "https://yura2kensyou.com/",
+"url": "https://www.ja-aichiminami.jp/contact/index/21",
 "ko": {
 "title": "JA 아이치미나미 경품 이벤트",
 "org": "JA 아이치미나미",
@@ -4017,24 +3970,6 @@ window.DEALS=[
 "how": "공식 사이트의 응모 양식으로 응모해요. 일본 거주자 대상이에요."
 },
 "created": 1796825000232
-},
-{
-"id": "j039",
-"country": "JP",
-"cat": "event",
-"title": "JTB プレゼントキャンペーン",
-"org": "JTB",
-"reward": "QUOカードPay 500円分 1,000名、Nintendo Switch 2 1名ほか",
-"end": "2026-12-25",
-"how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://yura2kensyou.com/",
-"ko": {
-"title": "JTB 경품 이벤트",
-"org": "JTB",
-"reward": "QUO 카드 Pay 500엔 1,000명, 닌텐도 스위치2 1명 등",
-"how": "X에서 공식 계정을 팔로우하고 캠페인 글을 리포스트해요. 일본 거주자 대상이에요."
-},
-"created": 1796825000233
 },
 {
 "id": "j040",
@@ -4045,7 +3980,7 @@ window.DEALS=[
 "reward": "牛もつ鍋セット 3名",
 "end": "2026-12-31",
 "how": "公式サイトの応募フォームから応募。 日本在住の方が対象。",
-"url": "https://yura2kensyou.com/",
+"url": "https://jaimari.saga-ja.jp/present/",
 "ko": {
 "title": "JA 이마리 경품 이벤트",
 "org": "JA 이마리",
@@ -4099,7 +4034,7 @@ window.DEALS=[
 "reward": "旅行券10万円分 28名、ビスケットセット 2,280名",
 "end": "2027-03-08",
 "how": "公式サイトの応募フォームから応募。 日本在住の方が対象。",
-"url": "https://yura2kensyou.com/",
+"url": "https://www.biscuit.or.jp/campaign.html",
 "ko": {
 "title": "전국비스킷협회 경품 이벤트",
 "org": "전국비스킷협회",
@@ -4493,7 +4428,7 @@ window.DEALS=[
 "reward": "One of 500 Which? Full Access subscriptions",
 "end": "2026-12-17",
 "how": "Enter your name and email on the Bosch Home competition page before 23:59 on the closing date.",
-"url": "https://www.competitions-time.co.uk/multiple-winners",
+"url": "https://www.bosch-home.co.uk/en/contact-form/enter-which-prize-draw",
 "ko": {
 "title": "Which? 풀 액세스 구독권 500명 추첨",
 "org": "보쉬 홈 (bosch-home.co.uk)",
@@ -4529,7 +4464,7 @@ window.DEALS=[
 "reward": "Ten gift cards worth £100/€120 each",
 "end": "2027-01-03",
 "how": "Answer the question and enter your email on the National Book Tokens competition page.",
-"url": "https://www.competitions-time.co.uk/multiple-winners",
+"url": "https://www.nationalbooktokens.com/christmas-books-win",
 "ko": {
 "title": "내셔널 북 토큰 100파운드 기프트카드 10명 추첨",
 "org": "내셔널 북 토큰",
@@ -4601,7 +4536,7 @@ window.DEALS=[
 "reward": "Anniversary pure gold card; giftee Box SELECT digital gift worth 500 yen",
 "end": "2027-01-31",
 "how": "Follow @fujicco_jp on X and repost the campaign post. Draws are held for each monthly entry period.",
-"url": "https://koubo.jp/contest/402766",
+"url": "https://x.com/fujicco_jp/status/2119701575975485947",
 "ko": {
 "title": "후짓코 대감사제 X 팔로우 & 리포스트 캠페인",
 "org": "후짓코",
@@ -4619,7 +4554,7 @@ window.DEALS=[
 "reward": "Prize A (2 winners): EPEIOS air-fryer oven with Tokachi cheeses; Prize B (20 winners): Tokachi cheese set",
 "end": "2027-01-31",
 "how": "Follow @meiji_hokkaido_tokachi on Instagram and like the campaign post.",
-"url": "https://koubo.jp/contest/399503",
+"url": "https://www.instagram.com/meiji_hokkaido_tokachi/p/DfOE5INAR8z/",
 "ko": {
 "title": "메이지 홋카이도 도카치 겨울 만찬 선물 캠페인",
 "org": "메이지",
