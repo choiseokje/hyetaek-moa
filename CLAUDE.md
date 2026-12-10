@@ -2,14 +2,14 @@
 
 **목적**　사용자·Claude Code·Codex가 이 프로젝트를 함께 이어 가도록 배경, 파일 구조, 배포 방법, 수집 규칙, 현재 상태와 공동 작업 규칙을 한곳에 정리한다.
 
-**최종 버전** v1.4　·　**최종 수정 일시** 2026-12-10 13:10 (KST)　·　**작성자** Claude Code
+**최종 버전** v1.5　·　**최종 수정 일시** 2026-12-10 13:22 (KST)　·　**작성자** Claude Code
 
-**최신 버전 의견 반영**　Codex의 링크 정리 완료 보고(233건 중 167건 교체·66건 제외, 커밋 `2341001`)를 Claude Code가 대조·표본 점검한 뒤, 5번 검사 범위와 6번 데이터 집계·알려진 한계를 완료 상태로 바꿨다.
+**최신 버전 의견 반영**　사용자가 claude.ai 아티팩트를 삭제했다고 알려 와("삭제했음"), 삭제를 확인한 뒤 1·2·3·4·6·9번에서 아티팩트 버전 설명을 걷어 내고 사이트·데이터를 GitHub 하나로 정리했다.
 
 | 주체 | 이 프로젝트에서의 권한 |
 | --- | --- |
 | 사용자 · 최종 결정 | 무엇을 공개·삭제할지, 예약 작업과 조직 설정, 역할 배분을 정한다. |
-| Claude Code · 문서 주체 | 이 문서와 화면 코드(`index.html`, `claude-artifact/`)를 고치고, Codex의 수집 결과를 검토한다. |
+| Claude Code · 문서 주체 | 이 문서와 화면 코드(`index.html`)를 고치고, Codex의 수집 결과를 검토한다. |
 | Codex · 매일 수집 | [DAILY_COLLECT.md](DAILY_COLLECT.md)대로 `deals.js`를 갱신·푸시하고, 이 문서에 대한 의견은 변경이력에 남긴다. |
 
 [문서 끝의 변경이력 보기 →](#변경이력)
@@ -27,31 +27,21 @@
 |---|---|---|
 | **주력 사이트 (로그인 불필요)** | https://choiseokje.github.io/hyetaek-moa/ | GitHub Pages, 이 저장소 `main` 브랜치 루트 |
 | 저장소 | https://github.com/choiseokje/hyetaek-moa | Public |
-| claude.ai 아티팩트 버전 | https://claude.ai/artifact/FiDCfqhamS8oKXet44FkzX (slug `7720f47f-45d1-4d4f-9caa-1265e8a92d94`) | 링크 공개. Claude 로그인 필요. 제보·AI 추천 포함 |
+| claude.ai 아티팩트 버전 | (삭제됨) | 2026-12-10 사용자가 삭제했다. 아래 2번 참고 |
 
-## 2. 두 버전의 차이 (중요)
+## 2. 사이트는 GitHub 하나, 데이터는 `deals.js` 하나
 
-같은 화면 코드에서 갈라진 두 버전이 있고, **데이터 저장소가 서로 다르다.**
-
-| | GitHub 사이트 | claude.ai 아티팩트 |
-|---|---|---|
-| 화면 파일 | `index.html` | `claude-artifact/index.html` (게시본의 사본) |
-| 데이터 | `deals.js` (정적 파일) | 아티팩트 DB의 `deals` 컬렉션 |
-| 찜·응모·당첨 기록 | 각자 브라우저 localStorage (`hm.mine`) | 계정별 비공개 DB (`data/users/<id>/`) |
-| 제보하기 | 없음 | 있음 |
-| AI 추천 | 없음 | 있음 (`sample` 기능, 보는 사람의 Claude로 실행) |
-| 로그인 | 불필요 | Claude 계정 필요 |
-
-- 2026-12-09 밤에 대량 수집한 291건은 **GitHub `deals.js`에만** 있다.
-- 2026-12-10 아침 예약 작업이 아티팩트 DB에 추가한 25건(id `a20261210-01`~`25`)은 같은 날 `deals.js`에 합쳤다(커밋 `1c5b3e2`). 원문 재확인 없이 DB에 저장된 값을 그대로 옮겼다.
-- 앞으로 데이터의 기준은 **GitHub `deals.js` 하나**다. 아티팩트 DB에는 더 쓰지 않는다. 아티팩트 삭제 여부는 사용자 결정 대기 중.
+- 예전에는 같은 화면 코드로 만든 claude.ai 아티팩트 버전이 따로 있었다. Claude 로그인이 필요했고, 데이터는 아티팩트 DB에 있었으며, 제보하기와 AI 추천 탭이 있었다.
+- 2026-12-10 아침 예약 작업이 아티팩트 DB에 넣은 25건(id `a20261210-01`~`25`)은 같은 날 `deals.js`에 합쳤다(커밋 `1c5b3e2`). 그 뒤 사용자가 아티팩트를 삭제했다(2026-12-10, Claude Code가 삭제를 확인함).
+- 이제 사이트는 **GitHub Pages 하나**, 데이터는 **`deals.js` 하나**다. 찜·응모·당첨 기록은 방문자 브라우저의 localStorage(`hm.mine`)에 있다.
+- `claude-artifact/index.html`은 마지막 게시본의 사본으로, 제보·AI 추천 화면 코드를 참고하려고 남겨 두었다. 사이트에서는 쓰지 않으니 고치지 않는다.
 
 ## 3. 파일 구조
 
 ```
 index.html              GitHub 사이트 화면 (HTML+CSS+JS 한 파일)
 deals.js                GitHub 사이트 데이터. window.DEALS_UPDATED, window.DEALS 를 정의
-claude-artifact/index.html  claude.ai 아티팩트 게시본 사본 (참고·재게시용, Pages에서 직접 쓰지 않음)
+claude-artifact/index.html  삭제된 claude.ai 아티팩트의 마지막 게시본 사본 (참고용 보관, 사이트에서 쓰지 않음)
 tools/check.py          deals.js 검증·집계 스크립트
 CLAUDE.md               이 문서
 ```
@@ -124,12 +114,6 @@ git -c push.negotiate=true push origin main
 - 푸시 후 1~2분이면 GitHub Pages에 반영된다. `index.html`을 바꿨을 때는 사용자에게 Ctrl+F5를 안내한다.
 - 화면을 직접 열어 볼 수 없으면 "모의 실행까지만 확인했다"고 솔직히 말한다. 이 프로젝트에서 실제로 눈으로 본 적 없는 변경이 버그로 이어진 적이 있다(카드에 숫자 상자가 뜬 버그, 캐시 문제).
 
-### claude.ai 아티팩트를 고칠 때
-
-- `claude-artifact/index.html`을 수정한 뒤 아티팩트 도구의 publish_files로 재게시한다. 공개 상태라 매번 `shared_live: "public"`, `artifact_title: "혜택모아"`, 최신 `base_version`(get_artifact로 확인)이 필요하다.
-- 선언된 기능: `db`, `user`, `sample`.
-- 아티팩트 DB는 공개 전환 후 일반 대화에서는 db_write가 거부됐다("public_audience"). 그런데 예약 작업 실행에서는 쓰기가 됐다. 대화 중에 DB를 고쳐야 하면 먼저 시도해 보고, 안 되면 사용자에게 알린다.
-- GitHub 버전과 화면 코드가 거의 같으므로, 화면을 바꿀 때는 두 파일에 같은 변경을 적용한다.
 
 ## 5. 수집 규칙
 
@@ -190,8 +174,6 @@ git -c push.negotiate=true push origin main
 - 이벤트하우스의 원문 이동 링크(`fgo.php`)는 외부 접근을 막아 두었다. 우회하지 않는다.
 - 번역이 부분적이다. 미국·일본 항목의 한국어 제목은 "○○ 경품 추첨" 식의 자동 문구이고, 12/9에 추가한 한국 항목에는 영어 번역이 없다. 일본어·독일어·중국어 화면은 메뉴만 번역되고 혜택 내용은 원문으로 나온다.
 - 공모전 20여 건은 상금 정보가 비어 있다.
-- 아티팩트 버전의 제보·AI 탭은 일본어·독일어·중국어에서 영어로 나온다.
-- 아티팩트 DB의 r06·r07·r10 마감일이 틀린 채로 남아 있다(정확한 값: 12/21, 12/25, 12/14). GitHub 쪽은 고쳐져 있다.
 - 조직의 "외부 공유"를 켠 상태다(Bizbee 구성원 전체에 적용되는 설정). 사용자가 직접 켰다.
 - 이 프로젝트는 회사 조직(Bizbee Claude) 계정과 개인 GitHub 계정에 걸쳐 있다.
 
@@ -213,9 +195,9 @@ git -c push.negotiate=true push origin main
 | 맡은 일 | 주로 하는 주체 | 다른 주체가 할 때 |
 | --- | --- | --- |
 | 매일 수집 (`deals.js` 추가·정리) | Codex (예약 작업) | 사용자가 요청한 경우에만. 07:30~08:30에는 `deals.js`를 고치지 않는다 |
-| 화면 코드 (`index.html`, `claude-artifact/index.html`) | Claude Code | Codex는 사용자 요청이 있을 때만 고치고, 두 파일에 같은 변경을 적용한다 |
+| 화면 코드 (`index.html`) | Claude Code | Codex는 사용자 요청이 있을 때만 고친다 |
 | 이 문서, `DAILY_COLLECT.md`, `AGENTS.md` | Claude Code (문서 주체) | Codex는 의견을 변경이력에 남기고, 본문 수정은 사용자 요청이 있을 때만 |
-| 수집 결과 검토, 아티팩트 관리 | Claude Code | — |
+| 수집 결과 검토 | Claude Code | — |
 | 공개·삭제·예약·조직 설정 결정 | 사용자 | 에이전트는 제안만 하고 먼저 묻는다 |
 
 - **시작할 때**: `git status`로 커밋되지 않은 변경이 있는지 본다. 내가 만든 것이 아니면 건드리지도, 커밋하지도 않는다. 그다음 `git pull --ff-only origin main`.
@@ -233,3 +215,4 @@ git -c push.negotiate=true push origin main
 | v1.2 | 2026-12-10 10:48 | Claude Code | 사용자 지적("바로가기가 경쟁업체 사이트로 넘어간다, 우리만의 바로가는 링크를 만들어야")에 따라 3번 `url` 규칙, 5번 넣는 조건·출처 메모·절대 하지 말 것, 6번 알려진 한계(267건)를 고쳤다. `tools/check.py`에 모음 사이트 목록과 신규 항목 차단 검사를 추가했다. |
 | v1.3 | 2026-12-10 11:06 | Claude Code | 사용자 지시("233건 찾는 일을 Codex에게 계속 하게 해서 완벽하게 마무리")에 따라 6번 알려진 한계를 진행 상황(30건 교체·4건 삭제·233건 Codex 이관)으로 바꾸고 작업 지시서 링크를 넣었다. v1.2의 수정 일시를 실제 커밋 시각(10:48)으로 바로잡았다. |
 | v1.4 | 2026-12-10 13:10 | Claude Code | Codex의 링크 정리 완료 보고(167건 교체·66건 제외, 커밋 `2341001`)를 처리 기록 대조와 표본 8건 열람으로 확인했다. 5번 검사 범위를 "모든 항목"으로, 6번 데이터 집계(258건)와 알려진 한계를 완료 상태로 바꿨다. |
+| v1.5 | 2026-12-10 13:22 | Claude Code | 사용자 알림("삭제했음")에 따라 아티팩트 삭제를 확인하고, 2번을 "사이트는 GitHub 하나"로 바꾸고 4번 아티팩트 수정 절차, 6번 아티팩트 관련 한계, 9번 역할표의 아티팩트 항목을 지웠다. `claude-artifact/index.html`은 참고용으로 남겼다. |
