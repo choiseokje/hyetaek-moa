@@ -1,5 +1,5 @@
 // 혜택모아 데이터. 이 파일만 바꾸면 목록이 갱신돼요.
-window.DEALS_UPDATED="2026-12-10";
+window.DEALS_UPDATED="2026-12-11";
 window.DEALS=[
 {
 "id": "s01",
@@ -3050,24 +3050,6 @@ window.DEALS=[
 "created": 1796825000224
 },
 {
-"id": "j031",
-"country": "JP",
-"cat": "event",
-"title": "カルビー プレゼントキャンペーン",
-"org": "カルビー",
-"reward": "じゃがりこ20ケース 50名",
-"end": "2026-12-10",
-"how": "公式Xをフォローし、この投稿を12月10日16:59（日本時間）までにリポスト。",
-"url": "https://x.com/calbee_PR/status/2130573548393828781",
-"ko": {
-"title": "가루비 경품 이벤트",
-"org": "가루비",
-"reward": "자가리코 20케이스 50명",
-"how": "가루비 공식 X를 팔로우하고 12월 10일 오후 4시 59분(일본시간)까지 이 글을 리포스트해요."
-},
-"created": 1796825000225
-},
-{
 "id": "j032",
 "country": "JP",
 "cat": "event",
@@ -4946,5 +4928,34 @@ window.DEALS=[
 "who": "오가노이드 연구에 관심 있는 전 세계 연구자·임상의·학생이 대상이에요."
 },
 "created": 1796910092261
+},
+{
+"id": "a20261211-01",
+"country": "KR",
+"cat": "event",
+"title": "광양시 온맵시 캠페인 퀴즈·실천 사진 이벤트",
+"org": "광양시 환경과",
+"reward": "추첨으로 50명에게 1만 원 모바일 상품권을 드려요.",
+"how": "광양시민은 12월 20일까지 공지의 네이버 폼에서 퀴즈를 풀고 에너지 절약을 실천한 사진을 첨부해 응모해요. 12월 22일 홈페이지에 당첨자를 발표하고 개별 연락해요.",
+"end": "2026-12-20",
+"url": "https://gwangyang.go.kr/board.es?act=view&bid=0001&list_no=311421&mid=a11001000000",
+"open": [
+"KR"
+],
+"submit": [
+"photo",
+"form"
+],
+"apply_lang": "ko",
+"mode": "online",
+"who": "광양시민 누구나 참여할 수 있어요.",
+"en": {
+"title": "Gwangyang winter energy-saving quiz and photo draw",
+"org": "Gwangyang City Environment Department",
+"reward": "50 winners each receive a KRW 10,000 mobile gift voucher.",
+"how": "Gwangyang residents can answer the quiz and submit a photo of an energy-saving action via the Naver form linked in the notice by December 20. Winners will be announced and contacted on December 22.",
+"who": "Residents of Gwangyang."
+},
+"created": 1796951019126
 }
 ];
