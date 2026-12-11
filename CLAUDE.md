@@ -2,9 +2,9 @@
 
 **목적**　사용자·Claude Code·Codex가 이 프로젝트를 함께 이어 가도록 배경, 파일 구조, 배포 방법, 수집 규칙, 현재 상태와 공동 작업 규칙을 한곳에 정리한다.
 
-**최종 버전** v1.8　·　**최종 수정 일시** 2026-12-10 23:40 (KST)　·　**작성자** Claude Code
+**최종 버전** v1.9　·　**최종 수정 일시** 2026-12-11 11:37 (KST)　·　**작성자** Claude Code
 
-**최신 버전 의견 반영**　사용자가 새 화면 공개를 확인했다("확인했어, 마무리 정리 진행해"). 구현 계획 E1에 따라 1·3·5·6·9번을 새 구조(9칸, 사는 곳 선택, 참여 자격 근거, 시험)로 고치고 "설계 적용 중" 안내를 지웠다.
+**최신 버전 의견 반영**　사용자 의견(Codex가 만든 GitHub README가 마음에 들지 않음)에 따라 README를 방문자용으로 다시 쓰고, 3번 파일 구조에 `README.md`, `docs/readme/`, `tools/readme-shots.mjs`를 넣었다.
 
 | 주체 | 이 프로젝트에서의 권한 |
 | --- | --- |
@@ -40,17 +40,20 @@
 
 ```
 index.html              사이트 화면 (HTML+CSS+JS 한 파일, 빌드 없음)
+README.md               GitHub 저장소 첫 화면. 처음 온 사람용 소개(화면 캡처, 다른 점, 9개 분야, 쓰는 법)
 deals.js                데이터. window.DEALS_UPDATED, window.DEALS 를 정의
 DAILY_COLLECT.md        Codex 매일 수집 지침. deals.js 필드 규칙의 기준(4번)
 AGENTS.md               Codex 진입점
 tools/check.py          deals.js 검사·집계. 첫 줄 RESULT: PASS / RESULT: FAIL
 tools/hmrules.py        검사 규칙(참여 가능 판단, 항목 검사). 화면의 HM과 같은 규칙
 tools/aggregators.txt   모음·경쟁 사이트 목록(url에 쓰면 오류)
+tools/readme-shots.mjs  README 화면 캡처를 지금 데이터로 다시 찍는다 → docs/readme/*.png
 work/evidence/          해외 항목의 참여 자격 근거(*.jsonl). 설명은 그 폴더 README
 work/collab-memo.md     협업메모. 안건·의견·사용자 결정·반영 결과 (9번)
 work/global-seed/       새 6칸 첫 채우기 지시서와 후보 목록
 tests/                  시험. Python(test_*.py), 화면 순수 함수(*.test.mjs), 브라우저 시험(e2e/)
 docs/superpowers/       설계와 구현 계획
+docs/readme/            README 화면 캡처
 claude-artifact/        삭제된 아티팩트 사본 (참고용)
 CLAUDE.md               이 문서
 ```
@@ -230,3 +233,4 @@ node --test --test-concurrency=1 tests/e2e/guard.test.mjs tests/e2e/home.test.mj
 | v1.6 | 2026-12-10 20:51 | Claude Code | 사용자 결정("니가 권한 걸로 하자", 협업메모 안건 1)에 따라 9번에 협업메모(시작할 때 확인, 의견 통로, 쓰는 규칙)를 넣고 첫 화면 역할표·3번 파일 구조를 맞췄다. 5번에 기록 기준, 6번에 데이터 집계(257건)와 미국 67건 일반 문장 한계를 적었다. |
 | v1.7 | 2026-12-10 22:15 | Claude Code | 구현 계획 A4(협업메모 안건 2)에 따라 3·5번 머리에 "설계 적용 중" 안내(DAILY_COLLECT.md v2.0과 `check.py`가 우선, `RESULT` 줄로 판단)를 넣었다. |
 | v1.8 | 2026-12-10 23:40 | Claude Code | 사용자 확인("확인했어, 마무리 정리 진행해")과 구현 계획 E1에 따라 새 화면 공개(커밋 `eb1b1bd`)에 맞춰 고쳤다. 1번(한국에서 참여할 수 있는 전 세계 기회, 9칸), 3번(새 파일, 새 필드, `cat`과 9칸 표, `HM`·사는 곳·`hm.v`·주소·내 응모함), 5번(DAILY_COLLECT.md v2.0 요약, 참여 자격 근거), 6번(287건 집계, 중국·대만 10건 요청이 설계 8.3으로 대체됨, 미룬 작은 문제), 9번(역할표에 `tools/`·`tests/`, 시험 명령)을 바꾸고 "설계 적용 중" 안내를 지웠다. |
+| v1.9 | 2026-12-11 11:37 | Claude Code | 사용자 의견(Codex가 만든 GitHub README가 마음에 들지 않음)에 따라 README를 다시 쓰면서 3번 파일 구조에 `README.md`, `docs/readme/`, `tools/readme-shots.mjs`를 더했다. |
