@@ -1,5 +1,5 @@
 // 혜택모아 데이터. 이 파일만 바꾸면 목록이 갱신돼요.
-window.DEALS_UPDATED="2026-12-16";
+window.DEALS_UPDATED="2026-12-21";
 window.DEALS=[
 {
 "id": "s01",
@@ -122,21 +122,6 @@ window.DEALS=[
 "created": 1796813000009
 },
 {
-"id": "r04",
-"country": "KR",
-"cat": "event",
-"title": "THE SQUAD feat. IVE 미션 이벤트",
-"org": "PUBG",
-"reward": "미션 완료 시 경품 응모",
-"end": "2026-12-20",
-"how": "로그인 없이 미션 4개를 모두 완료하면 응모 버튼이 열려요. 마지막 미션은 12월 11일부터예요.",
-"url": "https://divewithpubg.com/",
-"en": {
-"title": "THE SQUAD feat. IVE mission event"
-},
-"created": 1796813000010
-},
-{
 "id": "r05",
 "country": "KR",
 "cat": "event",
@@ -180,36 +165,6 @@ window.DEALS=[
 "title": "National Pension webzine initials quiz"
 },
 "created": 1796813000013
-},
-{
-"id": "r11",
-"country": "KR",
-"cat": "contest",
-"title": "제30회 보령머드축제 공식 포스터 디자인 공모전",
-"org": "보령축제관광재단",
-"reward": "대상 250만원 1명, 최우수 100만원 1명, 우수 50만원 1명, 장려 25만원 2명",
-"end": "2026-12-18",
-"how": "12월 18일 18시까지 포스터 디자인을 접수해요.",
-"url": "https://www.mudfestival.or.kr/foundation/board/read?boardManagementNo=1&boardNo=1264&level=2&menuNo=6&page=1&searchCategory=1&searchType=&searchWord=",
-"en": {
-"title": "30th Boryeong Mud Festival official poster design contest"
-},
-"created": 1796813000017
-},
-{
-"id": "r12",
-"country": "KR",
-"cat": "contest",
-"title": "더마드라이 AI디어 영상 광고 공모전",
-"org": "더마드라이",
-"reward": "총상금 500만 원",
-"end": "2026-12-20",
-"how": "AI를 활용한 영상 광고를 만들어 접수해요.",
-"url": "https://github.com/ysl-bots/Contest-Subscribe-IT/issues/8",
-"en": {
-"title": "Dermadry AI video ad contest"
-},
-"created": 1796813000018
 },
 {
 "id": "r14",
@@ -275,23 +230,6 @@ window.DEALS=[
 "how": "walgreenslistens.com에서 설문을 마치고 규정에 동의하면 1회 응모돼요. 구매 불필요."
 },
 "created": 1796813000023
-},
-{
-"id": "g06",
-"country": "GB",
-"cat": "event",
-"title": "Win a West End trip with hotel stay, theatre, shopping and dining vouchers",
-"org": "Strand Palace Hotel",
-"reward": "London West End trip",
-"end": "2026-12-20",
-"how": "Enter through the Travel Scoop competitions page.",
-"url": "https://travelscoop.co.uk/competitions/all",
-"ko": {
-"title": "런던 웨스트엔드 여행 경품 (호텔 숙박·공연·쇼핑·식사권)",
-"reward": "런던 웨스트엔드 여행",
-"how": "Travel Scoop 경품 페이지에서 응모해요."
-},
-"created": 1796813000026
 },
 {
 "id": "g07",
@@ -413,42 +351,6 @@ window.DEALS=[
 "created": 1796813000035
 },
 {
-"id": "k003",
-"country": "KR",
-"cat": "event",
-"title": "함양 여행 친구 태그 이벤트",
-"org": "함양군",
-"reward": "치킨 기프티콘 50명",
-"end": "2026-12-16",
-"how": "팔로우·좋아요 후 친구를 태그해 댓글을 남겨요.",
-"url": "https://www.instagram.com/p/Dgt7PTHEyCp/",
-"created": 1796825000003
-},
-{
-"id": "k004",
-"country": "KR",
-"cat": "event",
-"title": "눈덩이 굴려 얼음벽 깨기 이벤트",
-"org": "울산광역시",
-"reward": "교촌치킨·배스킨라빈스 등 500명",
-"end": "2026-12-20",
-"how": "채널 구독 후 이벤트 페이지 게임에 참여하고 인증을 제출해요.",
-"url": "https://eventworld.co.kr/ulsanTV_50k",
-"created": 1796825000004
-},
-{
-"id": "k006",
-"country": "KR",
-"cat": "event",
-"title": "기록포털 퀴즈",
-"org": "국가기록원",
-"reward": "커피쿠폰 1만원 120명",
-"end": "2026-12-16",
-"how": "카드뉴스에서 정답을 찾아 QR로 정답과 설문을 제출해요.",
-"url": "https://www.instagram.com/p/DgtuXofnyGh/",
-"created": 1796825000006
-},
-{
 "id": "k008",
 "country": "KR",
 "cat": "event",
@@ -497,54 +399,6 @@ window.DEALS=[
 "created": 1796825000014
 },
 {
-"id": "k015",
-"country": "KR",
-"cat": "event",
-"title": "SNS 이용 만족도 설문",
-"org": "광주환경공단",
-"reward": "모바일 커피쿠폰 40명",
-"end": "2026-12-19",
-"how": "SNS 구독 화면을 캡처하고 설문에 응답해요.",
-"url": "https://www.instagram.com/p/DgtdONJBDab/",
-"created": 1796825000015
-},
-{
-"id": "k017",
-"country": "KR",
-"cat": "event",
-"title": "사업 만족도 설문",
-"org": "대구시민공익활동지원센터",
-"reward": "모바일 쿠폰 50명",
-"end": "2026-12-18",
-"how": "사업 만족도와 수요조사 설문을 제출해요.",
-"url": "https://dgpublic.org/web/jhboard/?act=view&id=noti&no=5419",
-"created": 1796825000017
-},
-{
-"id": "k018",
-"country": "KR",
-"cat": "event",
-"title": "SNS 구독 설문 이벤트",
-"org": "충북소방본부",
-"reward": "편의점 기프티콘 1만원 280명",
-"end": "2026-12-18",
-"how": "공식 SNS를 구독·팔로우하고 설문을 제출해요.",
-"url": "https://www.instagram.com/p/DgpSaNtEg0k/",
-"created": 1796825000018
-},
-{
-"id": "k019",
-"country": "KR",
-"cat": "event",
-"title": "SNS 숨은 키워드 찾기",
-"org": "경상남도교육청",
-"reward": "네이버페이 1만원권 240명",
-"end": "2026-12-20",
-"how": "인스타그램·페이스북 팔로우 후 키워드 게시글에 댓글을 달고 캡처를 폼으로 제출해요.",
-"url": "https://www.instagram.com/p/DgggmbaHwRc/",
-"created": 1796825000019
-},
-{
 "id": "k025",
 "country": "KR",
 "cat": "event",
@@ -555,42 +409,6 @@ window.DEALS=[
 "how": "팔로우·좋아요 후 댓글을 쓰고 캡처를 폼으로 제출해요.",
 "url": "https://www.nh-amundi.com/customer/notice/99b3fde1cb24a83b49a8?currentPage=1&searchWord=",
 "created": 1796825000025
-},
-{
-"id": "k033",
-"country": "KR",
-"cat": "event",
-"title": "홍보채널 설문 이벤트",
-"org": "아르코 대학로예술극장",
-"reward": "문화상품권 5천원 50명",
-"end": "2026-12-16",
-"how": "채널 구독·팔로우 후 설문에 참여해요.",
-"url": "https://blog.naver.com/arko_theater/224507171497",
-"created": 1796825000033
-},
-{
-"id": "k034",
-"country": "KR",
-"cat": "event",
-"title": "홈페이지 만족도 설문",
-"org": "한국원자력환경공단",
-"reward": "투썸플레이스 아메리카노 기프티콘 100명",
-"end": "2026-12-18",
-"how": "홈페이지 만족도 설문을 제출해요.",
-"url": "https://www.korad.or.kr/korad/board/view.do?menu_idx=54&manage_idx=22&board_idx=1332752&rowCount=10&viewPage=1&search_type=title_content",
-"created": 1796825000034
-},
-{
-"id": "k036",
-"country": "KR",
-"cat": "event",
-"title": "부산항 10대 성과 투표",
-"org": "부산항만공사",
-"reward": "커피 기프티콘 100명",
-"end": "2026-12-16",
-"how": "투표 후 폼을 제출해요.",
-"url": "https://busanpa.com/board/view.bpa?boardId=BBS_0000031&dataSid=37211&menuCd=DOM_000000105002001000",
-"created": 1796825000036
 },
 {
 "id": "k039",
@@ -641,42 +459,6 @@ window.DEALS=[
 "created": 1796825000045
 },
 {
-"id": "k046",
-"country": "KR",
-"cat": "event",
-"title": "2026 10대 뉴스 선정",
-"org": "서울특별시",
-"reward": "소정의 경품(추첨)",
-"end": "2026-12-18",
-"how": "10대 뉴스를 고르고 정보를 입력해요.",
-"url": "https://mediahub.seoul.go.kr/archives/2020274",
-"created": 1796825000046
-},
-{
-"id": "k053",
-"country": "KR",
-"cat": "event",
-"title": "2026 10대 뉴스 투표",
-"org": "서울특별시 서대문구",
-"reward": "모바일 상품권 1만원권 200명",
-"end": "2026-12-18",
-"how": "10대 뉴스 투표에 참여해요.",
-"url": "https://sdm.go.kr/news/news/notice.do?mode=view&sdmBoardSeq=318435",
-"created": 1796825000053
-},
-{
-"id": "k054",
-"country": "KR",
-"cat": "event",
-"title": "새해 소원 작성 이벤트",
-"org": "서울특별시 서초구",
-"reward": "모바일 상품권 2만원권 27명",
-"end": "2026-12-20",
-"how": "새해 소원을 작성해 제출해요.",
-"url": "https://www.seocho.go.kr/site/seocho/ex/poll/PollUserFForm.do?plIdx=PL00000250&searchType=S",
-"created": 1796825000054
-},
-{
 "id": "k055",
 "country": "KR",
 "cat": "event",
@@ -713,18 +495,6 @@ window.DEALS=[
 "created": 1796825000058
 },
 {
-"id": "k059",
-"country": "KR",
-"cat": "event",
-"title": "잡아바 기업서비스 가입 이벤트",
-"org": "경기도일자리재단",
-"reward": "아메리카노 기프티콘 전원",
-"end": "2026-12-18",
-"how": "기업서비스에 가입하고 쿠폰을 신청해요. 기업 회원 대상이에요.",
-"url": "https://job.gg.go.kr/event/dtl.do?seq=152",
-"created": 1796825000059
-},
-{
 "id": "k062",
 "country": "KR",
 "cat": "event",
@@ -735,42 +505,6 @@ window.DEALS=[
 "how": "유튜브 구독 후 폼을 제출해요.",
 "url": "https://www.youtube.com/watch?v=VmqOQ45cItM",
 "created": 1796825000062
-},
-{
-"id": "k063",
-"country": "KR",
-"cat": "event",
-"title": "뉴차이니즈 푸드 댓글 이벤트",
-"org": "배달의민족",
-"reward": "배민상품권 1만원권 10명",
-"end": "2026-12-18",
-"how": "유튜브 구독 후 댓글을 쓰고 폼을 제출해요.",
-"url": "https://www.youtube.com/watch?v=tsUFcdT0U5U",
-"created": 1796825000063
-},
-{
-"id": "k066",
-"country": "KR",
-"cat": "event",
-"title": "유튜브 영상 시청 소감 이벤트",
-"org": "교보문고",
-"reward": "뮤지컬 레베카 S석 관람권 1매씩 10명",
-"end": "2026-12-18",
-"how": "유튜브 구독 후 소감 댓글을 남겨요.",
-"url": "https://www.youtube.com/watch?v=MdpKv1Ubxq4",
-"created": 1796825000066
-},
-{
-"id": "k071",
-"country": "KR",
-"cat": "event",
-"title": "건강특강 질문 댓글 이벤트",
-"org": "구리시",
-"reward": "모바일 기프티콘 20명",
-"end": "2026-12-17",
-"how": "영상을 보고 질문 댓글을 쓴 뒤 폼을 제출해요.",
-"url": "https://www.youtube.com/watch?v=lcPQ0LScrME",
-"created": 1796825000071
 },
 {
 "id": "k082",
@@ -881,30 +615,6 @@ window.DEALS=[
 "created": 1796825000106
 },
 {
-"id": "k107",
-"country": "KR",
-"cat": "contest",
-"title": "제27기 세종청년아카데미 참가자 모집",
-"org": "세종연구소",
-"reward": "",
-"end": "2026-12-20",
-"how": "모집 안내 페이지에서 지원해요.",
-"url": "https://www.sejong.org/web/boad/1/egoread.php?bd=73&seq=13293",
-"created": 1796825000107
-},
-{
-"id": "k108",
-"country": "KR",
-"cat": "contest",
-"title": "2027년 제60회 단종문화제 슬로건 공모전",
-"org": "영월문화관광재단",
-"reward": "",
-"end": "2026-12-17",
-"how": "공모전 안내 페이지에서 접수해요.",
-"url": "https://www.ywcf.or.kr/notices/3542",
-"created": 1796825000108
-},
-{
 "id": "k110",
 "country": "KR",
 "cat": "contest",
@@ -915,91 +625,6 @@ window.DEALS=[
 "how": "공모전 안내 페이지에서 접수해요.",
 "url": "https://storyleague.co.kr/",
 "created": 1796825000110
-},
-{
-"id": "u011",
-"country": "US",
-"cat": "event",
-"title": "Maybe It's a Maybelline Sweepstakes",
-"org": "Maybelline New York",
-"reward": "Product selections for 12 winners",
-"end": "2026-12-17",
-"how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://www.maybelline.com/terms-of-use/maybe-a-maybelline-giveaway",
-"ko": {
-"title": "Maybelline New York 경품 추첨",
-"reward": "메이블린 제품 세트 12명",
-"how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
-},
-"created": 1796825000121
-},
-{
-"id": "u012",
-"country": "US",
-"cat": "event",
-"title": "Holiday Giveaway 2026",
-"org": "American Songwriter",
-"reward": "Music-gear package ($2,129)",
-"end": "2026-12-17",
-"how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://americansongwriter.com/american-songwriter-holiday-giveaway-2026/",
-"ko": {
-"title": "American Songwriter 경품 추첨",
-"reward": "음악 장비 패키지",
-"how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
-},
-"created": 1796825000122
-},
-{
-"id": "u013",
-"country": "US",
-"cat": "event",
-"title": "Ford Mustang 5.0 Fever Sweepstakes",
-"org": "Ford Performance",
-"reward": "2026 Mustang GT plus $5,000 in parts",
-"end": "2026-12-18",
-"how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://www.mustang50fever.com",
-"ko": {
-"title": "Ford Performance 경품 추첨",
-"reward": "2026년형 머스탱 GT와 부품 5,000달러",
-"how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
-},
-"created": 1796825000123
-},
-{
-"id": "u014",
-"country": "US",
-"cat": "event",
-"title": "Inter Miami CF Perks",
-"org": "American Airlines",
-"reward": "100,000 AAdvantage miles",
-"end": "2026-12-18",
-"how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://www.aa.com/intermiamicfperks",
-"ko": {
-"title": "American Airlines 경품 추첨",
-"reward": "마일리지 10만 마일",
-"how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
-},
-"created": 1796825000124
-},
-{
-"id": "u015",
-"country": "US",
-"cat": "event",
-"title": "Ramsey Cash Giveaway",
-"org": "Ramsey Solutions",
-"reward": "$10,000 cash plus weekly $500 prizes",
-"end": "2026-12-20",
-"how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://www.ramseysolutions.com/company/policies/ramsey-cash-giveaway-official-rules",
-"ko": {
-"title": "Ramsey Solutions 경품 추첨",
-"reward": "현금 1만 달러와 주간 500달러",
-"how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
-},
-"created": 1796825000125
 },
 {
 "id": "u016",
@@ -1767,40 +1392,6 @@ window.DEALS=[
 "created": 1796825000173
 },
 {
-"id": "u064",
-"country": "US",
-"cat": "event",
-"title": "Riddle's Jewelry X EFFY Giveaway",
-"org": "Riddle's Jewelry",
-"reward": "EFFY sapphire heart necklace ($855)",
-"end": "2026-12-20",
-"how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://www.riddlesjewelry.com/pages/effy-giveaway",
-"ko": {
-"title": "Riddle's Jewelry 경품 추첨",
-"reward": "사파이어 하트 목걸이",
-"how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
-},
-"created": 1796825000174
-},
-{
-"id": "u066",
-"country": "US",
-"cat": "event",
-"title": "Parranda Mode: On Sweepstakes",
-"org": "Discover Puerto Rico",
-"reward": "3-night Caribbean getaway for two at the Caribe Hilton",
-"end": "2026-12-17",
-"how": "Enter online. No purchase necessary. Open to US residents unless the rules say otherwise.",
-"url": "https://www.discoverpuertorico.com/parranda-mode-on-giveaway",
-"ko": {
-"title": "Discover Puerto Rico 경품 추첨",
-"reward": "푸에르토리코 3박 2인 여행",
-"how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
-},
-"created": 1796825000176
-},
-{
 "id": "u068",
 "country": "US",
 "cat": "event",
@@ -1920,23 +1511,6 @@ window.DEALS=[
 "created": 1796825000188
 },
 {
-"id": "u079",
-"country": "US",
-"cat": "event",
-"title": "Sweepstakes Word Of The Day",
-"org": "Young Sheldon",
-"reward": "$5,000 American Express gift card",
-"end": "2026-12-19",
-"how": "Watch Young Sheldon on weekdays and enter the Word of the Day online. Entries close at 5:59 a.m. Pacific on December 19.",
-"url": "https://youngsheldonweeknights.com/rules/CatInTheHat/index.html",
-"ko": {
-"title": "Young Sheldon 경품 추첨",
-"reward": "아멕스 기프트카드 5,000달러",
-"how": "평일 영 셸던 방송의 오늘의 단어를 온라인으로 입력해요. 미국 태평양시간 12월 19일 오전 5시 59분에 마감해요."
-},
-"created": 1796825000189
-},
-{
 "id": "u081",
 "country": "US",
 "cat": "event",
@@ -1969,42 +1543,6 @@ window.DEALS=[
 "how": "온라인으로 응모해요. 구매는 필요 없고, 대부분 미국 거주자 대상이에요."
 },
 "created": 1796825000193
-},
-{
-"id": "j001",
-"country": "JP",
-"cat": "event",
-"title": "ダノンジャパン プレゼントキャンペーン",
-"org": "ダノンジャパン",
-"reward": "オイコス プロテインヨーグルト 1ケース 100名",
-"end": "2026-12-17",
-"how": "オイコス公式Xをフォローし、指定ハッシュタグを付けて受験の意気込みや応援メッセージを投稿。",
-"url": "https://www.danone.co.jp/news/20261203-2/",
-"ko": {
-"title": "다논 재팬 경품 이벤트",
-"org": "다논 재팬",
-"reward": "오이코스 프로틴 요거트 1케이스 100명",
-"how": "오이코스 공식 X를 팔로우하고 지정 해시태그와 함께 수험 다짐이나 응원 글을 올려요."
-},
-"created": 1796825000195
-},
-{
-"id": "j006",
-"country": "JP",
-"cat": "event",
-"title": "もち吉 プレゼントキャンペーン",
-"org": "もち吉",
-"reward": "うす焼サラダ 5名",
-"end": "2026-12-16",
-"how": "公式サイトの応募フォームから応募。 日本在住の方が対象。",
-"url": "https://www.mochikichi.co.jp/prize/entry/912",
-"ko": {
-"title": "모치키치 경품 이벤트",
-"org": "모치키치",
-"reward": "쌀과자 5명",
-"how": "공식 사이트의 응모 양식으로 응모해요. 일본 거주자 대상이에요."
-},
-"created": 1796825000200
 },
 {
 "id": "j007",
@@ -2043,42 +1581,6 @@ window.DEALS=[
 "created": 1796825000202
 },
 {
-"id": "j009",
-"country": "JP",
-"cat": "event",
-"title": "ソニーネットワークコミュニケーションズ プレゼントキャンペーン",
-"org": "ソニーネットワークコミュニケーションズ",
-"reward": "Amazonギフトカード1,000円分 200名",
-"end": "2026-12-17",
-"how": "Instagramで公式アカウントをフォローし、投稿にいいね。 日本在住の方が対象。",
-"url": "https://www.instagram.com/p/DgoairAEh98/",
-"ko": {
-"title": "소니 네트워크 커뮤니케이션즈 경품 이벤트",
-"org": "소니 네트워크 커뮤니케이션즈",
-"reward": "아마존 기프트카드 1,000엔 200명",
-"how": "인스타그램에서 공식 계정을 팔로우하고 게시물에 좋아요를 눌러요. 일본 거주자 대상이에요."
-},
-"created": 1796825000203
-},
-{
-"id": "j011",
-"country": "JP",
-"cat": "event",
-"title": "トイカード プレゼントキャンペーン",
-"org": "トイカード",
-"reward": "こども商品券5,000円分 5名",
-"end": "2026-12-16",
-"how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://toycard.co.jp/news/2026/1209_173.html",
-"ko": {
-"title": "토이카드 경품 이벤트",
-"org": "토이카드",
-"reward": "어린이 상품권 5,000엔 5명",
-"how": "X에서 공식 계정을 팔로우하고 캠페인 글을 리포스트해요. 일본 거주자 대상이에요."
-},
-"created": 1796825000205
-},
-{
 "id": "j012",
 "country": "JP",
 "cat": "event",
@@ -2113,42 +1615,6 @@ window.DEALS=[
 "how": "X에서 공식 계정을 팔로우하고 캠페인 글을 리포스트해요. 일본 거주자 대상이에요."
 },
 "created": 1796825000207
-},
-{
-"id": "j015",
-"country": "JP",
-"cat": "event",
-"title": "マイナビ プレゼントキャンペーン",
-"org": "マイナビ",
-"reward": "キットカット ホリデイサンタ3点セット 3名",
-"end": "2026-12-17",
-"how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://news.mynavi.jp/article/20261208-5453388/",
-"ko": {
-"title": "마이나비 경품 이벤트",
-"org": "마이나비",
-"reward": "킷캣 홀리데이 산타 3종 세트 3명",
-"how": "X에서 공식 계정을 팔로우하고 캠페인 글을 리포스트해요. 일본 거주자 대상이에요."
-},
-"created": 1796825000209
-},
-{
-"id": "j016",
-"country": "JP",
-"cat": "event",
-"title": "ファミ通.com プレゼントキャンペーン",
-"org": "ファミ通.com",
-"reward": "Amazonギフトカード10万円分 1名",
-"end": "2026-12-17",
-"how": "Xで公式アカウントをフォローし、キャンペーン投稿をリポスト。 日本在住の方が対象。",
-"url": "https://www.famitsu.com/article/202611/94563",
-"ko": {
-"title": "패미통닷컴 경품 이벤트",
-"org": "패미통닷컴",
-"reward": "아마존 기프트카드 10만 엔 1명",
-"how": "X에서 공식 계정을 팔로우하고 캠페인 글을 리포스트해요. 일본 거주자 대상이에요."
-},
-"created": 1796825000210
 },
 {
 "id": "j019",
@@ -2205,24 +1671,6 @@ window.DEALS=[
 "created": 1796825000218
 },
 {
-"id": "j025",
-"country": "JP",
-"cat": "event",
-"title": "Yahoo!ショッピング プレゼントキャンペーン",
-"org": "Yahoo!ショッピング",
-"reward": "PayPayポイント100円相当 3,000名",
-"end": "2026-12-18",
-"how": "対象ページでお気に入り登録。 日本在住の方が対象。",
-"url": "https://info-toku.yahoo.co.jp/archives/shpfav202612.html",
-"ko": {
-"title": "야후 쇼핑 경품 이벤트",
-"org": "야후 쇼핑",
-"reward": "PayPay 포인트 100엔 상당 3,000명",
-"how": "대상 페이지에서 즐겨찾기를 등록해요. 일본 거주자 대상이에요."
-},
-"created": 1796825000219
-},
-{
 "id": "j026",
 "country": "JP",
 "cat": "event",
@@ -2257,24 +1705,6 @@ window.DEALS=[
 "how": "에피소드를 투고해 응모해요. 일본 거주자 대상이에요."
 },
 "created": 1796825000221
-},
-{
-"id": "j037",
-"country": "JP",
-"cat": "event",
-"title": "JA全農あきた プレゼントキャンペーン",
-"org": "JA全農あきた",
-"reward": "稲庭城下うどんセット 5名",
-"end": "2026-12-20",
-"how": "クイズに答えてフォームから応募。 日本在住の方が対象。",
-"url": "https://form.ja-group.or.jp/ja0243/quiz",
-"ko": {
-"title": "JA전농 아키타 경품 이벤트",
-"org": "JA전농 아키타",
-"reward": "이나니와 우동 세트 5명",
-"how": "퀴즈를 풀고 양식으로 응모해요. 일본 거주자 대상이에요."
-},
-"created": 1796825000231
 },
 {
 "id": "j040",
@@ -2563,24 +1993,6 @@ window.DEALS=[
 "created": 1796856722699
 },
 {
-"id": "a20261210-05",
-"country": "GB",
-"cat": "event",
-"title": "Win 1 of 500 Which? Full Access subscriptions",
-"org": "Bosch Home (bosch-home.co.uk)",
-"reward": "One of 500 Which? Full Access subscriptions",
-"end": "2026-12-17",
-"how": "Enter your name and email on the Bosch Home competition page before 23:59 on the closing date.",
-"url": "https://www.bosch-home.co.uk/en/contact-form/enter-which-prize-draw",
-"ko": {
-"title": "Which? 풀 액세스 구독권 500명 추첨",
-"org": "보쉬 홈 (bosch-home.co.uk)",
-"reward": "Which? 풀 액세스 구독권(500명)",
-"how": "마감일 23시 59분 전에 Bosch Home 응모 페이지에 이름과 이메일을 적어 내요."
-},
-"created": 1796856722700
-},
-{
 "id": "a20261210-06",
 "country": "GB",
 "cat": "event",
@@ -2633,24 +2045,6 @@ window.DEALS=[
 "how": "Union 응모 페이지에서 문제에 답하고 이름과 이메일을 적어 내요."
 },
 "created": 1796856722703
-},
-{
-"id": "a20261210-09",
-"country": "JP",
-"cat": "event",
-"title": "Healthy Co-op Present Campaign 2026 (ヘルシーコープ プレゼントキャンペーン2026)",
-"org": "Japanese Consumers' Co-operative Union (日本生活協同組合連合会)",
-"reward": "Assorted CO·OP products for 200 winners",
-"end": "2026-12-20",
-"how": "Answer the quiz in the entry form on the campaign site. No member registration needed.",
-"url": "https://goods.jccu.coop/cp/hccp2026/",
-"ko": {
-"title": "헬시 코프 선물 캠페인 2026",
-"org": "일본생활협동조합연합회",
-"reward": "코프 상품 세트(추첨 200명)",
-"how": "캠페인 사이트의 응모 양식에서 퀴즈에 답해 응모해요. 회원 가입은 필요 없어요."
-},
-"created": 1796856722704
 },
 {
 "id": "a20261210-10",
@@ -2777,24 +2171,6 @@ window.DEALS=[
 "created": 1796856722711
 },
 {
-"id": "a20261210-17",
-"country": "AU",
-"cat": "event",
-"title": "Win 1 of 10 LG Prizes",
-"org": "LG Australia",
-"reward": "10 prizes, including LG technology and a stay at Taronga’s Wildlife Retreat",
-"end": "2026-12-20",
-"how": "Follow LG Australia on Instagram or Facebook, like the post and describe your Christmas in 25 words or fewer.",
-"url": "https://www.instagram.com/p/DgoCGX8hgFc/",
-"ko": {
-"title": "LG 경품 10개 중 하나 받기",
-"org": "LG 오스트레일리아",
-"reward": "LG 전자제품·시드니 타롱가 숙박 등 경품 10개",
-"how": "LG 호주 공식 계정을 팔로우하고 게시물에 좋아요를 누른 뒤 25단어 이내로 댓글을 남겨요."
-},
-"created": 1796856722712
-},
-{
 "id": "a20261210-18",
 "country": "AU",
 "cat": "event",
@@ -2847,24 +2223,6 @@ window.DEALS=[
 "how": "Gleam 응모 양식에서 좋아요·팔로우·댓글·공유 미션으로 응모해요."
 },
 "created": 1796856722715
-},
-{
-"id": "a20261210-21",
-"country": "KR",
-"cat": "event",
-"title": "국민 의견 수렴 설문조사 이벤트",
-"org": "지방시대위원회",
-"reward": "30만 원(1명), 10만 원(3명), 5만 원(6명), 네이버페이 5천 원(10명)",
-"end": "2026-12-20",
-"how": "안내 페이지에서 설문조사에 참여하면 응모돼요.",
-"url": "https://docs.google.com/forms/d/e/1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw/viewform?usp=send_form",
-"en": {
-"title": "Public opinion survey event",
-"org": "Presidential Committee for Decentralization and Balanced Development",
-"reward": "KRW 300,000 (1 winner), KRW 100,000 (3), KRW 50,000 (6), KRW 5,000 Naver Pay (10)",
-"how": "Take the survey from the event page to be entered."
-},
-"created": 1796856722716
 },
 {
 "id": "a20261210-23",
@@ -2920,24 +2278,6 @@ window.DEALS=[
 "created": 1796856722720
 },
 {
-"id": "a20261210-26",
-"country": "KR",
-"cat": "event",
-"title": "착한가격업소 이용자 만족도 설문",
-"org": "행정안전부",
-"reward": "아이스크림 상품권 1만 원(우수 의견 3명), 편의점 상품권 5천 원(추첨 100명)",
-"end": "2026-12-16",
-"how": "공지의 설문에서 착한가격업소와 홈페이지에 대한 의견을 남겨요. 경품을 받으려면 휴대전화번호를 입력하고 개인정보 이용에 동의해요.",
-"url": "https://goodprice.go.kr/cmnt/boardInfo.do?bbsId=BBSCTT_00101&bbscttSn=68",
-"en": {
-"title": "Good Price Stores feedback survey",
-"org": "Ministry of the Interior and Safety",
-"reward": "Three KRW 10,000 ice cream vouchers for selected comments and 100 KRW 5,000 convenience store vouchers by draw",
-"how": "Complete the linked survey about the stores and website. Provide a mobile number and consent to enter for a voucher."
-},
-"created": 1796867336479
-},
-{
 "id": "a20261210-27",
 "country": "KR",
 "cat": "event",
@@ -2990,24 +2330,6 @@ window.DEALS=[
 "how": "미사와시에서 직접 찍은 미발표 사진을 시청 온라인 양식으로 보내요. 다른 공모전에 낸 적이 없는 1~10MB JPEG 사진을 무료로 출품할 수 있어요."
 },
 "created": 1796867336483
-},
-{
-"id": "a20261210-31",
-"country": "JP",
-"cat": "point",
-"title": "d Point Club hashtag giveaway",
-"org": "NTT DOCOMO",
-"reward": "Limited-use d points: 110,000 for 2 winners, 11,000 for 15 and 1,100 for 392",
-"end": "2026-12-18",
-"how": "Follow @dpoint_club on a public X account and use the button on the campaign post to post the required hashtag. Winners need a registered d account and free d Point Club membership to receive points.",
-"url": "https://dpoint.docomo.ne.jp/cp_sns/dpc/dpcx_cp_dpoint2/",
-"ko": {
-"title": "도코모 d포인트 해시태그 이벤트",
-"org": "NTT 도코모",
-"reward": "기간·용도 한정 d포인트 11만 점(2명), 1만 1천 점(15명), 1,100점(392명)",
-"how": "공개 X 계정으로 @dpoint_club를 팔로우하고 행사 게시물의 버튼으로 지정 해시태그를 올려요. 당첨 포인트를 받으려면 d계정과 무료 d포인트클럽 가입·이용자 등록이 필요해요."
-},
-"created": 1796867336484
 },
 {
 "id": "a20261210-32",
@@ -3959,161 +3281,6 @@ window.DEALS=[
 "created": 1796910092261
 },
 {
-"id": "a20261211-01",
-"country": "KR",
-"cat": "event",
-"title": "광양시 온맵시 캠페인 퀴즈·실천 사진 이벤트",
-"org": "광양시 환경과",
-"reward": "추첨으로 50명에게 1만 원 모바일 상품권을 드려요.",
-"how": "광양시민은 12월 20일까지 공지의 네이버 폼에서 퀴즈를 풀고 에너지 절약을 실천한 사진을 첨부해 응모해요. 12월 22일 홈페이지에 당첨자를 발표하고 개별 연락해요.",
-"end": "2026-12-20",
-"url": "https://gwangyang.go.kr/board.es?act=view&bid=0001&list_no=311421&mid=a11001000000",
-"open": [
-"KR"
-],
-"submit": [
-"photo",
-"form"
-],
-"apply_lang": "ko",
-"mode": "online",
-"who": "광양시민 누구나 참여할 수 있어요.",
-"en": {
-"title": "Gwangyang winter energy-saving quiz and photo draw",
-"org": "Gwangyang City Environment Department",
-"reward": "50 winners each receive a KRW 10,000 mobile gift voucher.",
-"how": "Gwangyang residents can answer the quiz and submit a photo of an energy-saving action via the Naver form linked in the notice by December 20. Winners will be announced and contacted on December 22.",
-"who": "Residents of Gwangyang."
-},
-"created": 1796951019126
-},
-{
-"id": "a20261214-01",
-"country": "KR",
-"cat": "event",
-"title": "인천시 누리집 이용 설문과 커피 쿠폰 추첨",
-"org": "인천광역시 정보화담당관",
-"reward": "응답자 100명을 추첨해 1만 원 상당의 커피 쿠폰을 보내요.",
-"how": "인천시 누리집에 로그인한 뒤 ‘설문 참여하기’에서 웹사이트 이용 경험과 도입 예정인 AI 서비스에 대한 의견을 남겨요. 경품은 12월 23일 추첨·발송 예정이에요.",
-"who": "인천시 누리집 이용자",
-"end": "2026-12-20",
-"url": "https://www.incheon.go.kr/cool/COOL070002/view?qestnarNo=1304",
-"submit": [
-"survey"
-],
-"mode": "online",
-"en": {
-"title": "Incheon city website survey and coffee voucher draw",
-"org": "Incheon Metropolitan City",
-"reward": "100 respondents will each receive a coffee voucher worth about KRW 10,000.",
-"how": "Sign in to the city website and answer questions about using the site and its proposed AI services. The draw and voucher delivery are scheduled for 23 December.",
-"who": "Users of Incheon's city website"
-},
-"open": [
-"KR"
-],
-"apply_lang": "ko",
-"ko": {
-"who": "인천시 누리집 이용자"
-},
-"created": 1797210756711
-},
-{
-"id": "a20261214-02",
-"country": "KR",
-"cat": "event",
-"title": "경기도 온라인 여론조사 신규 패널 가입 추첨",
-"org": "경기도",
-"reward": "신규 패널 1,000명을 추첨해 GS25 모바일 상품권 3,000원권을 보내요.",
-"how": "경기·서울·인천에 거주하는 만 14세 이상이면 경기도 온라인 여론조사 누리집에서 본인인증을 거쳐 패널로 새로 가입해요. 당첨자 발표는 12월 28일이에요.",
-"who": "경기·서울·인천 거주자 중 만 14세 이상 신규 패널",
-"end": "2026-12-20",
-"url": "https://survey.gg.go.kr/app/cscenter/view.do?bbsSn=12&bbscttSn=82116",
-"submit": [
-"form"
-],
-"mode": "online",
-"en": {
-"title": "Gyeonggi online survey panel sign-up draw",
-"org": "Gyeonggi Province",
-"reward": "1,000 new panelists will each receive a KRW 3,000 GS25 mobile voucher.",
-"how": "Verify your identity and join the province's online survey panel by 20 December. Winners will be announced on 28 December.",
-"who": "New panelists aged 14 or older living in Gyeonggi, Seoul or Incheon"
-},
-"open": [
-"KR"
-],
-"apply_lang": "ko",
-"ko": {
-"who": "경기·서울·인천 거주자 중 만 14세 이상 신규 패널"
-},
-"created": 1797210756711
-},
-{
-"id": "a20261214-03",
-"country": "KR",
-"cat": "free",
-"title": "국립여수해양기상과학관 수능 수험생·동반 1인 무료 관람",
-"org": "국립여수해양기상과학관",
-"reward": "2027학년도 수능 수험생과 동반 1인이 무료로 입장해요.",
-"how": "여수 과학관 안내데스크에서 수험표 원본이나 사진을 보여 주세요. 수험생 본인 확인 후 무료 관람권을 받아요. 월요일은 휴관이며 마감일인 12월 20일은 오후 5시에 매표를 마쳐요.",
-"who": "2027학년도 수능 수험표 소지자와 동반 1인",
-"end": "2026-12-20",
-"url": "https://science.kma.go.kr/yeosu/kor/board/notice?ca=&idx=199&page=1&sel_search=&txt_search=&viewMode=view",
-"submit": [
-"none"
-],
-"mode": "onsite",
-"en": {
-"title": "Free entry to Yeosu's meteorological science museum for CSAT takers and one guest",
-"org": "National Yeosu Maritime Meteorological Science Museum",
-"reward": "Admission for the exam taker and one guest.",
-"how": "Show the original 2027 CSAT admission slip or a photo of it at the information desk. The museum closes on Mondays, and ticketing ends at 5 p.m. on 20 December.",
-"who": "Holders of a 2027 Korean CSAT admission slip and one guest"
-},
-"open": [
-"KR"
-],
-"apply_lang": "ko",
-"ko": {
-"who": "2027학년도 수능 수험표 소지자와 동반 1인"
-},
-"created": 1797210756711
-},
-{
-"id": "a20261214-04",
-"country": "KR",
-"cat": "hackathon",
-"title": "제3회 IoT·AI 오픈 플랫폼 개발 챌린지",
-"org": "사물인터넷 혁신융합대학사업단",
-"reward": "참가팀마다 아두이노 개발보드 2세트를 제공해요. 두 트랙에서 각각 대상 1팀에 300만 원을 수여하고, 트랙별 4팀을 추가 시상해요.",
-"how": "참여대학 학부생 2~5명이 팀을 꾸려 12월 17일 23시 59분까지 팀장이 무료로 신청해요. 트랙당 선착순 25팀이 온라인 특강 후 발표자료와 시연 영상을 내고, 본선은 세종대에서 열릴 예정이에요. 교통·숙박 지원은 공고에 명시되지 않았어요.",
-"who": "세종대·동국대·대전대·제주대·제주한라대 학부 재학생. 1트랙은 전원 4학기 이하, 2트랙은 학년 제한 없음",
-"end": "2026-12-17",
-"url": "https://iotcoss.ac.kr/community/notice/128",
-"submit": [
-"form",
-"code",
-"video"
-],
-"mode": "both",
-"en": {
-"title": "3rd IoT & AI Open Platform Challenge",
-"org": "IoT Convergence and Open Platform System Consortium",
-"reward": "Two Arduino board sets per team. Each track awards KRW 3 million to its winner and prizes to four more teams.",
-"how": "The team leader registers 2–5 undergraduates by 11:59 p.m. KST on 17 December. Each track takes 25 teams in order of registration. Submit slides and a demo video after the online training. The final is planned at Sejong University. Travel and accommodation support are unspecified.",
-"who": "Undergraduates enrolled at Sejong, Dongguk, Daejeon, Jeju National or Cheju Halla University. Track 1 is limited to students in their first four semesters."
-},
-"open": [
-"KR"
-],
-"apply_lang": "ko",
-"ko": {
-"who": "세종대·동국대·대전대·제주대·제주한라대 학부 재학생. 1트랙은 전원 4학기 이하, 2트랙은 학년 제한 없음"
-},
-"created": 1797210756711
-},
-{
 "id": "a20261214-05",
 "country": "KR",
 "cat": "conf",
@@ -4143,68 +3310,6 @@ window.DEALS=[
 "who": "교육박람회 사무국이 자격을 확인한 바이어"
 },
 "created": 1797210756711
-},
-{
-"id": "a20261216-01",
-"country": "KR",
-"cat": "event",
-"title": "경기도 온라인 여론조사 누리집 만족도 조사",
-"org": "경기도",
-"reward": "응답자 중 500명에게 GS25 모바일 상품권 3,000원권을 보내요.",
-"how": "경기도 온라인 여론조사에 패널 계정으로 로그인하고, 누리집 이용 경험을 묻는 20문항에 모두 답하면 추첨에 자동 응모돼요.",
-"who": "서울·경기·인천에 거주하는 만 14세 이상 경기도 온라인 여론조사 패널",
-"end": "2026-12-20",
-"url": "https://survey.gg.go.kr/app/member/login.do?returnURL=/app/onvy/qestn.do?onvySn=551",
-"mode": "online",
-"submit": [
-"survey"
-],
-"en": {
-"title": "Gyeonggi survey website feedback draw",
-"org": "Gyeonggi Province",
-"reward": "500 respondents will each receive a KRW 3,000 GS25 mobile voucher.",
-"how": "Sign in with your panel account and complete all 20 questions about using the survey website to enter the draw.",
-"who": "Registered panelists aged 14 or older living in Seoul, Gyeonggi or Incheon"
-},
-"open": [
-"KR"
-],
-"apply_lang": "ko",
-"ko": {
-"who": "서울·경기·인천에 거주하는 만 14세 이상 경기도 온라인 여론조사 패널"
-},
-"created": 1797385196169
-},
-{
-"id": "a20261216-02",
-"country": "KR",
-"cat": "event",
-"title": "경기도 소식지 ‘나의경기도’ 독자 설문",
-"org": "경기도",
-"reward": "설문을 마친 패널 중 500명에게 네이버페이 포인트 3,000원권을 보내요.",
-"how": "패널 계정으로 로그인해 ‘경기도 소식지에서 찾아보는 경기도 탐구생활’을 열고, 소식지의 정책·지역 정보를 다루는 11문항에 끝까지 응답하면 추첨 대상이 돼요.",
-"who": "경기도 온라인 여론조사 패널. 서울·경기·인천 거주 만 14세 이상이면 가입할 수 있어요.",
-"end": "2026-12-20",
-"url": "https://survey.gg.go.kr/app/member/login.do?returnURL=/app/onvy/qestn.do?onvySn=553",
-"mode": "online",
-"submit": [
-"survey"
-],
-"en": {
-"title": "My Gyeonggi provincial magazine survey",
-"org": "Gyeonggi Province",
-"reward": "500 respondents will each receive KRW 3,000 in Naver Pay points.",
-"how": "Sign in to the panel and complete the 11 questions about policies and local stories covered in the provincial magazine. Completed responses enter the draw.",
-"who": "Gyeonggi survey panelists. Residents aged 14 or older in Seoul, Gyeonggi or Incheon can join."
-},
-"open": [
-"KR"
-],
-"apply_lang": "ko",
-"ko": {
-"who": "경기도 온라인 여론조사 패널. 서울·경기·인천 거주 만 14세 이상이면 가입할 수 있어요."
-},
-"created": 1797385196170
 },
 {
 "id": "a20261216-03",
@@ -4298,5 +3403,163 @@ window.DEALS=[
 "who": "누구나"
 },
 "created": 1797385196173
+},
+{
+"id": "a20261221-01",
+"country": "KR",
+"cat": "event",
+"title": "제주 관광 데이터 한 판! 12월 여행 퀴즈",
+"org": "제주관광공사",
+"reward": "만점자 중 50명을 추첨해 네이버페이 포인트 1만 원씩 드려요.",
+"how": "제주관광빅데이터플랫폼의 여행 설문 데이터를 보고 퀴즈를 풀어요. 12월 27일까지 공지 하단의 ‘정답제출’ 네이버폼에 답을 보내면 돼요.",
+"who": "퀴즈를 모두 맞힌 참여자",
+"end": "2026-12-27",
+"url": "https://data.ijto.or.kr/bbs/BBSMSTR_000000000080/view.do?nttId=H000000000980Hm1qC2e",
+"mode": "online",
+"submit": [
+"form"
+],
+"en": {
+"title": "December Jeju tourism data quiz",
+"org": "Jeju Tourism Organization",
+"reward": "Fifty entrants with perfect scores will each receive KRW 10,000 in Naver Pay points.",
+"how": "Use the travel survey data on the Jeju Tourism Big Data Platform to solve the quiz. Send your answers through the Naver form linked at the bottom of the notice by December 27.",
+"who": "Quiz entrants who answer every question correctly"
+},
+"open": [
+"KR"
+],
+"apply_lang": "ko",
+"ko": {
+"who": "퀴즈를 모두 맞힌 참여자"
+},
+"created": 1797815357100
+},
+{
+"id": "a20261221-02",
+"country": "KR",
+"cat": "event",
+"title": "에어코리아 이용자 설문과 GS25 상품권 추첨",
+"org": "한국환경공단",
+"reward": "응답자 중 200명을 추첨해 GS25 상품권 5천 원씩 드려요.",
+"how": "12월 31일까지 에어코리아 누리집과 앱 이용 경험에 관한 설문을 한 번 제출해요. 경품 추첨에 참여하려면 개인정보 수집에 동의하고 이름과 휴대전화번호를 적어요.",
+"who": "에어코리아 이용자",
+"end": "2026-12-31",
+"url": "https://airkorea.or.kr/web/eventPopup",
+"mode": "online",
+"submit": [
+"survey"
+],
+"en": {
+"title": "AirKorea user survey and GS25 voucher draw",
+"org": "Korea Environment Corporation",
+"reward": "Two hundred respondents will each receive a KRW 5,000 GS25 voucher.",
+"how": "Complete the website and app survey once by December 31. To enter the prize draw, consent to the collection of your name and mobile number and fill them in.",
+"who": "AirKorea users"
+},
+"open": [
+"KR"
+],
+"apply_lang": "ko",
+"ko": {
+"who": "에어코리아 이용자"
+},
+"created": 1797815357101
+},
+{
+"id": "a20261221-03",
+"country": "KR",
+"cat": "free",
+"title": "서울라이트 DDP 겨울 미디어파사드 무료 관람",
+"org": "서울특별시·서울디자인재단",
+"reward": "DDP 외벽에서 해치·카카오프렌즈와 국내 작가들의 미디어아트를 무료로 볼 수 있어요.",
+"how": "12월 31일까지 저녁 6시부터 동대문디자인플라자 어울림광장에서 관람해요. 보통 밤 10시에 끝나고 금·토요일과 12월 24~25일은 밤 11시까지 상영해요. 행사 안내에 교통·숙박비 지원 내용은 없어요.",
+"who": "누구나",
+"end": "2026-12-31",
+"url": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=452",
+"mode": "onsite",
+"submit": [
+"none"
+],
+"en": {
+"title": "Seoul Light DDP winter projections",
+"org": "Seoul Metropolitan Government and Seoul Design Foundation",
+"reward": "Watch free projections featuring Haechi, Kakao Friends and Korean artists on the DDP facade.",
+"how": "Visit Oullim Square at Dongdaemun Design Plaza from 6 p.m. through December 31. Regular screenings end at 10 p.m., or 11 p.m. on Fridays, Saturdays and December 24–25. The guide lists no travel or lodging support.",
+"who": "Open to everyone"
+},
+"open": [
+"KR"
+],
+"apply_lang": "ko",
+"ko": {
+"who": "누구나",
+"how": "12월 31일까지 저녁 6시부터 동대문디자인플라자 어울림광장에서 관람해요. 보통 밤 10시에 끝나고 금·토요일과 12월 24~25일은 밤 11시까지 상영해요. 행사 안내에 교통·숙박비 지원 내용은 없어요."
+},
+"created": 1797815357102
+},
+{
+"id": "a20261221-04",
+"country": "KR",
+"cat": "free",
+"title": "서울라이트 광화문 ‘윤슬’ 빛 조형물 무료 관람",
+"org": "서울특별시",
+"reward": "광화문광장 북측에서 관람객의 움직임에 반응하는 조형물과 빛 터널을 무료로 볼 수 있어요.",
+"how": "1월 10일까지 오후 6~11시에 세종대왕 동상 북쪽에서 광화문 방향으로 걸으며 관람해요. 광화문에 영상을 비추는 미디어파사드는 1월 3일에 먼저 끝나요. 행사 안내에 교통·숙박비 지원 내용은 없어요.",
+"who": "누구나",
+"end": "2027-01-10",
+"url": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=372",
+"mode": "onsite",
+"submit": [
+"none"
+],
+"en": {
+"title": "Seoul Light Gwanghwamun interactive light installations",
+"org": "Seoul Metropolitan Government",
+"reward": "Explore the interactive light sculptures and illuminated tunnel in northern Gwanghwamun Square for free.",
+"how": "Walk north from the statue of King Sejong toward Gwanghwamun Gate from 6 to 11 p.m. through January 10. Projections on the gate end earlier, on January 3. The guide lists no travel or lodging support.",
+"who": "Open to everyone"
+},
+"open": [
+"KR"
+],
+"apply_lang": "ko",
+"ko": {
+"who": "누구나",
+"how": "1월 10일까지 오후 6~11시에 세종대왕 동상 북쪽에서 광화문 방향으로 걸으며 관람해요. 광화문에 영상을 비추는 미디어파사드는 1월 3일에 먼저 끝나요. 행사 안내에 교통·숙박비 지원 내용은 없어요."
+},
+"created": 1797815357103
+},
+{
+"id": "a20261221-05",
+"country": "KR",
+"cat": "free",
+"title": "광화문 마켓 산타마을 무료입장",
+"org": "서울관광재단",
+"reward": "겨울 마켓에 무료로 입장해 대형 트리와 산타마을 포토존을 둘러볼 수 있어요. 상품과 먹거리는 유료예요.",
+"how": "1월 10일까지 오후 5시 30분부터 광화문광장 남측과 세종로공원을 방문해요. 일~목요일에는 밤 10시, 금·토요일에는 밤 10시 30분에 문을 닫아요. 행사 안내에 교통·숙박비 지원 내용은 없어요.",
+"who": "누구나",
+"end": "2027-01-10",
+"url": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=984&hl=ko-KR",
+"mode": "onsite",
+"submit": [
+"none"
+],
+"en": {
+"title": "Free admission to the Santa Village at Gwanghwamun Market",
+"org": "Seoul Tourism Organization",
+"reward": "Admission to the winter market, Christmas tree and Santa Village photo areas is free. Food and merchandise are sold separately.",
+"how": "Visit southern Gwanghwamun Square and Sejongno Park from 5:30 p.m. through January 10. The market closes at 10 p.m. Sunday to Thursday and 10:30 p.m. on Friday and Saturday. The guide lists no travel or lodging support.",
+"who": "Open to everyone"
+},
+"open": [
+"KR"
+],
+"apply_lang": "ko",
+"ko": {
+"who": "누구나",
+"how": "1월 10일까지 오후 5시 30분부터 광화문광장 남측과 세종로공원을 방문해요. 일~목요일에는 밤 10시, 금·토요일에는 밤 10시 30분에 문을 닫아요. 행사 안내에 교통·숙박비 지원 내용은 없어요."
+},
+"created": 1797815357104
 }
 ];
